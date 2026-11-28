@@ -45,6 +45,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/myanmar-airstrikes-wedding-school-dozens-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28</news:publication_date>
+      <news:title>Luftangriffe in Myanmar töten Dutzende Zivilisten bei einer Hochzeit und in einer Schule</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/saudi-houthi-missile-exchange-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -174,6 +185,17 @@
       </news:publication>
       <news:publication_date>2026-11-27</news:publication_date>
       <news:title>Europa elige al español Pablo Hernández de Cos para dirigir el Banco Central en aguas turbulentas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/myanmar-airstrikes-wedding-school-dozens-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28</news:publication_date>
+      <news:title>Ataques aéreos en Myanmar matan a decenas de civiles en una boda y una escuela</news:title>
     </news:news>
   </url>
   <url>
@@ -309,6 +331,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/myanmar-airstrikes-wedding-school-dozens-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28</news:publication_date>
+      <news:title>Myanmar Military Airstrikes Kill Dozens of Civilians at a Wedding and a School</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/saudi-houthi-missile-exchange-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -438,6 +471,17 @@
       </news:publication>
       <news:publication_date>2026-11-27</news:publication_date>
       <news:title>Avrupa, Merkez Bankasını Fırtınalı Sularda Yönlendirmesi İçin İspanya'dan Pablo Hernández de Cos'u Seçti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/myanmar-airstrikes-wedding-school-dozens-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28</news:publication_date>
+      <news:title>Myanmar'da Hava Saldırıları: Düğün ve Okul Vuruldu, Onlarca Sivil Öldü</news:title>
     </news:news>
   </url>
   <url>
