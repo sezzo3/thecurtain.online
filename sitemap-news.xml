@@ -12,36 +12,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/congo-ebola-passes-12000-cases-fighting-disrupts-response/</loc>
+    <loc>https://thecurtain.online/de/story/iran-used-starlink-attacks-us-forces/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Ebola übersteigt im Kongo 12.000 Fälle, während Schusswechsel Helfer von der Front vertreiben</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/dwp-cyber-incident-benefits-system-offline/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Britisches Leistungssystem geht offline, nachdem ein Cybervorfall das Arbeits- und Rentenministerium trifft</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/ecb-picks-hernandez-de-cos-next-president/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Europa wählt Spaniens Pablo Hernández de Cos, um die Zentralbank durch stürmische Gewässer zu steuern</news:title>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Iran nutzte Starlink, um Angriffe auf US-Streitkräfte zu steuern, berichtet die Washington Post</news:title>
     </news:news>
   </url>
   <url>
@@ -56,6 +34,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/netanyahu-offers-eisenkot-first-turn-unity-government/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Netanjahu bietet Rivalen Eisenkot die erste Runde als Premierminister in einem letzten Einheitsangebot an</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/saudi-houthi-missile-exchange-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -64,6 +53,17 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Saudi-Arabien fängt Huthi-Marschflugkörper Richtung Riad ab, während der grenzüberschreitende Krieg eskaliert</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/spain-votes-election-day-sanchez-feijoo-vox/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Spanien wählt: Sánchez kämpft ums Überleben, die extreme Rechte wittert Macht</news:title>
     </news:news>
   </url>
   <url>
@@ -86,39 +86,6 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Taiwan wählt bei Kommunalwahlen, während chinesische Kampfflugzeuge um die Insel kreisen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/trump-victory-at-hand-iran-kuwait-drone-attack/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Trump sagt Truppen, Sieg über den Iran sei 'in Reichweite', während ein tödlicher Drohnenangriff in Kuwait die Krise verschärft</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/uk-contacts-100000-reservists-russia-threat/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Großbritannien schreibt 100.000 Veteranen an — größte Bereitschaftsoffensive seit dem Kalten Krieg</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/us-air-force-cloud-one-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Hacker dringen in Cloud One der US-Luftwaffe ein und gefährden sensible Militärdaten</news:title>
     </news:news>
   </url>
   <url>
@@ -155,36 +122,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/congo-ebola-passes-12000-cases-fighting-disrupts-response/</loc>
+    <loc>https://thecurtain.online/es/story/iran-used-starlink-attacks-us-forces/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>El ébola supera los 12.000 casos en el Congo mientras los disparos expulsan a los sanitarios del frente</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/dwp-cyber-incident-benefits-system-offline/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>El sistema de prestaciones británico se cae tras un ciberincidente en el Departamento de Trabajo y Pensiones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/ecb-picks-hernandez-de-cos-next-president/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Europa elige al español Pablo Hernández de Cos para dirigir el Banco Central en aguas turbulentas</news:title>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Irán usó Starlink para guiar ataques contra las fuerzas estadounidenses, informa The Washington Post</news:title>
     </news:news>
   </url>
   <url>
@@ -199,6 +144,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/netanyahu-offers-eisenkot-first-turn-unity-government/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Netanyahu ofrece a su rival Eisenkot el primer turno como primer ministro en una última oferta de unidad</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/saudi-houthi-missile-exchange-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -207,6 +163,17 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Arabia Saudí intercepta un misil de crucero hutí dirigido a Riad mientras la guerra transfronteriza se intensifica</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/spain-votes-election-day-sanchez-feijoo-vox/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>España acude a las urnas mientras Sánchez lucha por sobrevivir y la extrema derecha mira al poder</news:title>
     </news:news>
   </url>
   <url>
@@ -229,39 +196,6 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Taiwán vota en elecciones locales mientras los cazas chinos rodean la isla</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/trump-victory-at-hand-iran-kuwait-drone-attack/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Trump dice a las tropas que la victoria sobre Irán está 'al alcance de la mano' mientras un mortífero ataque con drones en Kuwait agrava la crisis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/uk-contacts-100000-reservists-russia-threat/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Reino Unido escribe a 100.000 veteranos en su mayor campaña de preparación desde la Guerra Fría</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-air-force-cloud-one-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Piratas informáticos vulneran Cloud One, la plataforma en la nube de la Fuerza Aérea de EE. UU., y ponen en riesgo datos militares sensibles</news:title>
     </news:news>
   </url>
   <url>
@@ -298,36 +232,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/congo-ebola-passes-12000-cases-fighting-disrupts-response/</loc>
+    <loc>https://thecurtain.online/story/iran-used-starlink-attacks-us-forces/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Ebola Passes 12,000 Cases in Congo as Gunfire Drives Health Workers From the Front Line</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/dwp-cyber-incident-benefits-system-offline/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Britain's Benefits System Goes Offline as a Cyber Incident Hits the Department for Work and Pensions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/ecb-picks-hernandez-de-cos-next-president/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Europe Picks Spain's Pablo Hernández de Cos to Steer the Central Bank Through Stormy Waters</news:title>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Iran Used Starlink to Guide Attacks on American Forces, Washington Post Reports</news:title>
     </news:news>
   </url>
   <url>
@@ -342,6 +254,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/netanyahu-offers-eisenkot-first-turn-unity-government/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Netanyahu Offers Rival Eisenkot the First Turn as Prime Minister in a Last-Ditch Unity Bid</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/saudi-houthi-missile-exchange-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -350,6 +273,17 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Saudi Arabia Intercepts Houthi Cruise Missile Aimed at Riyadh as the Cross-Border War Escalates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/spain-votes-election-day-sanchez-feijoo-vox/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Spain Goes to the Polls as Sánchez Fights for Survival and the Far Right Eyes Power</news:title>
     </news:news>
   </url>
   <url>
@@ -372,39 +306,6 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Taiwan Votes in Local Elections as Chinese Warplanes Circle the Island</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/trump-victory-at-hand-iran-kuwait-drone-attack/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Trump Tells Troops Victory Over Iran Is "At Hand" as a Deadly Drone Attack in Kuwait Deepens the Crisis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/uk-contacts-100000-reservists-russia-threat/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Britain Writes to 100,000 Veterans in Its Biggest Readiness Drive Since the Cold War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/us-air-force-cloud-one-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Hackers Breach the US Air Force's Cloud One Platform, Putting Sensitive Military Data at Risk</news:title>
     </news:news>
   </url>
   <url>
@@ -441,36 +342,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/congo-ebola-passes-12000-cases-fighting-disrupts-response/</loc>
+    <loc>https://thecurtain.online/tr/story/iran-used-starlink-attacks-us-forces/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Kongo'da Ebola 12.000 Vakayı Aştı; Silah Sesleri Sağlık Çalışanlarını Cepheden Uzaklaştırdı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/dwp-cyber-incident-benefits-system-offline/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Siber Olay Çalışma ve Emeklilik Bakanlığını Vurunca İngiltere'nin Yardım Sistemi Çevrimdışı Kaldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/ecb-picks-hernandez-de-cos-next-president/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Avrupa, Merkez Bankasını Fırtınalı Sularda Yönlendirmesi İçin İspanya'dan Pablo Hernández de Cos'u Seçti</news:title>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>İran, Amerikan Güçlerine Yönelik Saldırıları Yönlendirmek İçin Starlink Kullandı, Diyor Washington Post</news:title>
     </news:news>
   </url>
   <url>
@@ -485,6 +364,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/netanyahu-offers-eisenkot-first-turn-unity-government/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Netanyahu, Son Çare Birlik Teklifinde Rakibi Eisenkot'a İlk Başbakanlık Turunu Önerdi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/saudi-houthi-missile-exchange-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -493,6 +383,17 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Suudi Arabistan, Riyad'a Yönelik Husi Seyir Füzesini Durdurdu; Sınır Ötesi Savaş Tırmanıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/spain-votes-election-day-sanchez-feijoo-vox/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>İspanya Sandığa Gidiyor: Sánchez Hayatta Kalma Mücadelesi Verirken Aşırı Sağ İktidara Göz Dikti</news:title>
     </news:news>
   </url>
   <url>
@@ -515,39 +416,6 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Tayvan, Çin Savaş Uçakları Ada Çevresinde Dolaşırken Yerel Seçimlerde Sandığa Gitti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/trump-victory-at-hand-iran-kuwait-drone-attack/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Trump Askerlere İran Karşısında Zaferin 'Yakında' Olduğunu Söyledi; Kuveyt'teki Ölümcül Drone Saldırısı Krizi Derinleştiriyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/uk-contacts-100000-reservists-russia-threat/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>İngiltere, Soğuk Savaş'tan Bu Yana En Büyük Hazırlık Hamlesinde 100.000 Gaziye Mektup Yazdı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/us-air-force-cloud-one-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>ABD Hava Kuvvetleri'nin Cloud One Bulut Platformu Hacklendi, Hassas Askeri Veriler Tehlikede</news:title>
     </news:news>
   </url>
   <url>
