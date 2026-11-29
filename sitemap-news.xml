@@ -78,6 +78,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/spain-election-pp-vox-majority-sanchez-concedes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Sánchez räumt Niederlage ein: PP und Vox gewinnen absolute Mehrheit in Spanien</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/spain-votes-election-day-sanchez-feijoo-vox/</loc>
     <news:news>
       <news:publication>
@@ -207,6 +218,17 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Arabia Saudí intercepta un misil de crucero hutí dirigido a Riad mientras la guerra transfronteriza se intensifica</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/spain-election-pp-vox-majority-sanchez-concedes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Sánchez reconoce la derrota: PP y Vox logran la mayoría absoluta en España</news:title>
     </news:news>
   </url>
   <url>
@@ -342,6 +364,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/spain-election-pp-vox-majority-sanchez-concedes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Sánchez Concedes Defeat as PP and Vox Win Absolute Majority in Spain</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/spain-votes-election-day-sanchez-feijoo-vox/</loc>
     <news:news>
       <news:publication>
@@ -471,6 +504,17 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Suudi Arabistan, Riyad'a Yönelik Husi Seyir Füzesini Durdurdu; Sınır Ötesi Savaş Tırmanıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/spain-election-pp-vox-majority-sanchez-concedes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Sánchez Yenilgiyi Kabul Etti: PP ve Vox İspanya'da Mutlak Çoğunluğu Kazandı</news:title>
     </news:news>
   </url>
   <url>
