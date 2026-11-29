@@ -12,6 +12,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/duterte-icc-trial-opens-the-hague/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Duterte muss sich seinen Anklägern stellen, während der historische IStGH-Prozess in Den Haag beginnt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/dwp-cyberattack-confirmed-benefits-pensions-offline/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Britisches Leistungssystem weiterhin offline, da Minister gezielten Cyberangriff auf das DWP bestätigen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/iran-used-starlink-attacks-us-forces/</loc>
     <news:news>
       <news:publication>
@@ -119,6 +141,28 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Una explosión junto a una escuela en Kunar, Afganistán, mata a siete alumnos y hiere a casi 100 personas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/duterte-icc-trial-opens-the-hague/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Duterte se enfrentará a sus acusadores cuando se abra el histórico juicio de la CPI en La Haya</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/dwp-cyberattack-confirmed-benefits-pensions-offline/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>El sistema de prestaciones británico sigue sin funcionar mientras los ministros confirman un ciberataque deliberado contra el DWP</news:title>
     </news:news>
   </url>
   <url>
@@ -232,6 +276,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/duterte-icc-trial-opens-the-hague/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Duterte to Face His Accusers as Historic ICC Trial Opens in The Hague</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/dwp-cyberattack-confirmed-benefits-pensions-offline/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Britain's Benefits System Still Offline as Ministers Confirm Deliberate Cyberattack on the DWP</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/iran-used-starlink-attacks-us-forces/</loc>
     <news:news>
       <news:publication>
@@ -339,6 +405,28 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>Afganistan'ın Kunar Vilayetinde Okul Yanında Patlama: 7 Öğrenci Öldü, Yaklaşık 100 Kişi Yaralandı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/duterte-icc-trial-opens-the-hague/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Duterte Tarihi UCM Davası Lahey'de Açılırken Suçlayıcılarıyla Yüzleşecek</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/dwp-cyberattack-confirmed-benefits-pensions-offline/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Bakanlar DWP'ye Kasıtlı Siber Saldırıyı Doğrularken İngiltere'nin Sosyal Yardım Sistemi Hâlâ Çevrimdışı</news:title>
     </news:news>
   </url>
   <url>
