@@ -23,6 +23,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/houthi-strike-al-thuwaylah-60-soldiers-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Huthi-Raketenangriff tötet 60 jemenitische Soldaten an der saudischen Grenze</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/india-delimitation-bill-lok-sabha-850-seats-gdp-growth/</loc>
     <news:news>
       <news:publication>
@@ -141,6 +152,17 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>Estonia cierra su frontera con Rusia: soldados levantan barreras de hormigón tras un plan de sabotaje</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/houthi-strike-al-thuwaylah-60-soldiers-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Un ataque con misiles hutí mata a 60 soldados yemeníes en la frontera saudí</news:title>
     </news:news>
   </url>
   <url>
@@ -265,6 +287,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/houthi-strike-al-thuwaylah-60-soldiers-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Houthi Missile Strike Kills 60 Yemeni Soldiers Across the Saudi Border</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/india-delimitation-bill-lok-sabha-850-seats-gdp-growth/</loc>
     <news:news>
       <news:publication>
@@ -383,6 +416,17 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>Estonya, Sabotaj Planı Sonrası Rusya ile Sınırını Kapatıyor: Askerler Beton Bariyerler Kuruyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/houthi-strike-al-thuwaylah-60-soldiers-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Husi Füze Saldırısı Suudi Sınırında 60 Yemen Askerini Öldürdü</news:title>
     </news:news>
   </url>
   <url>
