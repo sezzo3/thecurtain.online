@@ -9,6 +9,30 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Kim Jong Un llega a Pekín para su primera visita de Estado mientras sube la cotización de Pionyang</title>
+      <link>https://thecurtain.online/es/story/kim-jong-un-first-state-visit-china-xi-jinping/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/kim-jong-un-first-state-visit-china-xi-jinping/</guid>
+      <description>Kim Jong Un viaja a Pekín en visita de Estado a China, la primera de un líder norcoreano en 44 años, mientras Pionyang busca coordinar su mensaje a Washington antes de la cumbre del G20 en Miami…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+    </item>
+    <item>
+      <title>Los Ángeles se prepara para inundaciones que amenazan vidas mientras una tormenta poco común sigue al terremoto del fin de semana</title>
+      <link>https://thecurtain.online/es/story/los-angeles-braces-life-threatening-storm-after-earthquake/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/los-angeles-braces-life-threatening-storm-after-earthquake/</guid>
+      <description>Los Ángeles se prepara para inundaciones repentinas que amenazan vidas mientras una rara tormenta de nivel cuatro se abate sobre el sur de California, días después de un terremoto de magnitud 5,0 y una semana después de que mareas récord inundaran la costa…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+    </item>
+    <item>
+      <title>India se dispone a redibujar su Parlamento hasta 850 escaños mientras el crecimiento llega al 7,9%</title>
+      <link>https://thecurtain.online/es/story/india-delimitation-bill-lok-sabha-850-seats-gdp-growth/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/india-delimitation-bill-lok-sabha-850-seats-gdp-growth/</guid>
+      <description>El Gobierno de India ha presentado proyectos de ley para ampliar la Lok Sabha de 543 a unos 850 escaños y desbloquear la reserva para mujeres, mientras nuevos datos muestran que la economía creció un 7,9 por ciento en el trimestre de julio a septiembre…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+    </item>
+    <item>
       <title>España gira a la derecha: Sánchez dimite y la ultraderecha entra en el Gobierno por primera vez desde Franco</title>
       <link>https://thecurtain.online/es/story/spain-turns-right-sanchez-quits-vox-enters-government/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/spain-turns-right-sanchez-quits-vox-enters-government/</guid>
@@ -143,30 +167,6 @@
       <description>España vota el domingo con el conservador Partido Popular ligeramente por delante en las encuestas y la ultraderechista Vox a punto de casi duplicar sus escaños, mientras Pedro Sánchez insiste en que aún puede desafiar los sondeos…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-11-28</dc:date>
-    </item>
-    <item>
-      <title>Zelenski compara al “amigo” Putin de Trump con Hitler mientras las conversaciones de paz sobre Ucrania se estancan</title>
-      <link>https://thecurtain.online/es/story/zelenskyy-rebukes-trump-friend-putin-peace-talks-stuck/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/zelenskyy-rebukes-trump-friend-putin-peace-talks-stuck/</guid>
-      <description>Volodímir Zelenski comparó la descripción de Vladímir Putin como “amigo” por parte de Donald Trump con llamar amigo a Hitler, mientras los enviados de Estados Unidos admiten que la cuestión territorial en las conversaciones de paz sobre Ucrania está estancada…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-28</dc:date>
-    </item>
-    <item>
-      <title>Piratas informáticos vulneran Cloud One, la plataforma en la nube de la Fuerza Aérea de EE. UU., y ponen en riesgo datos militares sensibles</title>
-      <link>https://thecurtain.online/es/story/us-air-force-cloud-one-breach/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/us-air-force-cloud-one-breach/</guid>
-      <description>Piratas informáticos han vulnerado Cloud One, la plataforma insignia de computación en la nube de la Fuerza Aérea de Estados Unidos, lo que podría poner en peligro datos sensibles tácticos, de personal y de logística, informó Reuters citando a tres personas familiarizadas con el asunto…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-27</dc:date>
-    </item>
-    <item>
-      <title>El sistema de prestaciones británico se cae tras un ciberincidente en el Departamento de Trabajo y Pensiones</title>
-      <link>https://thecurtain.online/es/story/dwp-cyber-incident-benefits-system-offline/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/dwp-cyber-incident-benefits-system-offline/</guid>
-      <description>El sistema de prestaciones británico se ha caído parcialmente después de que el Departamento de Trabajo y Pensiones detectara un ciberincidente en sus sistemas; los servicios en línea se cerraron como precaución mientras los pagos continúan con normalidad…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-27</dc:date>
     </item>
   </channel>
 </rss>

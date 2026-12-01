@@ -9,6 +9,30 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Kim Jong Un Arrives in Beijing for His First State Visit as Pyongyang's Stock Rises</title>
+      <link>https://thecurtain.online/story/kim-jong-un-first-state-visit-china-xi-jinping/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/kim-jong-un-first-state-visit-china-xi-jinping/</guid>
+      <description>Kim Jong Un is travelling to Beijing for a state visit to China, the first by a North Korean leader in 44 years, as Pyongyang seeks to coordinate its message to Washington ahead of the G20 summit in Miami.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+    </item>
+    <item>
+      <title>Los Angeles Braces for Life-Threatening Floods as a Rare Storm Follows the Weekend Quake</title>
+      <link>https://thecurtain.online/story/los-angeles-braces-life-threatening-storm-after-earthquake/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/los-angeles-braces-life-threatening-storm-after-earthquake/</guid>
+      <description>Los Angeles is bracing for life-threatening flash flooding as a rare level-four storm bears down on Southern California, days after a magnitude 5.0 earthquake and a week after record tides flooded the coast.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+    </item>
+    <item>
+      <title>India Moves to Redraw Its Parliament to 850 Seats as Growth Hits 7.9%</title>
+      <link>https://thecurtain.online/story/india-delimitation-bill-lok-sabha-850-seats-gdp-growth/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/india-delimitation-bill-lok-sabha-850-seats-gdp-growth/</guid>
+      <description>India's government has tabled bills to expand the Lok Sabha from 543 to about 850 seats and unlock women's reservation, as new data showed the economy growing 7.9 per cent in the July–September quarter.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-01</dc:date>
+    </item>
+    <item>
       <title>Spain Turns Right as Sánchez Quits and the Far Right Enters Government for the First Time Since Franco</title>
       <link>https://thecurtain.online/story/spain-turns-right-sanchez-quits-vox-enters-government/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/spain-turns-right-sanchez-quits-vox-enters-government/</guid>
@@ -143,30 +167,6 @@
       <description>Spain votes on Sunday with the conservative People's Party narrowly ahead in the polls and the far-right Vox set to nearly double its seats, as Pedro Sánchez insists he can still defy the polls.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-11-28</dc:date>
-    </item>
-    <item>
-      <title>Zelenskyy Likens Trump's "Friend" Putin to Hitler as Ukraine Peace Talks Hit a Dead End</title>
-      <link>https://thecurtain.online/story/zelenskyy-rebukes-trump-friend-putin-peace-talks-stuck/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/zelenskyy-rebukes-trump-friend-putin-peace-talks-stuck/</guid>
-      <description>Volodymyr Zelenskyy has likened Donald Trump's description of Vladimir Putin as a 'friend' to calling Hitler a friend, as US envoys admit the territorial question in the Ukraine peace talks is stuck.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-28</dc:date>
-    </item>
-    <item>
-      <title>Hackers Breach the US Air Force's Cloud One Platform, Putting Sensitive Military Data at Risk</title>
-      <link>https://thecurtain.online/story/us-air-force-cloud-one-breach/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/us-air-force-cloud-one-breach/</guid>
-      <description>Hackers have breached Cloud One, the US Air Force's flagship cloud computing platform, potentially jeopardising sensitive tactical, personnel and logistics data, Reuters reported, citing three people familiar with the matter.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-27</dc:date>
-    </item>
-    <item>
-      <title>Britain's Benefits System Goes Offline as a Cyber Incident Hits the Department for Work and Pensions</title>
-      <link>https://thecurtain.online/story/dwp-cyber-incident-benefits-system-offline/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/dwp-cyber-incident-benefits-system-offline/</guid>
-      <description>Britain's benefits system went partially offline after the Department for Work and Pensions found a cyber incident in its systems, taking online services down as a precaution while payments continue as normal.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-27</dc:date>
     </item>
   </channel>
 </rss>
