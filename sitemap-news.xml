@@ -100,6 +100,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/michael-caine-dies-93/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Michael Caine, zweifacher Oscar-Preisträger und Filmlegende, stirbt mit 93</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/pakistan-troops-saudi-arabia-houthi-threat/</loc>
     <news:news>
       <news:publication>
@@ -229,6 +240,17 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>Más de 100 muertos al volcar un barco de migrantes frente a Mauritania rumbo a España</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/michael-caine-dies-93/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Michael Caine, ganador de dos Óscar y leyenda del cine, muere a los 93 años</news:title>
     </news:news>
   </url>
   <url>
@@ -364,6 +386,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/michael-caine-dies-93/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Michael Caine, Two-Time Oscar Winner and Screen Legend, Dies at 93</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/pakistan-troops-saudi-arabia-houthi-threat/</loc>
     <news:news>
       <news:publication>
@@ -493,6 +526,17 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>Moritanya Açıklarında Alabora Olan Göçmen Teknesinde 100'den Fazla Kişi Öldü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/michael-caine-dies-93/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>İki Oscar'lı Efsane Oyuncu Michael Caine 93 Yaşında Hayatını Kaybetti</news:title>
     </news:news>
   </url>
   <url>
