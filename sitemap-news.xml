@@ -78,6 +78,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/mauritania-migrant-boat-capsizes-100-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Mehr als 100 Tote, als Migrantenboot vor Mauretanien auf dem Weg nach Spanien kentert</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/pakistan-troops-saudi-arabia-houthi-threat/</loc>
     <news:news>
       <news:publication>
@@ -185,6 +196,17 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>Los Ángeles se prepara para inundaciones que amenazan vidas mientras una tormenta poco común sigue al terremoto del fin de semana</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/mauritania-migrant-boat-capsizes-100-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Más de 100 muertos al volcar un barco de migrantes frente a Mauritania rumbo a España</news:title>
     </news:news>
   </url>
   <url>
@@ -298,6 +320,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/mauritania-migrant-boat-capsizes-100-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>More Than 100 Dead as Migrant Boat Capsizes Off Mauritania on Its Way to Spain</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/pakistan-troops-saudi-arabia-houthi-threat/</loc>
     <news:news>
       <news:publication>
@@ -405,6 +438,17 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>Los Angeles Hafta Sonu Depreminin Ardından Gelen Nadir Fırtınayla Hayatı Tehdit Eden Sellere Hazırlanıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/mauritania-migrant-boat-capsizes-100-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Moritanya Açıklarında Alabora Olan Göçmen Teknesinde 100'den Fazla Kişi Öldü</news:title>
     </news:news>
   </url>
   <url>
