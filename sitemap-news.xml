@@ -1,6 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/de/story/amazon-ergo-open-weight-model/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Amazon verschenkt sein größtes KI-Modell: Ergo nimmt den Wettlauf der offenen Modelle mit China auf</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/estonia-seals-russia-border-sabotage-plot/</loc>
     <news:news>
       <news:publication>
@@ -78,6 +89,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/nvidia-huang-testifies-congress-china-spy-affair/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Nach zwölf Stunden vor dem Kongress: Nvidias Jensen Huang überzeugt die Abgeordneten in der China-Spionageaffäre nicht</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/prabowo-accuses-former-police-chief-treason-plot/</loc>
     <news:news>
       <news:publication>
@@ -130,6 +152,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Israelische Siedler zünden in der Nacht Kirchen im Westjordanland an, als die Adventszeit beginnt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/amazon-ergo-open-weight-model/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Amazon regala su mayor modelo de IA hasta la fecha: Ergo lleva la carrera de los pesos abiertos hasta China</news:title>
     </news:news>
   </url>
   <url>
@@ -210,6 +243,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/nvidia-huang-testifies-congress-china-spy-affair/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Tras 12 horas ante el Congreso, Jensen Huang, de Nvidia, deja a los legisladores sin convencer sobre el caso de la presunta espía china</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/prabowo-accuses-former-police-chief-treason-plot/</loc>
     <news:news>
       <news:publication>
@@ -262,6 +306,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Colonizadores israelíes queman iglesias de Cisjordania en ataques nocturnos al comenzar el Adviento</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/amazon-ergo-open-weight-model/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Amazon Gives Away Its Biggest AI Model Yet as Ergo Takes the Open-Weight Race to China</news:title>
     </news:news>
   </url>
   <url>
@@ -342,6 +397,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/nvidia-huang-testifies-congress-china-spy-affair/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>After 12 Hours Before Congress, Nvidia's Jensen Huang Leaves Lawmakers Unconvinced on the China Spy Affair</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/prabowo-accuses-former-police-chief-treason-plot/</loc>
     <news:news>
       <news:publication>
@@ -394,6 +460,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Israeli Settlers Burn West Bank Churches in Overnight Arson Attacks as Advent Begins</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/amazon-ergo-open-weight-model/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Amazon En Büyük Yapay Zekâ Modelini Bedava Veriyor: Ergo, Açık Ağırlık Yarışını Çin'e Taşıyor</news:title>
     </news:news>
   </url>
   <url>
@@ -471,6 +548,17 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>İki Oscar'lı Efsane Oyuncu Michael Caine 93 Yaşında Hayatını Kaybetti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/nvidia-huang-testifies-congress-china-spy-affair/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Kongre'de 12 Saat Geçiren Nvidia CEO'su Jensen Huang, Çin Casusluk Olayında Milletvekillerini İkna Edemedi</news:title>
     </news:news>
   </url>
   <url>

@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/tr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Kongre'de 12 Saat Geçiren Nvidia CEO'su Jensen Huang, Çin Casusluk Olayında Milletvekillerini İkna Edemedi</title>
+      <link>https://thecurtain.online/tr/story/nvidia-huang-testifies-congress-china-spy-affair/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/nvidia-huang-testifies-congress-china-spy-affair/</guid>
+      <description>Nvidia CEO'su Jensen Huang, 12 saat süren kapalı oturumda Çin için casusluk yaptığından şüphelenilen kadına sır verdiğine inanmadığını Kongre'ye söyledi; her iki partiden milletvekiller de onu, yönlendirilen çipler konusunda 'kasıtlı körlükle' suçladı…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+    </item>
+    <item>
+      <title>Amazon En Büyük Yapay Zekâ Modelini Bedava Veriyor: Ergo, Açık Ağırlık Yarışını Çin'e Taşıyor</title>
+      <link>https://thecurtain.online/tr/story/amazon-ergo-open-weight-model/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/amazon-ergo-open-weight-model/</guid>
+      <description>Amazon, ilk açık ağırlıklı yapay zekâ modeli Ergo'yu çıkardı; kodlama ve yapay zekâ ajanları için geliştirilen, 1,1 trilyon parametreli bu sistemi herkes ücretsiz indirebiliyor — ve kendi kıyaslamalarında yalnızca Çin'in Kimi'sinin gerisinde kalıyor…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+    </item>
+    <item>
       <title>Rusya, Kyiv'i Gündüz Bombardımanıyla Vurdu: Altı Ölü, İngiliz Büyükelçisinin Konutu Hasar Gördü</title>
       <link>https://thecurtain.online/tr/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</guid>
@@ -39,6 +55,14 @@
       <description>Zor durumdaki bir tekstil üreticisini 1,2 trilyon dolarlık Berkshire Hathaway imparatorluğuna dönüştüren 'Omaha Kâhini' Warren Buffett, 96 yaşında huzur içinde hayatını kaybetti; haberi şirket duyurdu…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-02</dc:date>
+    </item>
+    <item>
+      <title>Kim Jong Un İlk Devlet Ziyareti İçin Pekin'e Gidiyor: Pyongyang'ın Yıldızı Yükseliyor</title>
+      <link>https://thecurtain.online/tr/story/kim-jong-un-first-state-visit-china-xi-jinping/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/kim-jong-un-first-state-visit-china-xi-jinping/</guid>
+      <description>Kim Jong Un, 44 yıldır bir Kuzey Kore liderinin yaptığı ilk devlet ziyareti için Çin'e, Pekin'e gidiyor; Pyongyang, Miami'deki G20 zirvesi öncesinde Washington'a vereceği mesajı koordine etmeye çalışıyor…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-01</dc:date>
     </item>
     <item>
       <title>İki Oscar'lı Efsane Oyuncu Michael Caine 93 Yaşında Hayatını Kaybetti</title>
@@ -77,14 +101,6 @@
       <link>https://thecurtain.online/tr/story/prabowo-accuses-former-police-chief-treason-plot/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/prabowo-accuses-former-police-chief-treason-plot/</guid>
       <description>Endonezya Devlet Başkanı Prabowo Subianto, eski emniyet müdürünü ülkeyi sarsan bir ihanet davasında kendisini öldürmeyi planlamakla suçladı; iddiası için hiçbir kanıt sunmadı…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-01</dc:date>
-    </item>
-    <item>
-      <title>Kim Jong Un İlk Devlet Ziyareti İçin Pekin'e Gidiyor: Pyongyang'ın Yıldızı Yükseliyor</title>
-      <link>https://thecurtain.online/tr/story/kim-jong-un-first-state-visit-china-xi-jinping/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/kim-jong-un-first-state-visit-china-xi-jinping/</guid>
-      <description>Kim Jong Un, 44 yıldır bir Kuzey Kore liderinin yaptığı ilk devlet ziyareti için Çin'e, Pekin'e gidiyor; Pyongyang, Miami'deki G20 zirvesi öncesinde Washington'a vereceği mesajı koordine etmeye çalışıyor…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-01</dc:date>
     </item>
@@ -149,22 +165,6 @@
       <link>https://thecurtain.online/tr/story/spain-election-pp-vox-majority-sanchez-concedes/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/spain-election-pp-vox-majority-sanchez-concedes/</guid>
       <description>Pedro Sánchez, Halk Partisi'nin 134, Vox'un 53 sandalye kazanmasının ardından yenilgiyi kabul etti; sağın toplam 187 sandalyesi 176 barajını aşıyor — sekiz yıllık Sosyalist iktidar sona ererken aşırı sağ, demokrasinin dönüşünden bu yana ilk kez İspanya'da ulusal hükümete girmeye hazırlanıyor…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-29</dc:date>
-    </item>
-    <item>
-      <title>Bakanlar DWP'ye Kasıtlı Siber Saldırıyı Doğrularken İngiltere'nin Sosyal Yardım Sistemi Hâlâ Çevrimdışı</title>
-      <link>https://thecurtain.online/tr/story/dwp-cyberattack-confirmed-benefits-pensions-offline/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/dwp-cyberattack-confirmed-benefits-pensions-offline/</guid>
-      <description>Bakanlar kesintinin kasıtlı bir siber saldırıdan kaynaklandığını doğrularken, Çalışma ve Emeklilik Bakanlığı'nın çevrimiçi hizmetleri pazar günü hâlâ kapalıydı ve milyonlarca kişi emeklilik maaşlarını ve sosyal yardımlarını yönetemiyordu…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-29</dc:date>
-    </item>
-    <item>
-      <title>Duterte Tarihi UCM Davası Lahey'de Açılırken Suçlayıcılarıyla Yüzleşecek</title>
-      <link>https://thecurtain.online/tr/story/duterte-icc-trial-opens-the-hague/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/duterte-icc-trial-opens-the-hague/</guid>
-      <description>Eski Filipinler devlet başkanı Rodrigo Duterte, pazartesi günü Lahey'de Uluslararası Ceza Mahkemesi önünde yargılanacak; 30 bine kadar kişinin öldürüldüğü uyuşturucu karşıtı kampanyayla bağlantılı olarak insanlığa karşı üç suçlamayla karşı karşıya…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-11-29</dc:date>
     </item>
