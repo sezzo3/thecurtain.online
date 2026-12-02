@@ -89,6 +89,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Russland beschießt Kiew bei Tageslicht: Sechs Tote, Residenz des britischen Botschafters beschädigt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/trump-turkey-f35-s400-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Trump bietet der Türkei die F-35 an — nach sieben Jahren, falls Ankara die russischen S-400 aufgibt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
     <news:news>
       <news:publication>
@@ -97,6 +119,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Warren Buffett, das ‚Orakel von Omaha‘, stirbt mit 96 Jahren</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/west-bank-churches-arson-taybeh-aboud/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Israelische Siedler zünden in der Nacht Kirchen im Westjordanland an, als die Adventszeit beginnt</news:title>
     </news:news>
   </url>
   <url>
@@ -188,6 +221,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Rusia bombardea Kyiv a plena luz del día: seis muertos y daños en la residencia del embajador británico</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/trump-turkey-f35-s400-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Trump ofrece a Turquía el F-35 tras siete años, si Ankara renuncia a sus S-400 rusos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
     <news:news>
       <news:publication>
@@ -196,6 +251,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Warren Buffett, el ‚Oráculo de Omaha‘, muere a los 96 años</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/west-bank-churches-arson-taybeh-aboud/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Colonizadores israelíes queman iglesias de Cisjordania en ataques nocturnos al comenzar el Adviento</news:title>
     </news:news>
   </url>
   <url>
@@ -287,6 +353,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Russia Pounds Kyiv in Rare Daylight Barrage, Killing Six and Damaging the British Ambassador's Residence</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/trump-turkey-f35-s400-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Trump Offers Turkey the F-35 After Seven Years, if Ankara Gives Up Its Russian S-400s</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
     <news:news>
       <news:publication>
@@ -295,6 +383,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Warren Buffett, the 'Oracle of Omaha,' Dies at 96</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/west-bank-churches-arson-taybeh-aboud/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Israeli Settlers Burn West Bank Churches in Overnight Arson Attacks as Advent Begins</news:title>
     </news:news>
   </url>
   <url>
@@ -386,6 +485,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Rusya, Kyiv'i Gündüz Bombardımanıyla Vurdu: Altı Ölü, İngiliz Büyükelçisinin Konutu Hasar Gördü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/trump-turkey-f35-s400-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Trump: Türkiye S-400'lerden Vazgeçerse F-35'leri Alacak — Yedi Yıllık Kriz Sona Eriyor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
     <news:news>
       <news:publication>
@@ -394,6 +515,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>'Omaha Kâhini' Warren Buffett 96 Yaşında Hayatını Kaybetti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/west-bank-churches-arson-taybeh-aboud/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>İsrailli Yerleşimciler, Advent Başlarken Batı Şeria'daki Kiliseleri Gece Kundakladı</news:title>
     </news:news>
   </url>
 </urlset>
