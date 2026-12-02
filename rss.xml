@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Warren Buffett, the 'Oracle of Omaha,' Dies at 96</title>
+      <link>https://thecurtain.online/story/warren-buffett-dies-96-oracle-of-omaha/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/warren-buffett-dies-96-oracle-of-omaha/</guid>
+      <description>Warren Buffett, the 'Oracle of Omaha' who turned a struggling textile maker into a $1.2 trillion Berkshire Hathaway empire, has died peacefully at 96, the company has announced…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+    </item>
+    <item>
       <title>Michael Caine, Two-Time Oscar Winner and Screen Legend, Dies at 93</title>
       <link>https://thecurtain.online/story/michael-caine-dies-93/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/michael-caine-dies-93/</guid>
@@ -159,14 +167,6 @@
       <description>Benjamin Netanyahu has offered to let his rival Gadi Eisenkot serve first as prime minister in a unity government, a dramatic concession as the former military chief closes in on a coalition that could oust Israel's longest-serving leader.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-11-29</dc:date>
-    </item>
-    <item>
-      <title>Myanmar Military Airstrikes Kill Dozens of Civilians at a Wedding and a School</title>
-      <link>https://thecurtain.online/story/myanmar-airstrikes-wedding-school-dozens-killed/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/myanmar-airstrikes-wedding-school-dozens-killed/</guid>
-      <description>Myanmar's military killed dozens of civilians in three days of airstrikes, hitting a wedding in Moe Bye, a school and monastery in Magway, and a residential area in Mrauk-U — a week after the International Court of Justice ruled Myanmar committed genocide against the Rohingya.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-28</dc:date>
     </item>
   </channel>
 </rss>

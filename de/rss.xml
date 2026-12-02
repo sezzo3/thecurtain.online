@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Warren Buffett, das ‚Orakel von Omaha‘, stirbt mit 96 Jahren</title>
+      <link>https://thecurtain.online/de/story/warren-buffett-dies-96-oracle-of-omaha/</link>
+      <guid isPermaLink="true">https://thecurtain.online/de/story/warren-buffett-dies-96-oracle-of-omaha/</guid>
+      <description>Warren Buffett, das ‚Orakel von Omaha‘, der aus einem angeschlagenen Textilhersteller das 1,2 Billionen Dollar schwere Berkshire-Hathaway-Imperium machte, ist im Alter von 96 Jahren friedlich gestorben, wie das Unternehmen mitteilte…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+    </item>
+    <item>
       <title>Michael Caine, zweifacher Oscar-Preisträger und Filmlegende, stirbt mit 93</title>
       <link>https://thecurtain.online/de/story/michael-caine-dies-93/</link>
       <guid isPermaLink="true">https://thecurtain.online/de/story/michael-caine-dies-93/</guid>
@@ -159,14 +167,6 @@
       <description>Benjamin Netanjahu, der um sein Amt fürchtet, hat seinem Rivalen Gadi Eisenkot angeboten, in einer Regierung der nationalen Einheit zuerst Premierminister zu sein…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-11-29</dc:date>
-    </item>
-    <item>
-      <title>Luftangriffe in Myanmar töten Dutzende Zivilisten bei einer Hochzeit und in einer Schule</title>
-      <link>https://thecurtain.online/de/story/myanmar-airstrikes-wedding-school-dozens-killed/</link>
-      <guid isPermaLink="true">https://thecurtain.online/de/story/myanmar-airstrikes-wedding-school-dozens-killed/</guid>
-      <description>Myanmars Militär hat bei drei Tagen Luftangriffen Dutzende Zivilisten getötet: Eine Hochzeit in Moe Bye, eine Schule mit Kloster in Magway und ein Wohnviertel in Mrauk-U wurden getroffen — eine Woche nachdem der Internationale Gerichtshof Myanmar des Völkermords an den Rohingya für schuldig befunden hat…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-28</dc:date>
     </item>
   </channel>
 </rss>

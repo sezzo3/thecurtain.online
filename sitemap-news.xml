@@ -1,17 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://thecurtain.online/de/story/duterte-icc-trial-opens-drug-war-charges/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Duterte steht endlich vor Gericht: Sein IStGH-Prozess wegen der Toten des Drogenkriegs beginnt</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/estonia-seals-russia-border-sabotage-plot/</loc>
     <news:news>
       <news:publication>
@@ -42,28 +31,6 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>Indien will sein Parlament auf 850 Sitze vergrößern, während das Wachstum 7,9 Prozent erreicht</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Minen in der Straße von Hormus: Iran meldet dritten Tankertreffer, während Amerika seine Minenleger-Drohne zerstört</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/israel-approves-gaza-stabilisation-force/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Israel genehmigt erste ausländische Truppen für Gaza zur Entwaffnung der Hamas – Bewährungsprobe für Trumps Friedensplan</news:title>
     </news:news>
   </url>
   <url>
@@ -111,17 +78,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/pakistan-troops-saudi-arabia-houthi-threat/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Pakistan entsendet Truppen nach Saudi-Arabien, während die Huthis Häfen am Roten Meer bedrohen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/prabowo-accuses-former-police-chief-treason-plot/</loc>
     <news:news>
       <news:publication>
@@ -133,25 +89,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/spain-turns-right-sanchez-quits-vox-enters-government/</loc>
+    <loc>https://thecurtain.online/de/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Spanien rückt nach rechts: Sánchez tritt ab, die extreme Rechte zieht erstmals seit Franco in die Regierung ein</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/duterte-icc-trial-opens-drug-war-charges/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Duterte por fin ante la justicia: se abre su juicio en la CPI por los muertos de la guerra contra las drogas</news:title>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Warren Buffett, das ‚Orakel von Omaha‘, stirbt mit 96 Jahren</news:title>
     </news:news>
   </url>
   <url>
@@ -185,28 +130,6 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>India se dispone a redibujar su Parlamento hasta 850 escaños mientras el crecimiento llega al 7,9%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Minas en el estrecho de Ormuz: Irán afirma que un tercer petrolero fue alcanzado mientras Estados Unidos destruye su dron minador</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/israel-approves-gaza-stabilisation-force/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Israel aprueba las primeras tropas extranjeras para Gaza para desarmar a Hamás, a prueba el plan de paz de Trump</news:title>
     </news:news>
   </url>
   <url>
@@ -254,17 +177,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/pakistan-troops-saudi-arabia-houthi-threat/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Pakistán envía tropas a Arabia Saudí mientras los hutíes amenazan los puertos del mar Rojo</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/prabowo-accuses-former-police-chief-treason-plot/</loc>
     <news:news>
       <news:publication>
@@ -276,25 +188,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/spain-turns-right-sanchez-quits-vox-enters-government/</loc>
+    <loc>https://thecurtain.online/es/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>España gira a la derecha: Sánchez dimite y la ultraderecha entra en el Gobierno por primera vez desde Franco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/duterte-icc-trial-opens-drug-war-charges/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Duterte Faces Justice at Last as His ICC Trial Opens Over the Philippines' Drug War Dead</news:title>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Warren Buffett, el ‚Oráculo de Omaha‘, muere a los 96 años</news:title>
     </news:news>
   </url>
   <url>
@@ -328,28 +229,6 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>India Moves to Redraw Its Parliament to 850 Seats as Growth Hits 7.9%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Mines in the Strait of Hormuz: Iran Claims a Third Tanker Hit as America Strikes Its Mine-Laying Drone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/israel-approves-gaza-stabilisation-force/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Israel Approves First Foreign Troops for Gaza to Disarm Hamas in Test of Trump's Peace Plan</news:title>
     </news:news>
   </url>
   <url>
@@ -397,17 +276,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/pakistan-troops-saudi-arabia-houthi-threat/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Pakistan Sends Troops to Saudi Arabia as Houthis Threaten Red Sea Ports</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/prabowo-accuses-former-police-chief-treason-plot/</loc>
     <news:news>
       <news:publication>
@@ -419,25 +287,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/spain-turns-right-sanchez-quits-vox-enters-government/</loc>
+    <loc>https://thecurtain.online/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Spain Turns Right as Sánchez Quits and the Far Right Enters Government for the First Time Since Franco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/duterte-icc-trial-opens-drug-war-charges/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Duterte Sonunda Adalet Önünde: Uyuşturucu Savaşı Cinayetleri Davası Lahey'de Açıldı</news:title>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Warren Buffett, the 'Oracle of Omaha,' Dies at 96</news:title>
     </news:news>
   </url>
   <url>
@@ -471,28 +328,6 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>Hindistan Büyüme Yüzde 7,9'a Ulaşırken Parlamentosunu 850 Sandalyeye Çıkarmak İçin Haritayı Yeniden Çiziyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Hürmüz Boğazı'nda Mayınlar: İran Üçüncü Tankerin Vurulduğunu İddia Ederken Amerika Mayın Döşeyen Dronu Vurdu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/israel-approves-gaza-stabilisation-force/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>İsrail, Hamas'ı Silahsızlandırmak İçin Gazze'ye İlk Yabancı Birlikleri Onayladı: Trump'ın Barış Planı Sınanıyor</news:title>
     </news:news>
   </url>
   <url>
@@ -540,17 +375,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/pakistan-troops-saudi-arabia-houthi-threat/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Pakistan, Husiler Kızıldeniz Limanlarını Tehdit Ederken Suudi Arabistan'a Asker Gönderdi</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/prabowo-accuses-former-police-chief-treason-plot/</loc>
     <news:news>
       <news:publication>
@@ -562,14 +386,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/spain-turns-right-sanchez-quits-vox-enters-government/</loc>
+    <loc>https://thecurtain.online/tr/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>İspanya Sağa Döndü: Sánchez Bıraktı, Aşırı Sağ Franco'dan Bu Yana İlk Kez Hükümete Giriyor</news:title>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>'Omaha Kâhini' Warren Buffett 96 Yaşında Hayatını Kaybetti</news:title>
     </news:news>
   </url>
 </urlset>
