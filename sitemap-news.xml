@@ -100,6 +100,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/papua-riots-arson-17-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Mindestens 17 Tote, als nach Unabhängigkeits-Protesten Gewalt über Indonesiens Papua-Region hereinbricht</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/prabowo-accuses-former-police-chief-treason-plot/</loc>
     <news:news>
       <news:publication>
@@ -251,6 +262,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Tras 12 horas ante el Congreso, Jensen Huang, de Nvidia, deja a los legisladores sin convencer sobre el caso de la presunta espía china</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/papua-riots-arson-17-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Al menos 17 muertos tras la violencia en la región indonesia de Papúa después de las protestas por el aniversario de la independencia</news:title>
     </news:news>
   </url>
   <url>
@@ -408,6 +430,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/papua-riots-arson-17-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>At Least 17 Dead as Violence Sweeps Indonesia's Papua Region After Independence Anniversary Protests</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/prabowo-accuses-former-police-chief-treason-plot/</loc>
     <news:news>
       <news:publication>
@@ -559,6 +592,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Kongre'de 12 Saat Geçiren Nvidia CEO'su Jensen Huang, Çin Casusluk Olayında Milletvekillerini İkna Edemedi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/papua-riots-arson-17-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Bağımsızlık Yıl Dönümü Protestolarının Ardından Endonezya'nın Papua Bölgesinde Şiddet: En Az 17 Ölü</news:title>
     </news:news>
   </url>
   <url>

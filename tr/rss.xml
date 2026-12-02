@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/tr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Bağımsızlık Yıl Dönümü Protestolarının Ardından Endonezya'nın Papua Bölgesinde Şiddet: En Az 17 Ölü</title>
+      <link>https://thecurtain.online/tr/story/papua-riots-arson-17-dead/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/papua-riots-arson-17-dead/</guid>
+      <description>Endonezya'nın Papua bölgesinde kalabalıklar binaları, dükkânları ve araçları ateşe verdi; bağımsızlık ilanının 1961 yıl dönümünü anan protestolardan bir gün sonra çıkan olaylarda en az 17 kişi öldü…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-02</dc:date>
+    </item>
+    <item>
       <title>Moritanya Açıklarında Alabora Olan Göçmen Teknesinde Ölü Sayısı En Az 224'e Yükseldi</title>
       <link>https://thecurtain.online/tr/story/mauritania-migrant-boat-capsizes-100-dead/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/mauritania-migrant-boat-capsizes-100-dead/</guid>
@@ -159,14 +167,6 @@
       <description>Pakistan, Yemen'deki Husilerin Cidde'yi ve Suudi Arabistan'ın Kızıldeniz'deki tüm limanlarını vurmakla tehdit etmesi üzerine krallığın savunmasını güçlendirmek için Suudi Arabistan'a asker gönderdi; yeni Mekke savunma paktının ilk açık sınavı…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-11-30</dc:date>
-    </item>
-    <item>
-      <title>Sánchez Yenilgiyi Kabul Etti: PP ve Vox İspanya'da Mutlak Çoğunluğu Kazandı</title>
-      <link>https://thecurtain.online/tr/story/spain-election-pp-vox-majority-sanchez-concedes/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/spain-election-pp-vox-majority-sanchez-concedes/</guid>
-      <description>Pedro Sánchez, Halk Partisi'nin 134, Vox'un 53 sandalye kazanmasının ardından yenilgiyi kabul etti; sağın toplam 187 sandalyesi 176 barajını aşıyor — sekiz yıllık Sosyalist iktidar sona ererken aşırı sağ, demokrasinin dönüşünden bu yana ilk kez İspanya'da ulusal hükümete girmeye hazırlanıyor…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-29</dc:date>
     </item>
   </channel>
 </rss>
