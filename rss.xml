@@ -9,6 +9,30 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Trump Clears the Way for US Military Aid to Syria, Two Years After Assad's Fall</title>
+      <link>https://thecurtain.online/story/trump-clears-syria-us-military-assistance/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/trump-clears-syria-us-military-assistance/</guid>
+      <description>President Trump has cleared Syria to receive American military assistance, the latest step in normalising ties with President Ahmed al-Sharaa's government two years after Bashar al-Assad's fall.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+    </item>
+    <item>
+      <title>Supreme Court Splits Over AR-15 Bans in a Case That Could Reshape American Gun Law</title>
+      <link>https://thecurtain.online/story/supreme-court-split-ar15-assault-weapons-bans/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/supreme-court-split-ar15-assault-weapons-bans/</guid>
+      <description>The US Supreme Court appeared divided over whether state bans on AR-15 rifles violate the Second Amendment, in a case that could strike down assault-weapons laws in about a dozen states.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+    </item>
+    <item>
+      <title>Pentagon Confirms China Tested a Space Weapon, as Orbit Becomes the New Front Line</title>
+      <link>https://thecurtain.online/story/china-tests-space-weapon-pentagon-confirms/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/china-tests-space-weapon-pentagon-confirms/</guid>
+      <description>The Pentagon confirmed that China tested a kinetic space weapon in low-Earth orbit in late October, the latest sign that orbit is now treated as a warfighting domain.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-03</dc:date>
+    </item>
+    <item>
       <title>At Least 17 Dead as Violence Sweeps Indonesia's Papua Region After Independence Anniversary Protests</title>
       <link>https://thecurtain.online/story/papua-riots-arson-17-dead/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/papua-riots-arson-17-dead/</guid>
@@ -143,30 +167,6 @@
       <description>India's government has tabled bills to expand the Lok Sabha from 543 to about 850 seats and unlock women's reservation, as new data showed the economy growing 7.9 per cent in the July–September quarter.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-01</dc:date>
-    </item>
-    <item>
-      <title>Spain Turns Right as Sánchez Quits and the Far Right Enters Government for the First Time Since Franco</title>
-      <link>https://thecurtain.online/story/spain-turns-right-sanchez-quits-vox-enters-government/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/spain-turns-right-sanchez-quits-vox-enters-government/</guid>
-      <description>Spain has turned to the right: Pedro Sánchez resigned as Socialist Party leader and MP on Monday morning, a day after the People's Party won 132 seats and the far-right Vox 52, giving the right a majority and putting the far right in national government for the first time since Franco.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-30</dc:date>
-    </item>
-    <item>
-      <title>Duterte Faces Justice at Last as His ICC Trial Opens Over the Philippines' Drug War Dead</title>
-      <link>https://thecurtain.online/story/duterte-icc-trial-opens-drug-war-charges/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/duterte-icc-trial-opens-drug-war-charges/</guid>
-      <description>Former Philippine president Rodrigo Duterte goes on trial at the International Criminal Court in The Hague today, the first former Asian leader to face the court, charged with crimes against humanity over thousands of killings in his war on drugs.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-30</dc:date>
-    </item>
-    <item>
-      <title>Pakistan Sends Troops to Saudi Arabia as Houthis Threaten Red Sea Ports</title>
-      <link>https://thecurtain.online/story/pakistan-troops-saudi-arabia-houthi-threat/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/pakistan-troops-saudi-arabia-houthi-threat/</guid>
-      <description>Pakistan has sent troops to Saudi Arabia to bolster the kingdom's defences as Yemen's Houthis threaten to strike Jeddah and every Saudi port on the Red Sea, in the first public test of the new Mecca defence pact.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-30</dc:date>
     </item>
   </channel>
 </rss>
