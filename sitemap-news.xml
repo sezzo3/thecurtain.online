@@ -45,6 +45,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/prince-harry-denied-police-protection-ravec/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>Prinz Harry verliert sein jüngstes Bemühen um steuerfinanzierten Polizeischutz nach seiner Rückkehr nach Großbritannien</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
     <news:news>
       <news:publication>
@@ -152,6 +163,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Al menos 17 muertos tras la violencia en la región indonesia de Papúa después de las protestas por el aniversario de la independencia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/prince-harry-denied-police-protection-ravec/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>El príncipe Harry pierde su último intento de obtener protección policial financiada por los contribuyentes tras su regreso a Gran Bretaña</news:title>
     </news:news>
   </url>
   <url>
@@ -265,6 +287,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/prince-harry-denied-police-protection-ravec/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>Prince Harry Loses His Latest Bid for Taxpayer-Funded Police Protection After Returning to Britain</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
     <news:news>
       <news:publication>
@@ -372,6 +405,17 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Bağımsızlık Yıl Dönümü Protestolarının Ardından Endonezya'nın Papua Bölgesinde Şiddet: En Az 17 Ölü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/prince-harry-denied-police-protection-ravec/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>Prens Harry, İngiltere'ye Dönüşünün Ardından Vergi Ödeyenlerin Finanse Ettiği Polis Koruması İçin Son Girişimini de Kaybetti</news:title>
     </news:news>
   </url>
   <url>
