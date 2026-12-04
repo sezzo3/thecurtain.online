@@ -1,17 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://thecurtain.online/de/story/amazon-ergo-open-weight-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Amazon verschenkt sein größtes KI-Modell: Ergo nimmt den Wettlauf der offenen Modelle mit China auf</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/china-tests-space-weapon-pentagon-confirms/</loc>
     <news:news>
       <news:publication>
@@ -20,28 +9,6 @@
       </news:publication>
       <news:publication_date>2026-12-03</news:publication_date>
       <news:title>Pentagon bestätigt, dass China eine Weltraumwaffe getestet hat, während die Umlaufbahn zur neuen Frontlinie wird</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/nvidia-huang-testifies-congress-china-spy-affair/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Nach zwölf Stunden vor dem Kongress: Nvidias Jensen Huang überzeugt die Abgeordneten in der China-Spionageaffäre nicht</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/papua-riots-arson-17-dead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Mindestens 17 Tote, als nach Unabhängigkeits-Protesten Gewalt über Indonesiens Papua-Region hereinbricht</news:title>
     </news:news>
   </url>
   <url>
@@ -56,14 +23,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
+    <loc>https://thecurtain.online/de/story/sanders-declares-ai-national-emergency-senate/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Russland beschießt Kiew bei Tageslicht: Sechs Tote, Residenz des britischen Botschafters beschädigt</news:title>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Sanders erklärt KI zum nationalen Notstand und fordert Pause bei fortgeschrittenen Systemen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/strongest-el-nino-on-record-wmo-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Stärkster El Niño seit Beginn der Aufzeichnungen soll bis 2027 anhalten, warnt die UN-Wetterbehörde</news:title>
     </news:news>
   </url>
   <url>
@@ -78,6 +56,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/trump-15-trillion-military-budget-china/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Trump fordert vom Kongress ein Militärbudget von 1,5 Billionen Dollar und verweist auf Chinas Ausgaben</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/trump-clears-syria-us-military-assistance/</loc>
     <news:news>
       <news:publication>
@@ -86,50 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-03</news:publication_date>
       <news:title>Trump gibt Syrien für US-Militärhilfe frei, zwei Jahre nach Assads Sturz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/trump-turkey-f35-s400-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Trump bietet der Türkei die F-35 an — nach sieben Jahren, falls Ankara die russischen S-400 aufgibt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Warren Buffett, das ‚Orakel von Omaha‘, stirbt mit 96 Jahren</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/west-bank-churches-arson-taybeh-aboud/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Israelische Siedler zünden in der Nacht Kirchen im Westjordanland an, als die Adventszeit beginnt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/amazon-ergo-open-weight-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Amazon regala su mayor modelo de IA hasta la fecha: Ergo lleva la carrera de los pesos abiertos hasta China</news:title>
     </news:news>
   </url>
   <url>
@@ -144,28 +89,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/nvidia-huang-testifies-congress-china-spy-affair/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Tras 12 horas ante el Congreso, Jensen Huang, de Nvidia, deja a los legisladores sin convencer sobre el caso de la presunta espía china</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/papua-riots-arson-17-dead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Al menos 17 muertos tras la violencia en la región indonesia de Papúa después de las protestas por el aniversario de la independencia</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/prince-harry-denied-police-protection-ravec/</loc>
     <news:news>
       <news:publication>
@@ -177,14 +100,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
+    <loc>https://thecurtain.online/es/story/sanders-declares-ai-national-emergency-senate/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Rusia bombardea Kyiv a plena luz del día: seis muertos y daños en la residencia del embajador británico</news:title>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Sanders declara la IA una emergencia nacional y exige una pausa en los sistemas avanzados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/strongest-el-nino-on-record-wmo-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>El Niño más fuerte jamás registrado azotará el planeta hasta 2027, advierte la agencia meteorológica de la ONU</news:title>
     </news:news>
   </url>
   <url>
@@ -199,6 +133,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/trump-15-trillion-military-budget-china/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Trump presiona al Congreso para un presupuesto militar de 1,5 billones de dólares, citando el gasto de China</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/trump-clears-syria-us-military-assistance/</loc>
     <news:news>
       <news:publication>
@@ -207,50 +152,6 @@
       </news:publication>
       <news:publication_date>2026-12-03</news:publication_date>
       <news:title>Trump despeja el camino para la ayuda militar de EE. UU. a Siria, dos años después de la caída de Asad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/trump-turkey-f35-s400-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Trump ofrece a Turquía el F-35 tras siete años, si Ankara renuncia a sus S-400 rusos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Warren Buffett, el ‚Oráculo de Omaha‘, muere a los 96 años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/west-bank-churches-arson-taybeh-aboud/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Colonizadores israelíes queman iglesias de Cisjordania en ataques nocturnos al comenzar el Adviento</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/amazon-ergo-open-weight-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Amazon Gives Away Its Biggest AI Model Yet as Ergo Takes the Open-Weight Race to China</news:title>
     </news:news>
   </url>
   <url>
@@ -265,28 +166,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/nvidia-huang-testifies-congress-china-spy-affair/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>After 12 Hours Before Congress, Nvidia's Jensen Huang Leaves Lawmakers Unconvinced on the China Spy Affair</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/papua-riots-arson-17-dead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>At Least 17 Dead as Violence Sweeps Indonesia's Papua Region After Independence Anniversary Protests</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/prince-harry-denied-police-protection-ravec/</loc>
     <news:news>
       <news:publication>
@@ -298,14 +177,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
+    <loc>https://thecurtain.online/story/sanders-declares-ai-national-emergency-senate/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Russia Pounds Kyiv in Rare Daylight Barrage, Killing Six and Damaging the British Ambassador's Residence</news:title>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Sanders Declares AI a National Emergency and Demands a Pause on Advanced Systems</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/strongest-el-nino-on-record-wmo-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Strongest El Niño on Record to Grip the Planet Into 2027, UN Weather Agency Warns</news:title>
     </news:news>
   </url>
   <url>
@@ -320,6 +210,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/trump-15-trillion-military-budget-china/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Trump Presses Congress for a $1.5 Trillion Military Budget, Citing China's Spending</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/trump-clears-syria-us-military-assistance/</loc>
     <news:news>
       <news:publication>
@@ -328,50 +229,6 @@
       </news:publication>
       <news:publication_date>2026-12-03</news:publication_date>
       <news:title>Trump Clears the Way for US Military Aid to Syria, Two Years After Assad's Fall</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/trump-turkey-f35-s400-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Trump Offers Turkey the F-35 After Seven Years, if Ankara Gives Up Its Russian S-400s</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Warren Buffett, the 'Oracle of Omaha,' Dies at 96</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/west-bank-churches-arson-taybeh-aboud/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Israeli Settlers Burn West Bank Churches in Overnight Arson Attacks as Advent Begins</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/amazon-ergo-open-weight-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Amazon En Büyük Yapay Zekâ Modelini Bedava Veriyor: Ergo, Açık Ağırlık Yarışını Çin'e Taşıyor</news:title>
     </news:news>
   </url>
   <url>
@@ -386,28 +243,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/nvidia-huang-testifies-congress-china-spy-affair/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Kongre'de 12 Saat Geçiren Nvidia CEO'su Jensen Huang, Çin Casusluk Olayında Milletvekillerini İkna Edemedi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/papua-riots-arson-17-dead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Bağımsızlık Yıl Dönümü Protestolarının Ardından Endonezya'nın Papua Bölgesinde Şiddet: En Az 17 Ölü</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/prince-harry-denied-police-protection-ravec/</loc>
     <news:news>
       <news:publication>
@@ -419,14 +254,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
+    <loc>https://thecurtain.online/tr/story/sanders-declares-ai-national-emergency-senate/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Rusya, Kyiv'i Gündüz Bombardımanıyla Vurdu: Altı Ölü, İngiliz Büyükelçisinin Konutu Hasar Gördü</news:title>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Sanders Yapay Zekâyı Ulusal Acil Durum İlan Etti, Gelişmiş Sistemlere Ara Verilmesini İstedi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/strongest-el-nino-on-record-wmo-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Kayıtlardaki En Güçlü El Niño 2027'ye Kadar Sürecek, BM Hava Ajansı Uyardı</news:title>
     </news:news>
   </url>
   <url>
@@ -441,6 +287,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/trump-15-trillion-military-budget-china/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Trump, Çin'in Harcamalarını Gerekçe Göstererek Kongre'den 1,5 Trilyon Dolarlık Askerî Bütçe İstedi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/trump-clears-syria-us-military-assistance/</loc>
     <news:news>
       <news:publication>
@@ -449,39 +306,6 @@
       </news:publication>
       <news:publication_date>2026-12-03</news:publication_date>
       <news:title>Trump, Esad'ın Düşüşünden İki Yıl Sonra Suriye'ye ABD Askerî Yardımı İçin Yol Açtı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/trump-turkey-f35-s400-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Trump: Türkiye S-400'lerden Vazgeçerse F-35'leri Alacak — Yedi Yıllık Kriz Sona Eriyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/warren-buffett-dies-96-oracle-of-omaha/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>'Omaha Kâhini' Warren Buffett 96 Yaşında Hayatını Kaybetti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/west-bank-churches-arson-taybeh-aboud/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>İsrailli Yerleşimciler, Advent Başlarken Batı Şeria'daki Kiliseleri Gece Kundakladı</news:title>
     </news:news>
   </url>
 </urlset>
