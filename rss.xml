@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Twenty-Six Dead After a Burning Truck Traps a Bus and Cars Inside a Fujian Tunnel</title>
+      <link>https://thecurtain.online/story/fujian-tunnel-fire-jikeng-26-killed/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/fujian-tunnel-fire-jikeng-26-killed/</guid>
+      <description>Twenty-six people have been killed after a semi-trailer truck caught fire in the Jikeng Tunnel on the Shenyang-Haikou Expressway in Fujian, trapping vehicles behind it in thick smoke; the driver, who detached his cab and drove away, has been detained.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>Nidal Hasan to Face Army Firing Squad at Fort Hood as Supreme Court Refuses to Halt the First Military Execution in 65 Years</title>
+      <link>https://thecurtain.online/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</guid>
+      <description>The US Army is set to execute former major Nidal Hasan by firing squad at Fort Hood on Saturday, after the Supreme Court declined to halt the first military execution in 65 years — and the first by firing squad since 1945.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
       <title>Trump's Former Security Adviser John Bolton Jailed for Six Months Over Classified Diary Notes</title>
       <link>https://thecurtain.online/story/bolton-sentenced-six-months-classified-documents/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/bolton-sentenced-six-months-classified-documents/</guid>
@@ -151,22 +167,6 @@
       <description>At least 224 people are dead after a boat carrying 395 Senegalese migrants to Spain capsized off Mauritania, in one of the deadliest disasters yet on the Atlantic migration route.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-01</dc:date>
-    </item>
-    <item>
-      <title>Amazon Gives Away Its Biggest AI Model Yet as Ergo Takes the Open-Weight Race to China</title>
-      <link>https://thecurtain.online/story/amazon-ergo-open-weight-model/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/amazon-ergo-open-weight-model/</guid>
-      <description>Amazon has released Ergo, its first open-weight AI model, a 1.1-trillion-parameter system for coding and AI agents that anyone can download free — and that trails only China's Kimi on its own benchmarks.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
-    </item>
-    <item>
-      <title>Trump Offers Turkey the F-35 After Seven Years, if Ankara Gives Up Its Russian S-400s</title>
-      <link>https://thecurtain.online/story/trump-turkey-f35-s400-deal/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/trump-turkey-f35-s400-deal/</guid>
-      <description>President Trump said Turkey has agreed to give up its Russian S-400 air defences, clearing the way for the United States to sell Ankara the F-35 jets it has sought since 2019.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
     </item>
   </channel>
 </rss>

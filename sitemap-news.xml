@@ -12,6 +12,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Nidal Hasan soll in Fort Hood vor ein Erschießungskommando treten, nachdem der Oberste Gerichtshof die erste Hinrichtung des Militärs seit 65 Jahren nicht stoppt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/fujian-tunnel-fire-jikeng-26-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>26 Tote, nachdem ein brennender Lastwagen einen Bus und Autos in einem Tunnel in Fujian einschließt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
@@ -75,6 +97,28 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>El exasesor de seguridad de Trump, John Bolton, condenado a seis meses de cárcel por sus notas secretas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Nidal Hasan se enfrentará a un pelotón de fusilamiento en Fort Hood después de que el Tribunal Supremo se niegue a detener la primera ejecución militar en 65 años</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/fujian-tunnel-fire-jikeng-26-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>26 muertos después de que un camión en llamas atrapara a un autobús y varios coches dentro de un túnel en Fujian</news:title>
     </news:news>
   </url>
   <url>
@@ -144,6 +188,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Nidal Hasan to Face Army Firing Squad at Fort Hood as Supreme Court Refuses to Halt the First Military Execution in 65 Years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/fujian-tunnel-fire-jikeng-26-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Twenty-Six Dead After a Burning Truck Traps a Bus and Cars Inside a Fujian Tunnel</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
@@ -207,6 +273,28 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>Trump'ın Eski Güvenlik Danışmanı John Bolton, Gizli Günlük Notları Nedeniyle Altı Ay Hapse Mahkûm Edildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Nidal Hasan Fort Hood'da Kurşuna Dizilerek İdam Edilecek; Yüksek Mahkeme 65 Yıldaki İlk Askerî İdamı Durdurmayı Reddetti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/fujian-tunnel-fire-jikeng-26-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Fujian Tünelinde Yanan Kamyon Otobüs ve Otomobilleri Hapsedince 26 Kişi Öldü</news:title>
     </news:news>
   </url>
   <url>

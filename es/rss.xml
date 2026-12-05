@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>26 muertos después de que un camión en llamas atrapara a un autobús y varios coches dentro de un túnel en Fujian</title>
+      <link>https://thecurtain.online/es/story/fujian-tunnel-fire-jikeng-26-killed/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/fujian-tunnel-fire-jikeng-26-killed/</guid>
+      <description>Veintiséis personas han muerto después de que un camión con semirremolque se incendiara dentro de un túnel de autopista en el sureste de China, llenando el túnel de humo denso y atrapando a los vehículos que venían detrás…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>Nidal Hasan se enfrentará a un pelotón de fusilamiento en Fort Hood después de que el Tribunal Supremo se niegue a detener la primera ejecución militar en 65 años</title>
+      <link>https://thecurtain.online/es/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</guid>
+      <description>El Ejército de Estados Unidos se dispone a ejecutar al autor del tiroteo de Fort Hood, Nidal Hasan, mediante un pelotón de fusilamiento el sábado, después de que el Tribunal Supremo se negara el viernes a detener la ejecución…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
       <title>El exasesor de seguridad de Trump, John Bolton, condenado a seis meses de cárcel por sus notas secretas</title>
       <link>https://thecurtain.online/es/story/bolton-sentenced-six-months-classified-documents/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/bolton-sentenced-six-months-classified-documents/</guid>
@@ -151,22 +167,6 @@
       <description>Al menos 224 personas murieron después de que un barco con 395 migrantes senegaleses rumbo a España volcara frente a Mauritania, en uno de los desastres más mortíferos hasta ahora en la ruta atlántica…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-01</dc:date>
-    </item>
-    <item>
-      <title>Amazon regala su mayor modelo de IA hasta la fecha: Ergo lleva la carrera de los pesos abiertos hasta China</title>
-      <link>https://thecurtain.online/es/story/amazon-ergo-open-weight-model/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/amazon-ergo-open-weight-model/</guid>
-      <description>Amazon ha lanzado Ergo, su primer modelo de IA de pesos abiertos, un sistema de 1,1 billones de parámetros para programar y para agentes de IA que cualquiera puede descargar gratis, y que solo va por detrás del Kimi chino en sus propios benchmarks…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
-    </item>
-    <item>
-      <title>Trump ofrece a Turquía el F-35 tras siete años, si Ankara renuncia a sus S-400 rusos</title>
-      <link>https://thecurtain.online/es/story/trump-turkey-f35-s400-deal/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/trump-turkey-f35-s400-deal/</guid>
-      <description>El presidente Trump afirmó que Turquía ha aceptado renunciar a sus sistemas rusos de defensa aérea S-400, lo que despeja el camino para que Estados Unidos venda a Ankara los cazas F-35 que busca desde 2019…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
     </item>
   </channel>
 </rss>

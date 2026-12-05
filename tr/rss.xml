@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/tr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Fujian Tünelinde Yanan Kamyon Otobüs ve Otomobilleri Hapsedince 26 Kişi Öldü</title>
+      <link>https://thecurtain.online/tr/story/fujian-tunnel-fire-jikeng-26-killed/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/fujian-tunnel-fire-jikeng-26-killed/</guid>
+      <description>Çin'in güneydoğusundaki bir otoyol tünelinde yarı römorklu bir kamyonun alev alması sonucu 26 kişi hayatını kaybetti; yoğun duman tüneli doldurarak arkasındaki araçları hapsetti…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
+      <title>Nidal Hasan Fort Hood'da Kurşuna Dizilerek İdam Edilecek; Yüksek Mahkeme 65 Yıldaki İlk Askerî İdamı Durdurmayı Reddetti</title>
+      <link>https://thecurtain.online/tr/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</guid>
+      <description>ABD Ordusu, Fort Hood saldırganı Nidal Hasan'ı cumartesi günü kurşuna dizerek idam etmeye hazırlanıyor; Yüksek Mahkeme cuma günü infazı durdurmayı reddetti ve bir federal yargıç son dakika itirazını reddetti…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-05</dc:date>
+    </item>
+    <item>
       <title>Trump'ın Eski Güvenlik Danışmanı John Bolton, Gizli Günlük Notları Nedeniyle Altı Ay Hapse Mahkûm Edildi</title>
       <link>https://thecurtain.online/tr/story/bolton-sentenced-six-months-classified-documents/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/bolton-sentenced-six-months-classified-documents/</guid>
@@ -151,22 +167,6 @@
       <description>İspanya'ya gitmek üzere yola çıkan ve 395 Senegalli göçmeni taşıyan teknenin Moritanya açıklarında alabora olması sonucu en az 224 kişi öldü; bu, Atlantik göç rotasındaki en ölümcül facialardan biri…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-01</dc:date>
-    </item>
-    <item>
-      <title>Amazon En Büyük Yapay Zekâ Modelini Bedava Veriyor: Ergo, Açık Ağırlık Yarışını Çin'e Taşıyor</title>
-      <link>https://thecurtain.online/tr/story/amazon-ergo-open-weight-model/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/amazon-ergo-open-weight-model/</guid>
-      <description>Amazon, ilk açık ağırlıklı yapay zekâ modeli Ergo'yu çıkardı; kodlama ve yapay zekâ ajanları için geliştirilen, 1,1 trilyon parametreli bu sistemi herkes ücretsiz indirebiliyor — ve kendi kıyaslamalarında yalnızca Çin'in Kimi'sinin gerisinde kalıyor…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
-    </item>
-    <item>
-      <title>Trump: Türkiye S-400'lerden Vazgeçerse F-35'leri Alacak — Yedi Yıllık Kriz Sona Eriyor</title>
-      <link>https://thecurtain.online/tr/story/trump-turkey-f35-s400-deal/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/trump-turkey-f35-s400-deal/</guid>
-      <description>Başkan Trump, Türkiye'nin Rus S-400 hava savunma sistemlerinden vazgeçmeyi kabul ettiğini, bunun ABD'nin Ankara'ya 2019'dan bu yana istediği F-35 jetlerini satmasının önünü açtığını söyledi…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
     </item>
   </channel>
 </rss>
