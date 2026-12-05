@@ -45,6 +45,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/plateau-attacks-barkin-ladi-62-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>62 Tote bei koordinierten Angriffen auf Dörfer im nigerianischen Bundesstaat Plateau</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/sanders-declares-ai-national-emergency-senate/</loc>
     <news:news>
       <news:publication>
@@ -130,6 +141,17 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>El rey Carlos advierte de que a la humanidad le queda «poco tiempo que perder» al presentar una carta de IA con los jefes tecnológicos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/plateau-attacks-barkin-ladi-62-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>62 muertos en ataques coordinados contra aldeas del estado nigeriano de Plateau</news:title>
     </news:news>
   </url>
   <url>
@@ -221,6 +243,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/plateau-attacks-barkin-ladi-62-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>62 killed in coordinated attacks on villages in Nigeria's Plateau State</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/sanders-declares-ai-national-emergency-senate/</loc>
     <news:news>
       <news:publication>
@@ -306,6 +339,17 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>Kral Charles, Teknoloji Devleriyle Yapay Zekâ Şartını Açıklarken İnsanlığın 'Kaybedecek Az Zamanı Olduğunu' Söyledi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/plateau-attacks-barkin-ladi-62-killed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Nijerya'nın Plateau Eyaleti'nde köylere düzenlenen koordineli saldırılarda 62 kişi öldü</news:title>
     </news:news>
   </url>
   <url>
