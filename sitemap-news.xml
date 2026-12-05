@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://thecurtain.online/de/story/china-tests-space-weapon-pentagon-confirms/</loc>
+    <loc>https://thecurtain.online/de/story/bolton-sentenced-six-months-classified-documents/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Pentagon bestätigt, dass China eine Weltraumwaffe getestet hat, während die Umlaufbahn zur neuen Frontlinie wird</news:title>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Trumps früherer Sicherheitsberater John Bolton wegen geheimer Tagebuchnotizen zu sechs Monaten Haft verurteilt</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/prince-harry-denied-police-protection-ravec/</loc>
+    <loc>https://thecurtain.online/de/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Prinz Harry verliert sein jüngstes Bemühen um steuerfinanzierten Polizeischutz nach seiner Rückkehr nach Großbritannien</news:title>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>König Charles warnt, die Menschheit habe „wenig Zeit zu verlieren“, als er mit Tech-Chefs eine KI-Charta vorstellt</news:title>
     </news:news>
   </url>
   <url>
@@ -34,6 +34,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/sarov-nuclear-centre-explosion-five-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Fünf Tote bei Explosion in Russlands geheimer Atomwaffenstadt Sarow</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/strongest-el-nino-on-record-wmo-2027/</loc>
     <news:news>
       <news:publication>
@@ -42,17 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-04</news:publication_date>
       <news:title>Stärkster El Niño seit Beginn der Aufzeichnungen soll bis 2027 anhalten, warnt die UN-Wetterbehörde</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/supreme-court-split-ar15-assault-weapons-bans/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Oberster Gerichtshof gespalten über AR-15-Verbote in einem Fall, der das amerikanische Waffenrecht neu gestalten könnte</news:title>
     </news:news>
   </url>
   <url>
@@ -67,36 +67,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/trump-clears-syria-us-military-assistance/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Trump gibt Syrien für US-Militärhilfe frei, zwei Jahre nach Assads Sturz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/china-tests-space-weapon-pentagon-confirms/</loc>
+    <loc>https://thecurtain.online/es/story/bolton-sentenced-six-months-classified-documents/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>El Pentágono confirma que China probó un arma espacial, mientras la órbita se convierte en el nuevo frente</news:title>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>El exasesor de seguridad de Trump, John Bolton, condenado a seis meses de cárcel por sus notas secretas</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/prince-harry-denied-police-protection-ravec/</loc>
+    <loc>https://thecurtain.online/es/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>El príncipe Harry pierde su último intento de obtener protección policial financiada por los contribuyentes tras su regreso a Gran Bretaña</news:title>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>El rey Carlos advierte de que a la humanidad le queda «poco tiempo que perder» al presentar una carta de IA con los jefes tecnológicos</news:title>
     </news:news>
   </url>
   <url>
@@ -111,6 +100,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/sarov-nuclear-centre-explosion-five-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Cinco muertos en una explosión en Sarov, la ciudad secreta de las armas nucleares de Rusia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/strongest-el-nino-on-record-wmo-2027/</loc>
     <news:news>
       <news:publication>
@@ -119,17 +119,6 @@
       </news:publication>
       <news:publication_date>2026-12-04</news:publication_date>
       <news:title>El Niño más fuerte jamás registrado azotará el planeta hasta 2027, advierte la agencia meteorológica de la ONU</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/supreme-court-split-ar15-assault-weapons-bans/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>La Corte Suprema, dividida sobre las prohibiciones de los AR-15 en un caso que podría transformar la ley de armas en Estados Unidos</news:title>
     </news:news>
   </url>
   <url>
@@ -144,36 +133,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/trump-clears-syria-us-military-assistance/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Trump despeja el camino para la ayuda militar de EE. UU. a Siria, dos años después de la caída de Asad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/china-tests-space-weapon-pentagon-confirms/</loc>
+    <loc>https://thecurtain.online/story/bolton-sentenced-six-months-classified-documents/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Pentagon Confirms China Tested a Space Weapon, as Orbit Becomes the New Front Line</news:title>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Trump's Former Security Adviser John Bolton Jailed for Six Months Over Classified Diary Notes</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/prince-harry-denied-police-protection-ravec/</loc>
+    <loc>https://thecurtain.online/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Prince Harry Loses His Latest Bid for Taxpayer-Funded Police Protection After Returning to Britain</news:title>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>King Charles Warns Humanity Has 'Little Time to Lose' as He Unveils AI Charter With Tech Chiefs</news:title>
     </news:news>
   </url>
   <url>
@@ -188,6 +166,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/sarov-nuclear-centre-explosion-five-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Five Killed in Blast at Russia's Secret Nuclear Weapons City of Sarov</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/strongest-el-nino-on-record-wmo-2027/</loc>
     <news:news>
       <news:publication>
@@ -196,17 +185,6 @@
       </news:publication>
       <news:publication_date>2026-12-04</news:publication_date>
       <news:title>Strongest El Niño on Record to Grip the Planet Into 2027, UN Weather Agency Warns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/supreme-court-split-ar15-assault-weapons-bans/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Supreme Court Splits Over AR-15 Bans in a Case That Could Reshape American Gun Law</news:title>
     </news:news>
   </url>
   <url>
@@ -221,36 +199,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/trump-clears-syria-us-military-assistance/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Trump Clears the Way for US Military Aid to Syria, Two Years After Assad's Fall</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/china-tests-space-weapon-pentagon-confirms/</loc>
+    <loc>https://thecurtain.online/tr/story/bolton-sentenced-six-months-classified-documents/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Pentagon, Yörünge Yeni Cephe Hâline Gelirken Çin'in Bir Uzay Silahı Test Ettiğini Doğruladı</news:title>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Trump'ın Eski Güvenlik Danışmanı John Bolton, Gizli Günlük Notları Nedeniyle Altı Ay Hapse Mahkûm Edildi</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/prince-harry-denied-police-protection-ravec/</loc>
+    <loc>https://thecurtain.online/tr/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Prens Harry, İngiltere'ye Dönüşünün Ardından Vergi Ödeyenlerin Finanse Ettiği Polis Koruması İçin Son Girişimini de Kaybetti</news:title>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Kral Charles, Teknoloji Devleriyle Yapay Zekâ Şartını Açıklarken İnsanlığın 'Kaybedecek Az Zamanı Olduğunu' Söyledi</news:title>
     </news:news>
   </url>
   <url>
@@ -265,6 +232,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/sarov-nuclear-centre-explosion-five-dead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Rusya'nın Gizli Nükleer Silahlar Şehri Sarov'daki Patlamada Beş Kişi Öldü</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/strongest-el-nino-on-record-wmo-2027/</loc>
     <news:news>
       <news:publication>
@@ -276,17 +254,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/supreme-court-split-ar15-assault-weapons-bans/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Yüksek Mahkeme, Amerikan Silah Hukukunu Yeniden Şekillendirebilecek Davada AR-15 Yasakları Konusunda Bölündü</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/trump-15-trillion-military-budget-china/</loc>
     <news:news>
       <news:publication>
@@ -295,17 +262,6 @@
       </news:publication>
       <news:publication_date>2026-12-04</news:publication_date>
       <news:title>Trump, Çin'in Harcamalarını Gerekçe Göstererek Kongre'den 1,5 Trilyon Dolarlık Askerî Bütçe İstedi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/trump-clears-syria-us-military-assistance/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Trump, Esad'ın Düşüşünden İki Yıl Sonra Suriye'ye ABD Askerî Yardımı İçin Yol Açtı</news:title>
     </news:news>
   </url>
 </urlset>
