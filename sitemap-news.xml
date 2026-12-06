@@ -8,7 +8,7 @@
         <news:language>de</news:language>
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>Bitcoin stürzt unter 42.000 Dollar, als Verschlüsselungsangst Liquidationskaskade auslöst</news:title>
+      <news:title>OpenAI und Anthropic bestätigen Verschlüsselungsschwächen, Bitcoin stürzt unter 42.000 Dollar</news:title>
     </news:news>
   </url>
   <url>
@@ -45,6 +45,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Israel tötet militärischen Chef der Hamas, Nafez Sbeih, bei nächtlichem Angriff in Gaza</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
@@ -53,6 +64,17 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>König Charles warnt, die Menschheit habe „wenig Zeit zu verlieren“, als er mit Tech-Chefs eine KI-Charta vorstellt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/mh370-search-resumes-ocean-infinity-indian-ocean/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Suche nach MH370 im Indischen Ozean wieder aufgenommen, 12 Jahre nach dem Verschwinden des Flugzeugs</news:title>
     </news:news>
   </url>
   <url>
@@ -107,7 +129,7 @@
         <news:language>es</news:language>
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>El bitcóin se desploma por debajo de 42.000 dólares cuando el temor por el cifrado desencadena una cascada de liquidaciones</news:title>
+      <news:title>OpenAI y Anthropic confirman debilidades de cifrado mientras el bitcóin se desploma por debajo de 42.000 dólares</news:title>
     </news:news>
   </url>
   <url>
@@ -144,6 +166,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Israel mata al jefe militar de Hamás, Nafez Sbeih, en un ataque nocturno en Gaza</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
@@ -152,6 +185,17 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>El rey Carlos advierte de que a la humanidad le queda «poco tiempo que perder» al presentar una carta de IA con los jefes tecnológicos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/mh370-search-resumes-ocean-infinity-indian-ocean/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>La búsqueda del MH370 se reanuda en el océano Índico, 12 años después de que el avión desapareciera</news:title>
     </news:news>
   </url>
   <url>
@@ -206,7 +250,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>Bitcoin Crashes Below $42,000 as Encryption Scare Triggers Liquidation Cascade</news:title>
+      <news:title>OpenAI and Anthropic Confirm Encryption Weaknesses as Bitcoin Crashes Below $42,000</news:title>
     </news:news>
   </url>
   <url>
@@ -243,6 +287,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Israel Kills Hamas Military Chief Nafez Sbeih in Overnight Gaza Strike</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
@@ -251,6 +306,17 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>King Charles Warns Humanity Has 'Little Time to Lose' as He Unveils AI Charter With Tech Chiefs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/mh370-search-resumes-ocean-infinity-indian-ocean/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Search for MH370 Resumes in Indian Ocean, 12 Years After Plane Vanished</news:title>
     </news:news>
   </url>
   <url>
@@ -305,7 +371,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>Bitcoin, Şifreleme Korkusunun Tasfiye Zincirini Tetiklemesiyle 42.000 Doların Altına Düştü</news:title>
+      <news:title>OpenAI ve Anthropic Şifreleme Zayıflıklarını Doğrularken Bitcoin 42.000 Doların Altına Düştü</news:title>
     </news:news>
   </url>
   <url>
@@ -342,6 +408,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>İsrail, Gazze'ye Gece Düzenlediği Saldırıda Hamas'ın Askeri Şefi Nafez Sbeih'i Öldürdü</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/king-charles-ai-principles-dumfries-house/</loc>
     <news:news>
       <news:publication>
@@ -350,6 +427,17 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>Kral Charles, Teknoloji Devleriyle Yapay Zekâ Şartını Açıklarken İnsanlığın 'Kaybedecek Az Zamanı Olduğunu' Söyledi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/mh370-search-resumes-ocean-infinity-indian-ocean/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>MH370 Araması, Uçağın Kaybolmasından 12 Yıl Sonra Hint Okyanusu'nda Yeniden Başladı</news:title>
     </news:news>
   </url>
   <url>
