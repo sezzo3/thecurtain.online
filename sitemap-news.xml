@@ -1,6 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/de/story/bitcoin-below-42000-encryption-scare-liquidations/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Bitcoin stürzt unter 42.000 Dollar, als Verschlüsselungsangst Liquidationskaskade auslöst</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/bolton-sentenced-six-months-classified-documents/</loc>
     <news:news>
       <news:publication>
@@ -19,7 +30,7 @@
         <news:language>de</news:language>
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Nidal Hasan soll in Fort Hood vor ein Erschießungskommando treten, nachdem der Oberste Gerichtshof die erste Hinrichtung des Militärs seit 65 Jahren nicht stoppt</news:title>
+      <news:title>Nidal Hasan in Fort Hood von Erschießungskommando hingerichtet – erste US-Militärhinrichtung seit 1961</news:title>
     </news:news>
   </url>
   <url>
@@ -45,6 +56,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/mi6-chief-metreweli-warns-russia-sabotage-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>MI6-Chefin warnt: Russlands Sabotagekrieg hat Frontlinie „näher an die Heimat“ gebracht</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/plateau-attacks-barkin-ladi-62-killed/</loc>
     <news:news>
       <news:publication>
@@ -53,17 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>62 Tote bei koordinierten Angriffen auf Dörfer im nigerianischen Bundesstaat Plateau</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/sanders-declares-ai-national-emergency-senate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Sanders erklärt KI zum nationalen Notstand und fordert Pause bei fortgeschrittenen Systemen</news:title>
     </news:news>
   </url>
   <url>
@@ -78,25 +89,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/strongest-el-nino-on-record-wmo-2027/</loc>
+    <loc>https://thecurtain.online/de/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Stärkster El Niño seit Beginn der Aufzeichnungen soll bis 2027 anhalten, warnt die UN-Wetterbehörde</news:title>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Saudi-Koalition startet „entschlossene“ Antwort, während Huthi Riad-Wahrzeichen bedrohen</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/trump-15-trillion-military-budget-china/</loc>
+    <loc>https://thecurtain.online/es/story/bitcoin-below-42000-encryption-scare-liquidations/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
+        <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Trump fordert vom Kongress ein Militärbudget von 1,5 Billionen Dollar und verweist auf Chinas Ausgaben</news:title>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>El bitcóin se desploma por debajo de 42.000 dólares cuando el temor por el cifrado desencadena una cascada de liquidaciones</news:title>
     </news:news>
   </url>
   <url>
@@ -118,7 +129,7 @@
         <news:language>es</news:language>
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Nidal Hasan se enfrentará a un pelotón de fusilamiento en Fort Hood después de que el Tribunal Supremo se niegue a detener la primera ejecución militar en 65 años</news:title>
+      <news:title>Nidal Hasan, ejecutado por un pelotón de fusilamiento en Fort Hood en la primera ejecución militar de EE. UU. desde 1961</news:title>
     </news:news>
   </url>
   <url>
@@ -144,6 +155,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/mi6-chief-metreweli-warns-russia-sabotage-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>La jefa del MI6 advierte de que la guerra de sabotaje de Rusia ha acercado la línea del frente «a casa»</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/plateau-attacks-barkin-ladi-62-killed/</loc>
     <news:news>
       <news:publication>
@@ -152,17 +174,6 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>62 muertos en ataques coordinados contra aldeas del estado nigeriano de Plateau</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/sanders-declares-ai-national-emergency-senate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Sanders declara la IA una emergencia nacional y exige una pausa en los sistemas avanzados</news:title>
     </news:news>
   </url>
   <url>
@@ -177,25 +188,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/strongest-el-nino-on-record-wmo-2027/</loc>
+    <loc>https://thecurtain.online/es/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>El Niño más fuerte jamás registrado azotará el planeta hasta 2027, advierte la agencia meteorológica de la ONU</news:title>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>La coalición saudí lanza una respuesta «decisiva» mientras los hutíes amenazan lugares emblemáticos de Riad</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/trump-15-trillion-military-budget-china/</loc>
+    <loc>https://thecurtain.online/story/bitcoin-below-42000-encryption-scare-liquidations/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
+        <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Trump presiona al Congreso para un presupuesto militar de 1,5 billones de dólares, citando el gasto de China</news:title>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Bitcoin Crashes Below $42,000 as Encryption Scare Triggers Liquidation Cascade</news:title>
     </news:news>
   </url>
   <url>
@@ -217,7 +228,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Nidal Hasan to Face Army Firing Squad at Fort Hood as Supreme Court Refuses to Halt the First Military Execution in 65 Years</news:title>
+      <news:title>Nidal Hasan Executed by Firing Squad at Fort Hood in First US Military Execution Since 1961</news:title>
     </news:news>
   </url>
   <url>
@@ -243,6 +254,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/mi6-chief-metreweli-warns-russia-sabotage-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>MI6 Chief Warns Russia's Sabotage War Has Brought the Front Line 'Closer to Home'</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/plateau-attacks-barkin-ladi-62-killed/</loc>
     <news:news>
       <news:publication>
@@ -251,17 +273,6 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>62 killed in coordinated attacks on villages in Nigeria's Plateau State</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/sanders-declares-ai-national-emergency-senate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Sanders Declares AI a National Emergency and Demands a Pause on Advanced Systems</news:title>
     </news:news>
   </url>
   <url>
@@ -276,25 +287,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/strongest-el-nino-on-record-wmo-2027/</loc>
+    <loc>https://thecurtain.online/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Strongest El Niño on Record to Grip the Planet Into 2027, UN Weather Agency Warns</news:title>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Saudi Coalition Launches 'Decisive' Response as Houthis Threaten Riyadh Landmarks</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/trump-15-trillion-military-budget-china/</loc>
+    <loc>https://thecurtain.online/tr/story/bitcoin-below-42000-encryption-scare-liquidations/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
+        <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Trump Presses Congress for a $1.5 Trillion Military Budget, Citing China's Spending</news:title>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Bitcoin, Şifreleme Korkusunun Tasfiye Zincirini Tetiklemesiyle 42.000 Doların Altına Düştü</news:title>
     </news:news>
   </url>
   <url>
@@ -316,7 +327,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Nidal Hasan Fort Hood'da Kurşuna Dizilerek İdam Edilecek; Yüksek Mahkeme 65 Yıldaki İlk Askerî İdamı Durdurmayı Reddetti</news:title>
+      <news:title>Nidal Hasan, Fort Hood'da İdam Mangasıyla İnfaz Edildi; 1961'den Beri İlk ABD Askerî İnfazı</news:title>
     </news:news>
   </url>
   <url>
@@ -342,6 +353,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/mi6-chief-metreweli-warns-russia-sabotage-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>MI6 Başkanı, Rusya'nın Sabotaj Savaşının Cephe Hattını 'Eve Daha Yakın' Getirdiği Uyarısında Bulundu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/plateau-attacks-barkin-ladi-62-killed/</loc>
     <news:news>
       <news:publication>
@@ -350,17 +372,6 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>Nijerya'nın Plateau Eyaleti'nde köylere düzenlenen koordineli saldırılarda 62 kişi öldü</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/sanders-declares-ai-national-emergency-senate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Sanders Yapay Zekâyı Ulusal Acil Durum İlan Etti, Gelişmiş Sistemlere Ara Verilmesini İstedi</news:title>
     </news:news>
   </url>
   <url>
@@ -375,25 +386,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/strongest-el-nino-on-record-wmo-2027/</loc>
+    <loc>https://thecurtain.online/tr/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Kayıtlardaki En Güçlü El Niño 2027'ye Kadar Sürecek, BM Hava Ajansı Uyardı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/trump-15-trillion-military-budget-china/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Trump, Çin'in Harcamalarını Gerekçe Göstererek Kongre'den 1,5 Trilyon Dolarlık Askerî Bütçe İstedi</news:title>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>Suudi Koalisyonu, Husilerin Riyad'ın Simgelerini Tehdit Etmesi Üzerine 'Kararlı' Yanıt Başlattı</news:title>
     </news:news>
   </url>
 </urlset>
