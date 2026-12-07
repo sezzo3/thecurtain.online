@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/tr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Transnet, Siber Saldırıdan Etkilenen Beş Konteyner Terminalinin Pazartesi Gecesi Çalışır Duruma Geleceğini Söyledi</title>
+      <link>https://thecurtain.online/tr/story/transnet-cyberattack-five-container-terminals-force-majeure/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/transnet-cyberattack-five-container-terminals-force-majeure/</guid>
+      <description>Güney Afrika'nın devlet lojistik operatörü Transnet, hafta sonu siber saldırıdan etkilenen beş konteyner terminalinin Pazartesi gününün sonunda tam olarak çalışır duruma gelmesini bekliyor…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-07</dc:date>
+    </item>
+    <item>
+      <title>Şebeke Operatörü İki Haftada Beşinci Kez Sıkışık Elektrik Marjları Uyarısında Bulundu</title>
+      <link>https://thecurtain.online/tr/story/britain-grid-operator-fifth-margin-notice-two-weeks/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/britain-grid-operator-fifth-margin-notice-two-weeks/</guid>
+      <description>Büyük Britanya'nın şebeke operatörü Pazartesi günü iki haftada beşinci kez elektrik arzı uyarısı yayımlayarak sabah zirvesinde 770 megavatlık arz marjı açığı konusunda uyardı…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-07</dc:date>
+    </item>
+    <item>
       <title>Schumer 2028'de Senato'dan Ayrılacak, Kongre'de Neredeyse Elli Yılı Geride Bırakacak</title>
       <link>https://thecurtain.online/tr/story/schumer-will-not-seek-reelection-2028-senate-leader/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/schumer-will-not-seek-reelection-2028-senate-leader/</guid>
@@ -151,22 +167,6 @@
       <description>Kral III. Charles, insanlığın 'kaybedecek az zamanı olduğunu' uyararak, Nvidia, OpenAI, Google DeepMind ve Anthropic yöneticileriyle birlikte insan merkezli yapay zekâ için on maddelik bir çerçeve olan Dumfries House İlkeleri'ni açıkladı…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-05</dc:date>
-    </item>
-    <item>
-      <title>Bağımsızlık Yıl Dönümü Protestolarının Ardından Endonezya'nın Papua Bölgesinde Şiddet: En Az 62 Ölü</title>
-      <link>https://thecurtain.online/tr/story/papua-riots-arson-17-dead/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/papua-riots-arson-17-dead/</guid>
-      <description>Endonezya'nın Papua bölgesinde günlerdir süren olaylarda en az 62 kişi öldü; dağ kasabası Wamena'da 39 kişi hayatını kaybetti — sayı, şiddet başladığında bildirilenin neredeyse dört katı…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
-    </item>
-    <item>
-      <title>İsrail, Hamas'ı Silahsızlandırmak İçin Gazze'ye İlk Yabancı Birlikleri Onayladı: Trump'ın Barış Planı Sınanıyor</title>
-      <link>https://thecurtain.online/tr/story/israel-approves-gaza-stabilisation-force/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/israel-approves-gaza-stabilisation-force/</guid>
-      <description>İsrail kabinesi, tek görevi Hamas'ı silahsızlandırmak olan Uluslararası İstikrar Gücü'nün Gazze'ye ilk pilot konuşlanmasını onayladı; Donald Trump'ın barış planında uzun süredir ertelenen ve ateşkesin sürüp sürmeyeceğini belirleyebilecek bir adım…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-30</dc:date>
     </item>
   </channel>
 </rss>

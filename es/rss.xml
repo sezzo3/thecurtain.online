@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Transnet afirma que las cinco terminales de contenedores afectadas por el ciberataque estarán operativas el lunes por la noche</title>
+      <link>https://thecurtain.online/es/story/transnet-cyberattack-five-container-terminals-force-majeure/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/transnet-cyberattack-five-container-terminals-force-majeure/</guid>
+      <description>El operador logístico estatal sudafricano Transnet espera que las cinco terminales de contenedores afectadas por un ciberataque durante el fin de semana estén plenamente operativas al final del lunes…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-07</dc:date>
+    </item>
+    <item>
+      <title>El operador de la red eléctrica advierte de márgenes de suministro ajustados por quinta vez en dos semanas</title>
+      <link>https://thecurtain.online/es/story/britain-grid-operator-fifth-margin-notice-two-weeks/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/britain-grid-operator-fifth-margin-notice-two-weeks/</guid>
+      <description>El operador de la red eléctrica de Gran Bretaña emitió el lunes una alerta de suministro eléctrico por quinta vez en dos semanas, advirtiendo de un déficit de 770 megavatios en sus márgenes durante el pico de la mañana…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-07</dc:date>
+    </item>
+    <item>
       <title>Schumer dejará el Senado en 2028 y pondrá fin a casi cinco décadas en el Congreso</title>
       <link>https://thecurtain.online/es/story/schumer-will-not-seek-reelection-2028-senate-leader/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/schumer-will-not-seek-reelection-2028-senate-leader/</guid>
@@ -151,22 +167,6 @@
       <description>El rey Carlos III ha advertido de que a la humanidad le queda «poco tiempo que perder» al presentar los Principios de Dumfries House, un marco de diez puntos para una IA centrada en las personas, junto con los jefes de Nvidia, OpenAI, Google DeepMind y Anthropic…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-05</dc:date>
-    </item>
-    <item>
-      <title>Al menos 62 muertos tras la violencia en la región indonesia de Papúa después de las protestas por el aniversario de la independencia</title>
-      <link>https://thecurtain.online/es/story/papua-riots-arson-17-dead/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/papua-riots-arson-17-dead/</guid>
-      <description>Al menos 62 personas murieron tras días de disturbios en la región indonesia de Papúa, 39 de ellas en la ciudad montañosa de Wamena, casi cuatro veces más que al inicio de la violencia…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
-    </item>
-    <item>
-      <title>Israel aprueba las primeras tropas extranjeras para Gaza para desarmar a Hamás, a prueba el plan de paz de Trump</title>
-      <link>https://thecurtain.online/es/story/israel-approves-gaza-stabilisation-force/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/israel-approves-gaza-stabilisation-force/</guid>
-      <description>El gabinete de Israel ha aprobado un despliegue piloto inicial de la Fuerza Internacional de Estabilización en Gaza con una única misión — desarmar a Hamás — un paso largamente postergado del plan de paz de Donald Trump que podría decidir si el alto el fuego se mantiene…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-30</dc:date>
     </item>
   </channel>
 </rss>

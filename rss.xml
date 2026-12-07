@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Transnet Says All Five Cyberattack-Hit Container Terminals Will Be Running by Monday Night</title>
+      <link>https://thecurtain.online/story/transnet-cyberattack-five-container-terminals-force-majeure/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/transnet-cyberattack-five-container-terminals-force-majeure/</guid>
+      <description>Transnet expects all five container terminals disrupted by a weekend cyberattack to be fully operational by the end of Monday, as it clears a vessel backlog at Durban.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-07</dc:date>
+    </item>
+    <item>
+      <title>Grid Operator Warns of Tight Power Margins for Fifth Time in Two Weeks</title>
+      <link>https://thecurtain.online/story/britain-grid-operator-fifth-margin-notice-two-weeks/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/britain-grid-operator-fifth-margin-notice-two-weeks/</guid>
+      <description>Britain's grid operator issued its fifth power supply alert in two weeks on Monday, warning of a 770MW margin shortfall as low wind squeezed generation.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-07</dc:date>
+    </item>
+    <item>
       <title>Schumer to Leave Senate in 2028, Ending Nearly Five Decades in Congress</title>
       <link>https://thecurtain.online/story/schumer-will-not-seek-reelection-2028-senate-leader/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/schumer-will-not-seek-reelection-2028-senate-leader/</guid>
@@ -151,22 +167,6 @@
       <description>King Charles III has warned humanity has 'little time to lose' as he unveiled the Dumfries House Principles, a ten-point framework for human-centred AI, with the chiefs of Nvidia, OpenAI, Google DeepMind and Anthropic.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-05</dc:date>
-    </item>
-    <item>
-      <title>At Least 62 Dead as Violence Sweeps Indonesia's Papua Region After Independence Anniversary Protests</title>
-      <link>https://thecurtain.online/story/papua-riots-arson-17-dead/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/papua-riots-arson-17-dead/</guid>
-      <description>At least 62 people are dead after days of unrest across Indonesia's Papua region, police said on Friday, with 39 killed in the mountain town of Wamena — nearly four times the toll reported when the violence began.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
-    </item>
-    <item>
-      <title>Israel Approves First Foreign Troops for Gaza to Disarm Hamas in Test of Trump's Peace Plan</title>
-      <link>https://thecurtain.online/story/israel-approves-gaza-stabilisation-force/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/israel-approves-gaza-stabilisation-force/</guid>
-      <description>Israel's cabinet has approved an initial pilot deployment of the International Stabilization Force into Gaza with one mission — disarming Hamas — a long-delayed step in Donald Trump's peace plan that could decide whether the ceasefire holds.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-30</dc:date>
     </item>
   </channel>
 </rss>
