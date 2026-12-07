@@ -12,39 +12,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/bolton-sentenced-six-months-classified-documents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Trumps früherer Sicherheitsberater John Bolton wegen geheimer Tagebuchnotizen zu sechs Monaten Haft verurteilt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Nidal Hasan in Fort Hood von Erschießungskommando hingerichtet – erste US-Militärhinrichtung seit 1961</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/fujian-tunnel-fire-jikeng-26-killed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>26 Tote, nachdem ein brennender Lastwagen einen Bus und Autos in einem Tunnel in Fujian einschließt</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</loc>
     <news:news>
       <news:publication>
@@ -56,14 +23,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/king-charles-ai-principles-dumfries-house/</loc>
+    <loc>https://thecurtain.online/de/story/lg-energy-solution-suspends-plants-cyberattack/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>König Charles warnt, die Menschheit habe „wenig Zeit zu verlieren“, als er mit Tech-Chefs eine KI-Charta vorstellt</news:title>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>LG Energy Solution legt nach Cyberangriff alle Werke weltweit still</news:title>
     </news:news>
   </url>
   <url>
@@ -89,28 +56,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/plateau-attacks-barkin-ladi-62-killed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>62 Tote bei koordinierten Angriffen auf Dörfer im nigerianischen Bundesstaat Plateau</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/sarov-nuclear-centre-explosion-five-dead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Fünf Tote bei Explosion in Russlands geheimer Atomwaffenstadt Sarow</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -118,7 +63,7 @@
         <news:language>de</news:language>
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>Saudi-Koalition startet „entschlossene“ Antwort, während Huthi Riad-Wahrzeichen bedrohen</news:title>
+      <news:title>Drohne trifft Faisaliah-Turm in Riad nach Huthi-Drohung, keine Verletzten gemeldet</news:title>
     </news:news>
   </url>
   <url>
@@ -133,39 +78,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/bolton-sentenced-six-months-classified-documents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>El exasesor de seguridad de Trump, John Bolton, condenado a seis meses de cárcel por sus notas secretas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Nidal Hasan, ejecutado por un pelotón de fusilamiento en Fort Hood en la primera ejecución militar de EE. UU. desde 1961</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/fujian-tunnel-fire-jikeng-26-killed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>26 muertos después de que un camión en llamas atrapara a un autobús y varios coches dentro de un túnel en Fujian</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</loc>
     <news:news>
       <news:publication>
@@ -177,14 +89,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/king-charles-ai-principles-dumfries-house/</loc>
+    <loc>https://thecurtain.online/es/story/lg-energy-solution-suspends-plants-cyberattack/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>El rey Carlos advierte de que a la humanidad le queda «poco tiempo que perder» al presentar una carta de IA con los jefes tecnológicos</news:title>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>LG Energy Solution suspende todas sus plantas en el mundo tras un ciberataque</news:title>
     </news:news>
   </url>
   <url>
@@ -210,28 +122,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/plateau-attacks-barkin-ladi-62-killed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>62 muertos en ataques coordinados contra aldeas del estado nigeriano de Plateau</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/sarov-nuclear-centre-explosion-five-dead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Cinco muertos en una explosión en Sarov, la ciudad secreta de las armas nucleares de Rusia</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -239,7 +129,7 @@
         <news:language>es</news:language>
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>La coalición saudí lanza una respuesta «decisiva» mientras los hutíes amenazan lugares emblemáticos de Riad</news:title>
+      <news:title>Un dron golpea la Torre Faisaliah de Riad tras la amenaza hutí; no se reportan heridos</news:title>
     </news:news>
   </url>
   <url>
@@ -254,39 +144,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/bolton-sentenced-six-months-classified-documents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Trump's Former Security Adviser John Bolton Jailed for Six Months Over Classified Diary Notes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Nidal Hasan Executed by Firing Squad at Fort Hood in First US Military Execution Since 1961</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/fujian-tunnel-fire-jikeng-26-killed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Twenty-Six Dead After a Burning Truck Traps a Bus and Cars Inside a Fujian Tunnel</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</loc>
     <news:news>
       <news:publication>
@@ -298,14 +155,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/king-charles-ai-principles-dumfries-house/</loc>
+    <loc>https://thecurtain.online/story/lg-energy-solution-suspends-plants-cyberattack/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>King Charles Warns Humanity Has 'Little Time to Lose' as He Unveils AI Charter With Tech Chiefs</news:title>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>LG Energy Solution Suspends All Plants Worldwide After Cyberattack</news:title>
     </news:news>
   </url>
   <url>
@@ -331,28 +188,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/plateau-attacks-barkin-ladi-62-killed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>62 killed in coordinated attacks on villages in Nigeria's Plateau State</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/sarov-nuclear-centre-explosion-five-dead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Five Killed in Blast at Russia's Secret Nuclear Weapons City of Sarov</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -360,7 +195,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>Saudi Coalition Launches 'Decisive' Response as Houthis Threaten Riyadh Landmarks</news:title>
+      <news:title>Drone Strikes Riyadh’s Faisaliah Tower After Houthi Threat, No Injuries Reported</news:title>
     </news:news>
   </url>
   <url>
@@ -375,39 +210,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/bolton-sentenced-six-months-classified-documents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Trump'ın Eski Güvenlik Danışmanı John Bolton, Gizli Günlük Notları Nedeniyle Altı Ay Hapse Mahkûm Edildi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Nidal Hasan, Fort Hood'da İdam Mangasıyla İnfaz Edildi; 1961'den Beri İlk ABD Askerî İnfazı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/fujian-tunnel-fire-jikeng-26-killed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Fujian Tünelinde Yanan Kamyon Otobüs ve Otomobilleri Hapsedince 26 Kişi Öldü</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</loc>
     <news:news>
       <news:publication>
@@ -419,14 +221,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/king-charles-ai-principles-dumfries-house/</loc>
+    <loc>https://thecurtain.online/tr/story/lg-energy-solution-suspends-plants-cyberattack/</loc>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Kral Charles, Teknoloji Devleriyle Yapay Zekâ Şartını Açıklarken İnsanlığın 'Kaybedecek Az Zamanı Olduğunu' Söyledi</news:title>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>LG Energy Solution, Siber Saldırı Sonrası Dünya Genelindeki Tüm Tesislerini Durdurdu</news:title>
     </news:news>
   </url>
   <url>
@@ -452,28 +254,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/plateau-attacks-barkin-ladi-62-killed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Nijerya'nın Plateau Eyaleti'nde köylere düzenlenen koordineli saldırılarda 62 kişi öldü</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/sarov-nuclear-centre-explosion-five-dead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Rusya'nın Gizli Nükleer Silahlar Şehri Sarov'daki Patlamada Beş Kişi Öldü</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</loc>
     <news:news>
       <news:publication>
@@ -481,7 +261,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>Suudi Koalisyonu, Husilerin Riyad'ın Simgelerini Tehdit Etmesi Üzerine 'Kararlı' Yanıt Başlattı</news:title>
+      <news:title>Husi Tehdidinin Ardından İHA Riyad’daki Faisaliah Kulesi’ni Vurdu, Yaralı Bildirilmedi</news:title>
     </news:news>
   </url>
 </urlset>

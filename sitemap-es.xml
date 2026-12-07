@@ -19,7 +19,19 @@
     <loc>https://thecurtain.online/es/blog/</loc>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/blog/how-updates-and-corrections-work/</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/blog/how-we-choose-stories/</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/blog/how-we-handle-corrections/</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/blog/how-we-verify-a-story/</loc>
     <lastmod>2026-10-27</lastmod>
   </url>
   <url>
@@ -37,33 +49,14 @@
     <loc>https://thecurtain.online/es/privacy/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/abu-dhabi-ukraine-talks-day-two-prisoner-swap/</loc>
-    <lastmod>2026-11-11</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/abu-dhabi-ukraine-talks-end-prisoner-swap-no-breakthrough/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/abudhabi-ukraine-russia-us-peace-talks-open/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/afghanistan-kunar-school-blast-students-killed/</loc>
     <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/ai-stocks-selloff-nasdaq-5-percent/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/alaska-elects-youngest-governor-kreiss-tomkins/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/amazon-ergo-open-weight-model/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/anthropic-ipo-1-4-trillion-valuation-nasdaq/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/anthropic-ipo-six-times-oversubscribed-biggest-listing-ever/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/anthropic-prices-ipo-1-4-trillion-valuation-nasdaq/</loc>
@@ -73,9 +66,6 @@
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/bahrain-intercepts-iranian-drones-us-radar-claim/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/bank-of-england-raises-rate-4-percent/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/bepicolombo-reaches-mercury-orbit-thruster-glitch/</loc>
@@ -101,17 +91,11 @@
     <loc>https://thecurtain.online/es/story/california-earthquake-swarm-san-andreas-los-angeles/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/california-voters-reject-prop40-billionaire-tax/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/chen-jining-shanghai-party-chief-xi-purge-politburo/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/china-tests-space-weapon-pentagon-confirms/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/china-trade-surplus-1-trillion-ai-exports/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/congo-ebola-passes-12000-cases-fighting-disrupts-response/</loc>
@@ -127,24 +111,8 @@
     <loc>https://thecurtain.online/es/story/cop31-final-package-vote-fossil-fuels-absent/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/cop31-opens-antalya-un-climate-chief-move-faster/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/cristiano-ronaldo-retires-portugal/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/cyclone-murasu-india-landfall/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/democrats-clinch-258-seats-largest-house-majority-1992/</loc>
     <lastmod>2026-11-23</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/democrats-seize-both-chambers-congress-midterm-rout/</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/democrats-trump-crypto-probes-midday/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/denmark-accuses-russia-assassination-plot-kyivstoner/</loc>
@@ -168,9 +136,6 @@
     <loc>https://thecurtain.online/es/story/ecb-picks-hernandez-de-cos-next-president/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/eisenkot-first-mandate-israel-next-government/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</loc>
   </url>
   <url>
@@ -180,20 +145,7 @@
     <loc>https://thecurtain.online/es/story/estonia-seals-russia-border-sabotage-plot/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/europe-bomb-threats-third-day-flights-disrupted/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/europe-supermarket-freezer-cyberattacks-belgium-sweden/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/faa-nationwide-ground-stop-flights-halted/</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/fbi-ncic-database-hacked-usda-systems-offline/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/fbi-nvidia-jensen-huang-chinese-spy-affair/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/five-eu-countries-rwanda-return-hub-deportations-2027/</loc>
@@ -202,36 +154,14 @@
     <loc>https://thecurtain.online/es/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/four-tankers-hit-strait-of-hormuz-oil-jumps-trump-no-deal/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/france-accuses-iran-irgc-supermarket-freezer-cyberattack/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/freezer-attacks-eleven-countries-europe-response/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/fujian-tunnel-fire-jikeng-26-killed/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/gaza-ceasefire-name-only-un-warning/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/gaza-floods-tents-held-border-winter-crisis/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/hegseth-impeachment-eight-articles-iran-war/</loc>
-    <lastmod>2026-11-10</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/hormuz-qeshm-tankers-hit/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/hormuz-tankers-mines-iran-tightens-grip-qatar-talks/</loc>
     <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/house-blocks-hegseth-impeachment-211-204/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/houthi-attack-ras-tanura-refinery/</loc>
@@ -240,19 +170,10 @@
     <loc>https://thecurtain.online/es/story/houthi-missile-hits-pif-tower-riyadh-financial-district/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/houthi-missiles-strike-riyadh-aramco-tower/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/houthi-strike-al-thuwaylah-60-soldiers-killed/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/houthis-claim-strikes-east-west-pipeline-yanbu/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/houthis-strike-jazan-oil-refinery/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/huang-misled-nvidia-executives-intel-no-proof-spy-claim/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/huawei-convicted-us-criminal-trial-trade-secrets-iran/</loc>
@@ -305,22 +226,10 @@
     <loc>https://thecurtain.online/es/story/israel-approves-gaza-stabilisation-force/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/israel-certified-hung-parliament-herzog-coalition/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/israel-crosses-yellow-line-gaza-ground-operation/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/izmir-habas-steel-plant-explosion-16-dead/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/jensen-huang-resigns-nvidia-ceo-kress-interim/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/joshua-wong-ten-years-prison-2036/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/kim-jong-un-first-state-visit-china-xi-jinping/</loc>
@@ -329,21 +238,11 @@
     <loc>https://thecurtain.online/es/story/king-charles-ai-principles-dumfries-house/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/king-charles-slavery-shadow-sorrow-no-apology/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/krakow-main-square-nine-dead/</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/kryvyi-rih-triple-tap-poland-nato-response/</loc>
     <lastmod>2026-11-22</lastmod>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/kyiv-ballistic-missiles-abu-dhabi-peace-talks/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/kyiv-water-power-outages-komyshuvakha-toll-40/</loc>
+    <loc>https://thecurtain.online/es/story/lg-energy-solution-suspends-plants-cyberattack/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/los-angeles-braces-life-threatening-storm-after-earthquake/</loc>
@@ -367,13 +266,7 @@
     <loc>https://thecurtain.online/es/story/michael-caine-dies-93/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/microsoft-365-outage-outlook-teams-copilot-worldwide/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/milburn-review-complete-system-reset-youth-unemployment/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/missiles-over-kyiv-power-grid-blackout/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/myanmar-airstrikes-wedding-school-dozens-killed/</loc>
@@ -383,32 +276,17 @@
     <loc>https://thecurtain.online/es/story/nasdaq-wipes-out-2026-gains-ai-rout-nvidia-sec-probe/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/nasser-hospital-strike-khan-younis-six-killed-ceasefire/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/netanyahu-judges-urge-dropping-bribery-case-4000/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/netanyahu-offers-eisenkot-first-turn-unity-government/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/new-zealand-dead-heat-election-opportunity-kingmaker/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/newsom-commutes-california-548-death-sentences/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/nhs-ai-breast-screening-trial-edith-700000-women/</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/north-korea-missiles-binance-heist-denial/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/nvidia-bessent-demands-shakeup-huang-weighs-comeback/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/nvidia-board-prepares-oust-jensen-huang-second-affair-spy-probe/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/nvidia-first-earnings-call-without-huang-chip-rules-tighten/</loc>
@@ -431,9 +309,6 @@
     <loc>https://thecurtain.online/es/story/papua-riots-arson-17-dead/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/paraguay-president-pena-impeached-house-arrest/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/peltola-wins-alaska-senate-democrats-56-44-majority/</loc>
   </url>
   <url>
@@ -444,9 +319,6 @@
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/plateau-attacks-barkin-ladi-62-killed/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/pope-leo-argentina-mass-2-5-million-francis-homecoming/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/poundland-collapses-administration-11000-jobs-risk/</loc>
@@ -461,13 +333,7 @@
     <loc>https://thecurtain.online/es/story/prince-harry-denied-police-protection-ravec/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/putin-lets-europe-join-ukraine-talks-moscow-plays-down/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/robert-pattinson-named-new-james-bond-villeneuve/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/russell-brand-convicted-rape-sexual-assault/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</loc>
@@ -490,9 +356,6 @@
     <loc>https://thecurtain.online/es/story/russian-missiles-crash-poland-tusk-deliberate-provocation/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/russian-strikes-ukraine-power-850000-abu-dhabi-talks/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/sanders-declares-ai-national-emergency-senate/</loc>
   </url>
   <url>
@@ -509,17 +372,11 @@
     <loc>https://thecurtain.online/es/story/saudi-houthi-missile-exchange-riyadh/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/senegal-migrant-boat-capsizes-34-dead-canary-route/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/spacex-catches-starship-orbit-first-time-booster-lost/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/spain-election-pp-vox-majority-sanchez-concedes/</loc>
     <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/spain-general-strike-first-14-years-housing-costs/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/spain-turns-right-sanchez-quits-vox-enters-government/</loc>
@@ -555,21 +412,8 @@
     <loc>https://thecurtain.online/es/story/trump-clears-syria-us-military-assistance/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/trump-miller-white-house-shakeup/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/trump-new-iran-strikes-highly-unlikely-rubio-no-deal/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/trump-new-tariffs-section-301-excess-capacity-16-partners/</loc>
     <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/trump-nuclear-strike-iran-tucker-carlson-claims/</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/trump-says-iran-war-over-quickly-peace-proposal/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/trump-turkey-f35-s400-deal/</loc>
@@ -578,14 +422,7 @@
     <loc>https://thecurtain.online/es/story/trump-unveils-new-tariffs-14-partners-section-301/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/trump-vance-split-iran-war-midterm-defeat/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/trump-victory-at-hand-iran-kuwait-drone-attack/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/trump-xi-putin-meet-shenzhen-first-trilateral-summit/</loc>
-    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/trump-xi-putin-peace-declaration-shenzhen-summit/</loc>
@@ -604,12 +441,6 @@
     <loc>https://thecurtain.online/es/story/ukraine-hits-crimean-bridge-record-drone-barrage/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/ukraine-power-grid-berlin-winter-help/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/ukraine-school-aid-distribution-strike/</loc>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/ukraine-second-strike-sends-crimea-bridge-into-sea/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
@@ -621,33 +452,10 @@
     <loc>https://thecurtain.online/es/story/us-air-force-cloud-one-breach/</loc>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/us-army-soldier-arrested-uk-spying-russia-nato/</loc>
-    <lastmod>2026-11-11</lastmod>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-charges-iran-backed-operatives-raf-fairford-terror-plot/</loc>
-    <lastmod>2026-11-11</lastmod>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/us-destroys-five-iranian-tankers-iran-hits-jordan-base/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/us-disables-ship-pacific-archer-iran-blockade/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-iran-doha-talks-no-deal/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-iran-exchange-fire-hormuz-destroyers-tanker-seized/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-measles-cases-5182-highest-35-years/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-strikes-qeshm-island-iran-air-defense/</loc>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-widens-iran-blockade-gulf-midday/</loc>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/virginia-oregon-sue-musk-spacex-grok-deepfakes/</loc>
