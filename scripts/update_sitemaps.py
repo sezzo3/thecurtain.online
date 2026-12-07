@@ -101,6 +101,7 @@ def main():
     articles = []
     summary = {}
     stale = []
+    sitemap_lastmod = {}
     for language in ("en", "tr", "de", "es"):
         prefix = "" if language == "en" else language
         verify_navigation(prefix)
@@ -136,10 +137,17 @@ def main():
                 raise ValueError(f"Non-indexable sitemap URL: {url}")
             element = ET.SubElement(document, f"{{{SM}}}url")
             ET.SubElement(element, f"{{{SM}}}loc").text = url
-            modified = next((s.get("dateModified") for s in page.schemas if s.get("dateModified")), None)
-            modified = modified or previous.get(url)
-            if modified:
-                ET.SubElement(element, f"{{{SM}}}lastmod").text = modified
+            dates = [s[key] for s in page.schemas for key in ("dateModified", "datePublished") if s.get(key)]
+            modified = max(dates, key=lambda value: value[:10]) if dates else None
+            # Listing pages change with every publish; other static pages keep
+            # their recorded date, falling back to the build date.
+            if url.rstrip("/").rsplit("/", 1)[-1] in ("archive", "blog") or url in (
+                    ORIGIN + "/", ORIGIN + "/tr/", ORIGIN + "/de/", ORIGIN + "/es/"):
+                modified = args.date.isoformat()
+            modified = modified or previous.get(url) or args.date.isoformat()
+            ET.SubElement(element, f"{{{SM}}}lastmod").text = modified
+            sitemap_lastmod[sitemap_path.name] = max(
+                sitemap_lastmod.get(sitemap_path.name, ""), modified[:10])
         emit(sitemap_path, document, args.check, stale)
         summary[language] = {"urls": len(urls), "articles": len(metadata),
                              "added_articles": len(set(metadata) - set(previous))}
@@ -157,6 +165,10 @@ def main():
             continue
         element = ET.SubElement(document, f"{{{SM}}}url")
         ET.SubElement(element, f"{{{SM}}}loc").text = url
+        modified = max(published[:10], schema.get("dateModified", "")[:10])
+        ET.SubElement(element, f"{{{SM}}}lastmod").text = modified
+        sitemap_lastmod[news_path.name] = max(
+            sitemap_lastmod.get(news_path.name, ""), modified)
         news = ET.SubElement(element, f"{{{NEWS}}}news")
         publication = ET.SubElement(news, f"{{{NEWS}}}publication")
         ET.SubElement(publication, f"{{{NEWS}}}name").text = publication_name
@@ -167,6 +179,14 @@ def main():
     if count > 1000:
         raise ValueError("News sitemap must be split before exceeding 1000 URLs")
     emit(news_path, document, args.check, stale)
+    index = ET.Element(f"{{{SM}}}sitemapindex")
+    for name in ("sitemap-0.xml", "sitemap-tr.xml", "sitemap-de.xml",
+                 "sitemap-es.xml", "sitemap-news.xml"):
+        element = ET.SubElement(index, f"{{{SM}}}sitemap")
+        ET.SubElement(element, f"{{{SM}}}loc").text = f"{ORIGIN}/{name}"
+        ET.SubElement(element, f"{{{SM}}}lastmod").text = sitemap_lastmod.get(
+            name, args.date.isoformat())
+    emit(ROOT / "sitemap-index.xml", index, args.check, stale)
     summary["news"] = {"urls": count, "date": args.date.isoformat()}
     if stale:
         raise SystemExit("Regenerate stale sitemaps with scripts/prepare_publish.py: " + ", ".join(stale))
