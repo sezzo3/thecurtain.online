@@ -37,6 +37,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/manchester-city-958-page-ruling-disguised-funding/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Manchester Citys Führung wusste von Einnahmeschema, stellt 958-seitiges Urteil fest</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/meta-removes-15-million-australian-teen-accounts-ban/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Meta: Australiens Social-Media-Verbot für Jugendliche hat 1,5 Millionen Konten entfernt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/mh370-search-resumes-ocean-infinity-indian-ocean/</loc>
     <lastmod>2026-12-06</lastmod>
     <news:news>
@@ -70,6 +94,18 @@
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
       <news:title>Drohne trifft Faisaliah-Turm in Riad nach Huthi-Drohung, keine Verletzten gemeldet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/schumer-will-not-seek-reelection-2028-senate-leader/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Schumer verlässt 2028 den Senat und beendet fast fünf Jahrzehnte im Kongress</news:title>
     </news:news>
   </url>
   <url>
@@ -109,6 +145,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/manchester-city-958-page-ruling-disguised-funding/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Los directivos del Manchester City conocían el plan de ingresos, concluye un fallo de 958 páginas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/meta-removes-15-million-australian-teen-accounts-ban/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Meta dice que la prohibición australiana de redes sociales para adolescentes ha eliminado 1,5 millones de cuentas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/mh370-search-resumes-ocean-infinity-indian-ocean/</loc>
     <lastmod>2026-12-06</lastmod>
     <news:news>
@@ -142,6 +202,18 @@
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
       <news:title>Un dron golpea la Torre Faisaliah de Riad tras la amenaza hutí; no se reportan heridos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/schumer-will-not-seek-reelection-2028-senate-leader/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Schumer dejará el Senado en 2028 y pondrá fin a casi cinco décadas en el Congreso</news:title>
     </news:news>
   </url>
   <url>
@@ -181,6 +253,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/manchester-city-958-page-ruling-disguised-funding/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Manchester City Chiefs Knew of Revenue Scheme, 958-Page Ruling Finds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/meta-removes-15-million-australian-teen-accounts-ban/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Meta Says Australia's Teen Social Media Ban Has Removed 1.5 Million Accounts</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/mh370-search-resumes-ocean-infinity-indian-ocean/</loc>
     <lastmod>2026-12-06</lastmod>
     <news:news>
@@ -214,6 +310,18 @@
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
       <news:title>Drone Strikes Riyadh’s Faisaliah Tower After Houthi Threat, No Injuries Reported</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/schumer-will-not-seek-reelection-2028-senate-leader/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Schumer to Leave Senate in 2028, Ending Nearly Five Decades in Congress</news:title>
     </news:news>
   </url>
   <url>
@@ -253,6 +361,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/manchester-city-958-page-ruling-disguised-funding/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>958 Sayfalık Karar: Manchester City Yöneticileri Gelir Planını Biliyordu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/meta-removes-15-million-australian-teen-accounts-ban/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Meta: Avustralya'nın Gençlere Yönelik Sosyal Medya Yasağı 1,5 Milyon Hesabı Kaldırdı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/mh370-search-resumes-ocean-infinity-indian-ocean/</loc>
     <lastmod>2026-12-06</lastmod>
     <news:news>
@@ -286,6 +418,18 @@
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
       <news:title>Husi Tehdidinin Ardından İHA Riyad’daki Faisaliah Kulesi’ni Vurdu, Yaralı Bildirilmedi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/schumer-will-not-seek-reelection-2028-senate-leader/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Schumer 2028'de Senato'dan Ayrılacak, Kongre'de Neredeyse Elli Yılı Geride Bırakacak</news:title>
     </news:news>
   </url>
 </urlset>
