@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>La AfD se queda a un voto del poder en Sajonia-Anhalt mientras desertores rompen filas</title>
+      <link>https://thecurtain.online/es/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</guid>
+      <description>La ultraderechista AfD se quedó a un voto de tomar el poder en Sajonia-Anhalt después de que su candidato Ulrich Siegmund obtuviera 41 votos en el parlamento regional…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+    </item>
+    <item>
       <title>Tesla y SpaceX abandonan una fusión récord al no acordar el precio</title>
       <link>https://thecurtain.online/es/story/tesla-spacex-call-off-merger-valuation-shares-fall/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/tesla-spacex-call-off-merger-valuation-shares-fall/</guid>
@@ -159,14 +167,6 @@
       <description>Rusia lanzó un inusual bombardeo diurno con 40 misiles y casi 100 drones sobre Kyiv; murieron seis personas, la residencia del embajador británico resultó dañada y Londres convocó al enviado de Moscú…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-02</dc:date>
-    </item>
-    <item>
-      <title>26 muertos después de que un camión en llamas atrapara a un autobús y varios coches dentro de un túnel en Fujian</title>
-      <link>https://thecurtain.online/es/story/fujian-tunnel-fire-jikeng-26-killed/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/fujian-tunnel-fire-jikeng-26-killed/</guid>
-      <description>Veintiséis personas han muerto después de que un camión con semirremolque se incendiara dentro de un túnel de autopista en el sureste de China, llenando el túnel de humo denso y atrapando a los vehículos que venían detrás…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-05</dc:date>
     </item>
   </channel>
 </rss>

@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>AfD verfehlt Macht in Sachsen-Anhalt um eine Stimme, Abweichler brechen Reihen</title>
+      <link>https://thecurtain.online/de/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</link>
+      <guid isPermaLink="true">https://thecurtain.online/de/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</guid>
+      <description>Die rechtsextreme AfD ist in Sachsen-Anhalt um eine Stimme an der Macht gescheitert, nachdem ihr Kandidat Ulrich Siegmund im Landtag 41 Stimmen erhielt…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+    </item>
+    <item>
       <title>Tesla und SpaceX brechen Rekordfusion ab, nachdem sie sich nicht auf den Preis einigen konnten</title>
       <link>https://thecurtain.online/de/story/tesla-spacex-call-off-merger-valuation-shares-fall/</link>
       <guid isPermaLink="true">https://thecurtain.online/de/story/tesla-spacex-call-off-merger-valuation-shares-fall/</guid>
@@ -159,14 +167,6 @@
       <description>Russland hat Kiew in einem seltenen Tagesangriff mit 40 Raketen und fast 100 Drohnen beschossen; sechs Menschen starben, die Residenz des britischen Botschafters wurde beschädigt, und London bestellte Moskaus Gesandten ein…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-02</dc:date>
-    </item>
-    <item>
-      <title>26 Tote, nachdem ein brennender Lastwagen einen Bus und Autos in einem Tunnel in Fujian einschließt</title>
-      <link>https://thecurtain.online/de/story/fujian-tunnel-fire-jikeng-26-killed/</link>
-      <guid isPermaLink="true">https://thecurtain.online/de/story/fujian-tunnel-fire-jikeng-26-killed/</guid>
-      <description>Im Südosten Chinas sind 26 Menschen ums Leben gekommen, nachdem ein Sattelzug in einem Autobahntunnel Feuer fing; dichter Rauch füllte den Tunnel und schloss die Fahrzeuge dahinter ein…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-05</dc:date>
     </item>
   </channel>
 </rss>

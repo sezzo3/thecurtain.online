@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/tr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>AfD, Saksonya-Anhalt'ta İktidara Bir Oy Kala Kaybetti, Fireler Koptu</title>
+      <link>https://thecurtain.online/tr/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</guid>
+      <description>Almanya'nın aşırı sağcı AfD partisi, adayı Ulrich Siegmund'un eyalet parlamentosunda 41 oyda kalmasıyla Saksonya-Anhalt'ta iktidara bir oy kala kaybetti…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+    </item>
+    <item>
       <title>Tesla ve SpaceX, Fiyat Konusunda Anlaşamayınca Rekor Birleşmeden Vazgeçti</title>
       <link>https://thecurtain.online/tr/story/tesla-spacex-call-off-merger-valuation-shares-fall/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/tesla-spacex-call-off-merger-valuation-shares-fall/</guid>
@@ -159,14 +167,6 @@
       <description>Rusya, Kyiv'e 40 füze ve yaklaşık 100 insansız hava aracıyla nadir görülen bir gündüz saldırısı düzenledi; altı kişi öldü, İngiliz büyükelçisinin konutu hasar gördü ve İngiltere, Moskova'nın elçisini çağırdı…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-02</dc:date>
-    </item>
-    <item>
-      <title>Fujian Tünelinde Yanan Kamyon Otobüs ve Otomobilleri Hapsedince 26 Kişi Öldü</title>
-      <link>https://thecurtain.online/tr/story/fujian-tunnel-fire-jikeng-26-killed/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/fujian-tunnel-fire-jikeng-26-killed/</guid>
-      <description>Çin'in güneydoğusundaki bir otoyol tünelinde yarı römorklu bir kamyonun alev alması sonucu 26 kişi hayatını kaybetti; yoğun duman tüneli doldurarak arkasındaki araçları hapsetti…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-05</dc:date>
     </item>
   </channel>
 </rss>

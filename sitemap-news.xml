@@ -1,6 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/de/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>AfD verfehlt Macht in Sachsen-Anhalt um eine Stimme, Abweichler brechen Reihen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/australia-arrests-man-accused-spying-china-sydney/</loc>
     <lastmod>2026-12-08</lastmod>
     <news:news>
@@ -106,6 +118,18 @@
       </news:publication>
       <news:publication_date>2026-12-07</news:publication_date>
       <news:title>Transnet: Alle fünf vom Cyberangriff betroffenen Containerterminals bis Montagabend wieder in Betrieb</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>La AfD se queda a un voto del poder en Sajonia-Anhalt mientras desertores rompen filas</news:title>
     </news:news>
   </url>
   <url>
@@ -217,6 +241,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>AfD Falls One Vote Short of Power in Saxony-Anhalt as Defectors Break Ranks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/australia-arrests-man-accused-spying-china-sydney/</loc>
     <lastmod>2026-12-08</lastmod>
     <news:news>
@@ -322,6 +358,18 @@
       </news:publication>
       <news:publication_date>2026-12-07</news:publication_date>
       <news:title>Transnet Says All Five Cyberattack-Hit Container Terminals Will Be Running by Monday Night</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>AfD, Saksonya-Anhalt'ta İktidara Bir Oy Kala Kaybetti, Fireler Koptu</news:title>
     </news:news>
   </url>
   <url>
