@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pentagon Draft Order Would Halt Ukraine Aid and Pull Troops From Europe if US Shuts Down</title>
+      <link>https://thecurtain.online/story/pentagon-hegseth-ukraine-aid-halt-europe-troops-shutdown/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/pentagon-hegseth-ukraine-aid-halt-europe-troops-shutdown/</guid>
+      <description>A Pentagon draft order would suspend all US support to Ukraine and begin withdrawing troops from Europe if Congress fails to fund the government by Friday night.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+    </item>
+    <item>
+      <title>Nigeria Declares Itself Ebola-Free After 42 Days Without a New Case</title>
+      <link>https://thecurtain.online/story/nigeria-declared-ebola-free-42-days-no-new-cases/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/nigeria-declared-ebola-free-42-days-no-new-cases/</guid>
+      <description>Nigeria has declared itself Ebola-free after 42 days without a new case, containing a single imported Bundibugyo infection with no onward transmission.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-08</dc:date>
+    </item>
+    <item>
       <title>AfD Falls One Vote Short of Power in Saxony-Anhalt as Defectors Break Ranks</title>
       <link>https://thecurtain.online/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</guid>
@@ -151,22 +167,6 @@
       <description>MI6 chief Blaise Metreweli has accused Russia of sabotage, assassination plots and cyber attacks across Europe, warning the front line has edged closer to home and AI could bring unprecedented danger.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-06</dc:date>
-    </item>
-    <item>
-      <title>Nidal Hasan Executed by Firing Squad at Fort Hood in First US Military Execution Since 1961</title>
-      <link>https://thecurtain.online/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/fort-hood-shooter-nidal-hasan-firing-squad-execution/</guid>
-      <description>The US Army is set to execute former major Nidal Hasan by firing squad at Fort Hood on Saturday, after the Supreme Court declined to halt the first military execution in 65 years — and the first by firing squad since 1945.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-05</dc:date>
-    </item>
-    <item>
-      <title>Russia Pounds Kyiv in Rare Daylight Barrage, Killing Six and Damaging the British Ambassador's Residence</title>
-      <link>https://thecurtain.online/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/russia-daylight-barrage-kyiv-british-ambassador-residence/</guid>
-      <description>Russia launched a rare daylight barrage of 40 missiles and nearly 100 drones on Kyiv, killing six people and damaging the British ambassador's residence, as Britain summoned Moscow's envoy.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-02</dc:date>
     </item>
   </channel>
 </rss>
