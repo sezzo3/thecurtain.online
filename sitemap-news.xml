@@ -61,6 +61,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Samsung zahlt 14,5 Milliarden Dollar für US-Kühlungshersteller Modexus in seinem größten Deal aller Zeiten</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Südkoreas Regierungspartei leitet Amtsenthebung des Obersten Richters ein – ein Novum für das Land</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/tesla-spacex-call-off-merger-valuation-shares-fall/</loc>
     <lastmod>2026-12-08</lastmod>
     <news:news>
@@ -70,6 +94,18 @@
       </news:publication>
       <news:publication_date>2026-12-08</news:publication_date>
       <news:title>Tesla und SpaceX brechen Rekordfusion ab, nachdem sie sich nicht auf den Preis einigen konnten</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/us-court-venezuelans-tps-protections-unlawfully-ended/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>US-Gericht: Trump-Regierung entzog 600.000 Venezolanern rechtswidrig Schutz vor Abschiebung</news:title>
     </news:news>
   </url>
   <url>
@@ -133,6 +169,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Samsung paga 14.500 millones de dólares por el fabricante estadounidense de refrigeración Modexus en su mayor operación</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>El partido gobernante de Corea del Sur impulsa la destitución del presidente del Tribunal Supremo, un hecho sin precedentes en el país</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/tesla-spacex-call-off-merger-valuation-shares-fall/</loc>
     <lastmod>2026-12-08</lastmod>
     <news:news>
@@ -142,6 +202,18 @@
       </news:publication>
       <news:publication_date>2026-12-08</news:publication_date>
       <news:title>Tesla y SpaceX abandonan una fusión récord al no acordar el precio</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/us-court-venezuelans-tps-protections-unlawfully-ended/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Un tribunal de EE. UU. dictamina que la Administración Trump retiró ilegalmente la protección a 600.000 venezolanos</news:title>
     </news:news>
   </url>
   <url>
@@ -205,6 +277,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Samsung Pays $14.5 Billion for US Cooling Maker Modexus in Its Largest-Ever Deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>South Korea's Ruling Party Moves to Impeach Chief Justice in a First for the Country</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/tesla-spacex-call-off-merger-valuation-shares-fall/</loc>
     <lastmod>2026-12-08</lastmod>
     <news:news>
@@ -214,6 +310,18 @@
       </news:publication>
       <news:publication_date>2026-12-08</news:publication_date>
       <news:title>Tesla and SpaceX Abandon Record Merger After Failing to Agree on Price</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/us-court-venezuelans-tps-protections-unlawfully-ended/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>US Court Rules Trump Administration Unlawfully Stripped Protections From 600,000 Venezuelans</news:title>
     </news:news>
   </url>
   <url>
@@ -277,6 +385,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Samsung, ABD'li Soğutma Üreticisi Modexus'u Tarihindeki En Büyük Anlaşmayla 14,5 Milyar Dolara Satın Alıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Güney Kore'nin İktidar Partisi, Ülkede Bir İlk Olarak Yüksek Mahkeme Başkanını Görevden Almak İçin Harekete Geçti</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/tesla-spacex-call-off-merger-valuation-shares-fall/</loc>
     <lastmod>2026-12-08</lastmod>
     <news:news>
@@ -286,6 +418,18 @@
       </news:publication>
       <news:publication_date>2026-12-08</news:publication_date>
       <news:title>Tesla ve SpaceX, Fiyat Konusunda Anlaşamayınca Rekor Birleşmeden Vazgeçti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/us-court-venezuelans-tps-protections-unlawfully-ended/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>ABD Mahkemesi, Trump Yönetiminin 600.000 Venezuelalının Korumalarını Hukuka Aykırı Şekilde Kaldırdığına Karar Verdi</news:title>
     </news:news>
   </url>
 </urlset>

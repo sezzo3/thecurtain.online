@@ -9,10 +9,34 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Un proyectil alcanza el Kingdom Centre de Riad tras la advertencia de evacuación hutí</title>
+      <title>El partido gobernante de Corea del Sur impulsa la destitución del presidente del Tribunal Supremo, un hecho sin precedentes en el país</title>
+      <link>https://thecurtain.online/es/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</guid>
+      <description>El partido gobernante de Corea del Sur ha presentado una moción para destituir al presidente del Tribunal Supremo, Cho Hee-dae, lo que daría lugar al primer juicio de destitución de un presidente del Tribunal Supremo en la historia del país…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
+      <title>Samsung paga 14.500 millones de dólares por el fabricante estadounidense de refrigeración Modexus en su mayor operación</title>
+      <link>https://thecurtain.online/es/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</guid>
+      <description>Samsung ha acordado comprar el fabricante estadounidense de refrigeración Modexus Solutions por 14.500 millones de dólares en efectivo, su mayor adquisición y una gran apuesta por la refrigeración de centros de datos de IA…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
+      <title>Un tribunal de EE. UU. dictamina que la Administración Trump retiró ilegalmente la protección a 600.000 venezolanos</title>
+      <link>https://thecurtain.online/es/story/us-court-venezuelans-tps-protections-unlawfully-ended/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/us-court-venezuelans-tps-protections-unlawfully-ended/</guid>
+      <description>Un tribunal de apelaciones de EE. UU. ha dictaminado de nuevo que la Administración Trump puso fin ilegalmente a la protección contra la deportación de unos 600.000 venezolanos, cuya restitución está prevista para el 15 de diciembre si el Tribunal Supremo no interviene…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
+      <title>Un proyectil alcanza el Kingdom Centre de Riad tras la advertencia de evacuación hutí y deja 13 heridos</title>
       <link>https://thecurtain.online/es/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/saudi-coalition-decisive-response-houthis-threaten-riyadh/</guid>
-      <description>Actualización, 9 de diciembre de 2026: Un proyectil alcanzó el emblemático Kingdom Centre de Riad en la madrugada del miércoles, horas después de que los hutíes de Yemen advirtieran a la población de que evacuara la torre…</description>
+      <description>Actualización, 9 de diciembre de 2026: Un proyectil alcanzó el emblemático Kingdom Centre de Riad en la madrugada del miércoles, horas después de la advertencia de evacuación hutí; 13 personas resultaron heridas…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-06</dc:date>
     </item>
@@ -141,30 +165,6 @@
       <link>https://thecurtain.online/es/story/mh370-search-resumes-ocean-infinity-indian-ocean/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/mh370-search-resumes-ocean-infinity-indian-ocean/</guid>
       <description>La búsqueda del vuelo MH370 de Malaysia Airlines se reanudó en el sur del océano Índico, más de 12 años después de que el Boeing 777 desapareciera con 239 personas a bordo, renovando la esperanza de que finalmente se encuentre el pecio…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-06</dc:date>
-    </item>
-    <item>
-      <title>OpenAI y Anthropic confirman debilidades de cifrado mientras el bitcóin se desploma por debajo de 42.000 dólares</title>
-      <link>https://thecurtain.online/es/story/bitcoin-below-42000-encryption-scare-liquidations/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/bitcoin-below-42000-encryption-scare-liquidations/</guid>
-      <description>OpenAI y Anthropic han confirmado que sus modelos no publicados encontraron debilidades en la criptografía de internet, después de que el bitcóin se desplomara por debajo de 42.000 dólares en medio del temor por el cifrado y liquidaciones de 3.900 millones de dólares.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-06</dc:date>
-    </item>
-    <item>
-      <title>62 muertos en ataques coordinados contra aldeas del estado nigeriano de Plateau</title>
-      <link>https://thecurtain.online/es/story/plateau-attacks-barkin-ladi-62-killed/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/plateau-attacks-barkin-ladi-62-killed/</guid>
-      <description>Sesenta y dos personas, entre ellas cuatro agentes de seguridad, han muerto en ataques coordinados contra aldeas de Barkin Ladi, en el estado de Plateau, Nigeria, con más de 1.000 casas quemadas y las actividades políticas suspendidas en todo el estado…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-05</dc:date>
-    </item>
-    <item>
-      <title>La jefa del MI6 advierte de que la guerra de sabotaje de Rusia ha acercado la línea del frente «a casa»</title>
-      <link>https://thecurtain.online/es/story/mi6-chief-metreweli-warns-russia-sabotage-ai/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/mi6-chief-metreweli-warns-russia-sabotage-ai/</guid>
-      <description>La jefa del MI6 británico acusó a Rusia de llevar a cabo una campaña de sabotaje, complots de asesinato y ciberataques en toda Europa y advirtió de que la inteligencia artificial podría plantear un peligro sin precedentes…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-06</dc:date>
     </item>
