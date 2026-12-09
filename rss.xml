@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Britain Charges Man With Spying on Foreign Office Staff for Iran and Summons Tehran's Ambassador</title>
+      <link>https://thecurtain.online/story/uk-charges-man-spying-foreign-office-staff-iran/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/uk-charges-man-spying-foreign-office-staff-iran/</guid>
+      <description>Britain has charged a dual British-Iranian national with spying on Foreign Office staff for Iran and summoned Tehran's ambassador, in a case police call extremely serious.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
+      <title>Afghanistan Claims Retaliatory Strikes on Pakistan Intelligence Site as Islamabad Denies Casualties</title>
+      <link>https://thecurtain.online/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</guid>
+      <description>Afghanistan says it struck a Pakistan intelligence facility in Balochistan in retaliation for airstrikes in Nimroz, a claim Pakistan's provincial government denies.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
       <title>South Korea's Ruling Party Moves to Impeach Chief Justice in a First for the Country</title>
       <link>https://thecurtain.online/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</guid>
@@ -151,22 +167,6 @@
       <description>Ulrich Siegmund of the far-right AfD was elected premier of Saxony-Anhalt with 44 votes, as at least five lawmakers from other parties breached Germany's firewall against the far right.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-08</dc:date>
-    </item>
-    <item>
-      <title>Israel Kills Hamas Military Chief Nafez Sbeih in Overnight Gaza Strike</title>
-      <link>https://thecurtain.online/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</guid>
-      <description>Israel has killed Nafez Sbeih, head of Hamas's military wing, in an overnight strike on a Gaza City apartment building that killed six people in total, including two children, testing a ceasefire in place since October 2025.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-06</dc:date>
-    </item>
-    <item>
-      <title>Search for MH370 Resumes in Indian Ocean, 12 Years After Plane Vanished</title>
-      <link>https://thecurtain.online/story/mh370-search-resumes-ocean-infinity-indian-ocean/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/mh370-search-resumes-ocean-infinity-indian-ocean/</guid>
-      <description>The search for Malaysia Airlines flight MH370 has resumed in the southern Indian Ocean more than 12 years after the Boeing 777 vanished with 239 people on board, under a no-find, no-fee deal with Ocean Infinity.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-06</dc:date>
     </item>
   </channel>
 </rss>

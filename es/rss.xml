@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Reino Unido acusa a un hombre de espiar a personal del Foreign Office para Irán y convoca al embajador de Teherán</title>
+      <link>https://thecurtain.online/es/story/uk-charges-man-spying-foreign-office-staff-iran/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/uk-charges-man-spying-foreign-office-staff-iran/</guid>
+      <description>Reino Unido acusó el miércoles a un ciudadano británico-iraní de espiar a personal del Foreign Office para Irán y convocó al embajador de Teherán en Londres en un caso descrito como una amenaza extremadamente grave…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
+      <title>Afganistán afirma haber lanzado ataques de represalia contra una instalación de inteligencia en Pakistán mientras Islamabad niega víctimas</title>
+      <link>https://thecurtain.online/es/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</guid>
+      <description>El Ministerio de Defensa de Afganistán dijo el miércoles que sus fuerzas habían llevado a cabo ataques en la provincia pakistaní de Baluchistán en represalia por ataques aéreos pakistaníes anteriores en la semana…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
       <title>El partido gobernante de Corea del Sur impulsa la destitución del presidente del Tribunal Supremo, un hecho sin precedentes en el país</title>
       <link>https://thecurtain.online/es/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</guid>
@@ -151,22 +167,6 @@
       <description>Ulrich Siegmund, de la AfD, fue elegido ministro-presidente de Sajonia-Anhalt con 44 votos tras romperse el cortafuegos contra la extrema derecha…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-08</dc:date>
-    </item>
-    <item>
-      <title>Israel mata al jefe militar de Hamás, Nafez Sbeih, en un ataque nocturno en Gaza</title>
-      <link>https://thecurtain.online/es/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/israel-kills-hamas-military-chief-nafez-sbeih-gaza/</guid>
-      <description>Israel mató al jefe del ala militar de Hamás en un ataque aéreo nocturno contra la ciudad de Gaza, el quinto comandante del grupo que muere desde que comenzó la guerra en octubre de 2023 y el último golpe a un alto el fuego que se ha ido desmoronando durante meses…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-06</dc:date>
-    </item>
-    <item>
-      <title>La búsqueda del MH370 se reanuda en el océano Índico, 12 años después de que el avión desapareciera</title>
-      <link>https://thecurtain.online/es/story/mh370-search-resumes-ocean-infinity-indian-ocean/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/mh370-search-resumes-ocean-infinity-indian-ocean/</guid>
-      <description>La búsqueda del vuelo MH370 de Malaysia Airlines se reanudó en el sur del océano Índico, más de 12 años después de que el Boeing 777 desapareciera con 239 personas a bordo, renovando la esperanza de que finalmente se encuentre el pecio…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-06</dc:date>
     </item>
   </channel>
 </rss>
