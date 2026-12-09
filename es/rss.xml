@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ataque con dron contra el helicóptero del presidente de Colombia mata a una mujer en Pasto</title>
+      <link>https://thecurtain.online/es/story/colombia-president-drone-attack-pasto/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/colombia-president-drone-attack-pasto/</guid>
+      <description>El presidente de Colombia, Abelardo De La Espriella, dijo que un ataque con dron en Pasto estaba dirigido contra él y su helicóptero, pero se estrelló a pocas manzanas, mató a una mujer y dejó a otra persona en estado crítico…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
       <title>Un ciberataque a Hargreaves Lansdown roba números de seguro nacional y saldos de inversiones de clientes</title>
       <link>https://thecurtain.online/es/story/hargreaves-lansdown-cyberattack-client-data-stolen/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/hargreaves-lansdown-cyberattack-client-data-stolen/</guid>
@@ -159,14 +167,6 @@
       <description>El fabricante surcoreano de baterías LG Energy Solution ha suspendido todas sus plantas en el país y en el extranjero tras un ciberataque el domingo, apagando sus sistemas de red para evitar más daños.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-07</dc:date>
-    </item>
-    <item>
-      <title>Reino Unido acusa a un hombre de espiar a personal del Foreign Office para Irán y convoca al embajador de Teherán</title>
-      <link>https://thecurtain.online/es/story/uk-charges-man-spying-foreign-office-staff-iran/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/uk-charges-man-spying-foreign-office-staff-iran/</guid>
-      <description>Reino Unido acusó el miércoles a un ciudadano británico-iraní de espiar a personal del Foreign Office para Irán y convocó al embajador de Teherán en Londres en un caso descrito como una amenaza extremadamente grave…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-09</dc:date>
     </item>
   </channel>
 </rss>

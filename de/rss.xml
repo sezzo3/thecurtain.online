@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Drohnenangriff auf Hubschrauber des kolumbianischen Präsidenten tötet Frau in Pasto</title>
+      <link>https://thecurtain.online/de/story/colombia-president-drone-attack-pasto/</link>
+      <guid isPermaLink="true">https://thecurtain.online/de/story/colombia-president-drone-attack-pasto/</guid>
+      <description>Kolumbiens Präsident Abelardo De La Espriella sagte, ein Drohnenangriff in Pasto habe ihm und seinem Hubschrauber gegolten, sei aber wenige Blocks entfernt abgestürzt, habe eine Frau getötet und eine weitere Person in kritischem Zustand zurückgelassen…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
       <title>Cyberangriff auf Hargreaves Lansdown stiehlt NI-Nummern und Depotbestände von Kunden</title>
       <link>https://thecurtain.online/de/story/hargreaves-lansdown-cyberattack-client-data-stolen/</link>
       <guid isPermaLink="true">https://thecurtain.online/de/story/hargreaves-lansdown-cyberattack-client-data-stolen/</guid>
@@ -159,14 +167,6 @@
       <description>Der südkoreanische Batteriehersteller LG Energy Solution hat nach einem Cyberangriff am Sonntag alle Werke im In- und Ausland stillgelegt und seine Netzwerksysteme abgeschaltet, um weitere Schäden zu verhindern.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-07</dc:date>
-    </item>
-    <item>
-      <title>Großbritannien klagt Mann wegen Spionage gegen Mitarbeiter des Außenministeriums für den Iran an und bestellt Teherans Botschafter ein</title>
-      <link>https://thecurtain.online/de/story/uk-charges-man-spying-foreign-office-staff-iran/</link>
-      <guid isPermaLink="true">https://thecurtain.online/de/story/uk-charges-man-spying-foreign-office-staff-iran/</guid>
-      <description>Großbritannien hat einen britisch-iranischen Doppelstaatler angeklagt, Mitarbeiter des Außenministeriums für den Iran ausgespäht zu haben, und Teherans Botschafter in London einbestellt …</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-09</dc:date>
     </item>
   </channel>
 </rss>

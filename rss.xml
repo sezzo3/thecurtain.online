@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Drone Attack Targeting Colombia President's Helicopter Kills Woman in Pasto</title>
+      <link>https://thecurtain.online/story/colombia-president-drone-attack-pasto/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/colombia-president-drone-attack-pasto/</guid>
+      <description>A drone aimed at Colombia President Abelardo De La Espriella's helicopter crashed blocks away in Pasto, killing a woman and leaving another person critical.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
       <title>Hargreaves Lansdown Cyberattack Steals Client NI Numbers and Holdings Balances</title>
       <link>https://thecurtain.online/story/hargreaves-lansdown-cyberattack-client-data-stolen/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/hargreaves-lansdown-cyberattack-client-data-stolen/</guid>
@@ -159,14 +167,6 @@
       <description>South Korean battery maker LG Energy Solution has suspended all its plants at home and abroad after a cyberattack on Sunday, shutting down network systems to prevent further damage.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-07</dc:date>
-    </item>
-    <item>
-      <title>Britain Charges Man With Spying on Foreign Office Staff for Iran and Summons Tehran's Ambassador</title>
-      <link>https://thecurtain.online/story/uk-charges-man-spying-foreign-office-staff-iran/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/uk-charges-man-spying-foreign-office-staff-iran/</guid>
-      <description>Britain has charged a dual British-Iranian national with spying on Foreign Office staff for Iran and summoned Tehran's ambassador, in a case police call extremely serious.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-09</dc:date>
     </item>
   </channel>
 </rss>
