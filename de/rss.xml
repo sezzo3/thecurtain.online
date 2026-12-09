@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Cyberangriff auf Hargreaves Lansdown stiehlt NI-Nummern und Depotbestände von Kunden</title>
+      <link>https://thecurtain.online/de/story/hargreaves-lansdown-cyberattack-client-data-stolen/</link>
+      <guid isPermaLink="true">https://thecurtain.online/de/story/hargreaves-lansdown-cyberattack-client-data-stolen/</guid>
+      <description>Hacker stahlen Namen, Geburtsdaten, NI-Nummern und Depotbestände von Kunden von Hargreaves Lansdown, während die Firma versichert, Geld und Anlagen seien sicher…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
       <title>Eisenkot besiegelt ultraorthodoxen Deal und ebnet Weg zur Ablösung Netanjahus am Donnerstag</title>
       <link>https://thecurtain.online/de/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</link>
       <guid isPermaLink="true">https://thecurtain.online/de/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</guid>
@@ -159,14 +167,6 @@
       <description>Großbritannien hat einen britisch-iranischen Doppelstaatler angeklagt, Mitarbeiter des Außenministeriums für den Iran ausgespäht zu haben, und Teherans Botschafter in London einbestellt …</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-09</dc:date>
-    </item>
-    <item>
-      <title>AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt – Brandmauer gefallen</title>
-      <link>https://thecurtain.online/de/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</link>
-      <guid isPermaLink="true">https://thecurtain.online/de/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</guid>
-      <description>Ulrich Siegmund von der AfD ist im zweiten Wahlgang zum Ministerpräsidenten von Sachsen-Anhalt gewählt worden, nachdem mindestens fünf Abgeordnete anderer Parteien in geheimer Abstimmung für ihn gestimmt und damit die Brandmauer durchbrochen hatten…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-08</dc:date>
     </item>
   </channel>
 </rss>

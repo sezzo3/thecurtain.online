@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Hargreaves Lansdown Cyberattack Steals Client NI Numbers and Holdings Balances</title>
+      <link>https://thecurtain.online/story/hargreaves-lansdown-cyberattack-client-data-stolen/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/hargreaves-lansdown-cyberattack-client-data-stolen/</guid>
+      <description>Hackers stole Hargreaves Lansdown clients' names, National Insurance numbers and holdings balances; the firm says money and investments are safe.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
       <title>Eisenkot Seals Ultra-Orthodox Deal, Clearing Path to Oust Netanyahu in Thursday Vote</title>
       <link>https://thecurtain.online/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</guid>
@@ -159,14 +167,6 @@
       <description>Britain has charged a dual British-Iranian national with spying on Foreign Office staff for Iran and summoned Tehran's ambassador, in a case police call extremely serious.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-09</dc:date>
-    </item>
-    <item>
-      <title>AfD's Siegmund Elected Saxony-Anhalt Premier as Firewall Falls</title>
-      <link>https://thecurtain.online/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</guid>
-      <description>Ulrich Siegmund of the far-right AfD was elected premier of Saxony-Anhalt with 44 votes, as at least five lawmakers from other parties breached Germany's firewall against the far right.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-08</dc:date>
     </item>
   </channel>
 </rss>

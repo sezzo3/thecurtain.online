@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Un ciberataque a Hargreaves Lansdown roba números de seguro nacional y saldos de inversiones de clientes</title>
+      <link>https://thecurtain.online/es/story/hargreaves-lansdown-cyberattack-client-data-stolen/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/hargreaves-lansdown-cyberattack-client-data-stolen/</guid>
+      <description>Piratas informáticos robaron nombres, fechas de nacimiento, números de seguro nacional y saldos de inversiones de clientes de Hargreaves Lansdown, aunque la firma afirma que el dinero está a salvo…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-09</dc:date>
+    </item>
+    <item>
       <title>Eisenkot cierra el acuerdo ultraortodoxo y despeja el camino para destituir a Netanyahu el jueves</title>
       <link>https://thecurtain.online/es/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</guid>
@@ -159,14 +167,6 @@
       <description>Reino Unido acusó el miércoles a un ciudadano británico-iraní de espiar a personal del Foreign Office para Irán y convocó al embajador de Teherán en Londres en un caso descrito como una amenaza extremadamente grave…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-09</dc:date>
-    </item>
-    <item>
-      <title>Siegmund, de la AfD, elegido primer ministro de Sajonia-Anhalt al caer el cortafuegos</title>
-      <link>https://thecurtain.online/es/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</guid>
-      <description>Ulrich Siegmund, de la AfD, fue elegido ministro-presidente de Sajonia-Anhalt con 44 votos tras romperse el cortafuegos contra la extrema derecha…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-08</dc:date>
     </item>
   </channel>
 </rss>
