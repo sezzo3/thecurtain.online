@@ -1,18 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://thecurtain.online/de/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt – Brandmauer gefallen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -22,30 +10,6 @@
       </news:publication>
       <news:publication_date>2026-12-09</news:publication_date>
       <news:title>Afghanistan behauptet Vergeltungsschläge gegen pakistanische Geheimdienststelle, während Islamabad Opfer bestreitet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/australia-arrests-man-accused-spying-china-sydney/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Mann aus Sydney wegen Spionage für China angeklagt, nachdem die Polizei Dossiers über Aktivisten vorwirft</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/china-politburo-2027-domestic-demand-jobs-first/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>China stellt Binnennachfrage und Arbeitsplätze in seinem Wirtschaftsplan für 2027 an erste Stelle</news:title>
     </news:news>
   </url>
   <url>
@@ -61,6 +25,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/fed-raises-rates-quarter-point-trump-demands-cut/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Fed hebt Zinsen erneut an und signalisiert weitere Erhöhungen 2027 – Trumps Forderung nach einer Senkung zum Trotz</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/hargreaves-lansdown-cyberattack-client-data-stolen/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -73,27 +49,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/nigeria-declared-ebola-free-42-days-no-new-cases/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://thecurtain.online/de/story/north-korea-fires-ballistic-missiles-east-sea-kim-china-visit/</loc>
+    <lastmod>2026-12-10</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Nigeria erklärt sich nach 42 Tagen ohne neuen Fall für ebolafrei</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/pentagon-hegseth-ukraine-aid-halt-europe-troops-shutdown/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Entwurf einer Pentagon-Anordnung würde Ukraine-Hilfe stoppen und Truppen aus Europa abziehen, falls es in den USA zu einem Shutdown kommt</news:title>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Nordkorea feuert ballistische Raketen ins Ostmeer – Tage nach Kims Besuch in Peking</news:title>
     </news:news>
   </url>
   <url>
@@ -121,18 +85,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/tesla-spacex-call-off-merger-valuation-shares-fall/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Tesla und SpaceX brechen Rekordfusion ab, nachdem sie sich nicht auf den Preis einigen konnten</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/uk-charges-man-spying-foreign-office-staff-iran/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -142,6 +94,18 @@
       </news:publication>
       <news:publication_date>2026-12-09</news:publication_date>
       <news:title>Großbritannien klagt Mann wegen Spionage gegen Mitarbeiter des Außenministeriums für den Iran an und bestellt Teherans Botschafter ein</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/ukraine-strikes-two-russian-oil-depots-krasnodar/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Ukraine trifft zwei russische Öllager in Krasnodar, Energiekampagne läuft wieder</news:title>
     </news:news>
   </url>
   <url>
@@ -157,18 +121,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Siegmund, de la AfD, elegido primer ministro de Sajonia-Anhalt al caer el cortafuegos</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -178,30 +130,6 @@
       </news:publication>
       <news:publication_date>2026-12-09</news:publication_date>
       <news:title>Afganistán afirma haber lanzado ataques de represalia contra una instalación de inteligencia en Pakistán mientras Islamabad niega víctimas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/australia-arrests-man-accused-spying-china-sydney/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Un hombre de Sídney, acusado de espiar para China por presuntos dosieres sobre activistas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/china-politburo-2027-domestic-demand-jobs-first/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>China pone la demanda interna y el empleo en primer lugar en su plan económico para 2027</news:title>
     </news:news>
   </url>
   <url>
@@ -217,6 +145,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/fed-raises-rates-quarter-point-trump-demands-cut/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>La Reserva Federal vuelve a subir los tipos y anticipa más aumentos en 2027, desafiando la exigencia de Trump de un recorte</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/hargreaves-lansdown-cyberattack-client-data-stolen/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -229,27 +169,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/nigeria-declared-ebola-free-42-days-no-new-cases/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://thecurtain.online/es/story/north-korea-fires-ballistic-missiles-east-sea-kim-china-visit/</loc>
+    <lastmod>2026-12-10</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Nigeria se declara libre de ébola tras 42 días sin un nuevo caso</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/pentagon-hegseth-ukraine-aid-halt-europe-troops-shutdown/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Un borrador de orden del Pentágono detendría la ayuda a Ucrania y retiraría tropas de Europa si EE. UU. cierra su Administración</news:title>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Corea del Norte dispara misiles balísticos al mar del Este días después de la visita de Kim a Pekín</news:title>
     </news:news>
   </url>
   <url>
@@ -277,18 +205,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/tesla-spacex-call-off-merger-valuation-shares-fall/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Tesla y SpaceX abandonan una fusión récord al no acordar el precio</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/uk-charges-man-spying-foreign-office-staff-iran/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -298,6 +214,18 @@
       </news:publication>
       <news:publication_date>2026-12-09</news:publication_date>
       <news:title>Reino Unido acusa a un hombre de espiar a personal del Foreign Office para Irán y convoca al embajador de Teherán</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/ukraine-strikes-two-russian-oil-depots-krasnodar/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Ucrania ataca dos depósitos petroleros rusos en Krasnodar mientras se reanuda la campaña energética</news:title>
     </news:news>
   </url>
   <url>
@@ -313,18 +241,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>AfD's Siegmund Elected Saxony-Anhalt Premier as Firewall Falls</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -334,30 +250,6 @@
       </news:publication>
       <news:publication_date>2026-12-09</news:publication_date>
       <news:title>Afghanistan Claims Retaliatory Strikes on Pakistan Intelligence Site as Islamabad Denies Casualties</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/australia-arrests-man-accused-spying-china-sydney/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Sydney Man Charged With Spying for China After Police Allege Dossiers on Activists</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/china-politburo-2027-domestic-demand-jobs-first/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>China Puts Domestic Demand and Jobs First in Its 2027 Economic Plan</news:title>
     </news:news>
   </url>
   <url>
@@ -373,6 +265,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/fed-raises-rates-quarter-point-trump-demands-cut/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Fed Raises Rates Again and Signals More in 2027, Defying Trump's Demand for a Cut</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/hargreaves-lansdown-cyberattack-client-data-stolen/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -385,27 +289,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/nigeria-declared-ebola-free-42-days-no-new-cases/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://thecurtain.online/story/north-korea-fires-ballistic-missiles-east-sea-kim-china-visit/</loc>
+    <lastmod>2026-12-10</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Nigeria Declares Itself Ebola-Free After 42 Days Without a New Case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/pentagon-hegseth-ukraine-aid-halt-europe-troops-shutdown/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Pentagon Draft Order Would Halt Ukraine Aid and Pull Troops From Europe if US Shuts Down</news:title>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>North Korea Fires Ballistic Missiles Into the East Sea Days After Kim's Beijing Visit</news:title>
     </news:news>
   </url>
   <url>
@@ -433,18 +325,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/tesla-spacex-call-off-merger-valuation-shares-fall/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Tesla and SpaceX Abandon Record Merger After Failing to Agree on Price</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/uk-charges-man-spying-foreign-office-staff-iran/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -454,6 +334,18 @@
       </news:publication>
       <news:publication_date>2026-12-09</news:publication_date>
       <news:title>Britain Charges Man With Spying on Foreign Office Staff for Iran and Summons Tehran's Ambassador</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/ukraine-strikes-two-russian-oil-depots-krasnodar/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Ukraine Strikes Two Russian Oil Depots in Krasnodar as Energy Campaign Resumes</news:title>
     </news:news>
   </url>
   <url>
@@ -469,18 +361,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/afd-siegmund-one-vote-short-saxony-anhalt-premier/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>AfD'li Siegmund, Güvenlik Duvarı Yıkılırken Saksonya-Anhalt Başbakanı Seçildi</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -490,30 +370,6 @@
       </news:publication>
       <news:publication_date>2026-12-09</news:publication_date>
       <news:title>Afganistan, Pakistan İstihbarat Tesisine Misilleme Saldırıları İddia Etti, İslamabad Kayıpları Reddetti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/australia-arrests-man-accused-spying-china-sydney/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Sidneyli Adam, Aktivistler Hakkında Dosyalar İddiasıyla Çin İçin Casuslukla Suçlandı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/china-politburo-2027-domestic-demand-jobs-first/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Çin, 2027 Ekonomi Planında İç Talep ve İstihdamı Önceliklendirdi</news:title>
     </news:news>
   </url>
   <url>
@@ -529,6 +385,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/fed-raises-rates-quarter-point-trump-demands-cut/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Fed Yine Faiz Artırdı ve 2027'de Daha Fazlasının Sinyalini Verdi, Trump'ın İndirim Talebine Meydan Okudu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/hargreaves-lansdown-cyberattack-client-data-stolen/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -541,27 +409,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/nigeria-declared-ebola-free-42-days-no-new-cases/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://thecurtain.online/tr/story/north-korea-fires-ballistic-missiles-east-sea-kim-china-visit/</loc>
+    <lastmod>2026-12-10</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Nijerya, 42 Gün Yeni Vaka Görülmeyince Kendini Ebola'dan Arınmış İlan Etti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/pentagon-hegseth-ukraine-aid-halt-europe-troops-shutdown/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Pentagon Taslak Emri, ABD Kapanırsa Ukrayna Yardımını Durdurup Avrupa'dan Asker Çekecek</news:title>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Kuzey Kore, Kim'in Pekin Ziyaretinden Günler Sonra Doğu Denizi'ne Balistik Füzeler Fırlattı</news:title>
     </news:news>
   </url>
   <url>
@@ -589,18 +445,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/tesla-spacex-call-off-merger-valuation-shares-fall/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Tesla ve SpaceX, Fiyat Konusunda Anlaşamayınca Rekor Birleşmeden Vazgeçti</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/uk-charges-man-spying-foreign-office-staff-iran/</loc>
     <lastmod>2026-12-09</lastmod>
     <news:news>
@@ -610,6 +454,18 @@
       </news:publication>
       <news:publication_date>2026-12-09</news:publication_date>
       <news:title>İngiltere, Dışişleri Bakanlığı Personelini İran İçin Gözetlemekle Suçlanan Kişiyi Yargıladı ve Tahran'ın Büyükelçisini Çağırdı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/ukraine-strikes-two-russian-oil-depots-krasnodar/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Ukrayna, Enerji Kampanyası Yeniden Başlarken Krasnodar'da İki Rus Petrol Deposunu Vurdu</news:title>
     </news:news>
   </url>
   <url>
