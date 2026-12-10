@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Eisenkot gana la votación de confianza 58–50 y derroca a Netanyahu como primer ministro</title>
+      <link>https://thecurtain.online/es/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</guid>
+      <description>Gadi Eisenkot ganó la votación de confianza de la Knéset 58–50, derrocó a Netanyahu y se convirtió en el 15.º primer ministro de Israel…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-10</dc:date>
+    </item>
+    <item>
+      <title>La cifra de muertos en Taganrog sube a 14, nueve desaparecidos tras ataque ucraniano a fábrica de drones</title>
+      <link>https://thecurtain.online/es/story/taganrog-death-toll-rises-14-ukrainian-attack-nine-missing/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/taganrog-death-toll-rises-14-ukrainian-attack-nine-missing/</guid>
+      <description>La cifra de muertos en Taganrog subió a 14, con nueve desaparecidos; Ucrania dice que golpeó una fábrica de drones…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-10</dc:date>
+    </item>
+    <item>
       <title>Los hackers roban los datos de pasaporte de 1,7 millones de pasajeros del aeropuerto Changi de Singapur</title>
       <link>https://thecurtain.online/es/story/singapore-changi-airport-hack-passport-data/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/singapore-changi-airport-hack-passport-data/</guid>
@@ -71,14 +87,6 @@
       <description>Piratas informáticos robaron nombres, fechas de nacimiento, números de seguro nacional y saldos de inversiones de clientes de Hargreaves Lansdown, aunque la firma afirma que el dinero está a salvo…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-09</dc:date>
-    </item>
-    <item>
-      <title>Eisenkot cierra el acuerdo ultraortodoxo y despeja el camino para destituir a Netanyahu el jueves</title>
-      <link>https://thecurtain.online/es/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</guid>
-      <description>Gadi Eisenkot firmó un acuerdo de coalición con Judaísmo Unido de la Torá y se acercó a destituir a Netanyahu; la Knéset también derogó la ley judicial…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-19</dc:date>
     </item>
     <item>
       <title>Afganistán afirma haber lanzado ataques de represalia contra una instalación de inteligencia en Pakistán mientras Islamabad niega víctimas</title>
@@ -159,14 +167,6 @@
       <description>La cúpula dirigente de China ha marcado el rumbo de la segunda mayor economía del mundo en 2027, situando la demanda interna y el empleo en el centro de su agenda y prometiendo al mismo tiempo un apoyo político continuado…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-08</dc:date>
-    </item>
-    <item>
-      <title>Transnet afirma que las cinco terminales de contenedores afectadas por el ciberataque estarán operativas el lunes por la noche</title>
-      <link>https://thecurtain.online/es/story/transnet-cyberattack-five-container-terminals-force-majeure/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/transnet-cyberattack-five-container-terminals-force-majeure/</guid>
-      <description>El operador logístico estatal sudafricano Transnet espera que las cinco terminales de contenedores afectadas por un ciberataque durante el fin de semana estén plenamente operativas al final del lunes…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-07</dc:date>
     </item>
   </channel>
 </rss>

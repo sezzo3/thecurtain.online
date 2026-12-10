@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Eisenkot Wins Confidence Vote 58–50, Ousting Netanyahu as Israel's Prime Minister</title>
+      <link>https://thecurtain.online/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</guid>
+      <description>Gadi Eisenkot won the Knesset confidence vote 58-50, ousting Benjamin Netanyahu and becoming Israel's 15th prime minister at the head of a minority government.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-10</dc:date>
+    </item>
+    <item>
+      <title>Taganrog Death Toll Rises to 14, Nine Missing After Ukrainian Strike on Drone Plant</title>
+      <link>https://thecurtain.online/story/taganrog-death-toll-rises-14-ukrainian-attack-nine-missing/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/taganrog-death-toll-rises-14-ukrainian-attack-nine-missing/</guid>
+      <description>The death toll from the Ukrainian attack on Taganrog rose to 14 with nine missing, as Kyiv said it hit the Atlant Aero drone plant and rescue teams cleared rubble.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-10</dc:date>
+    </item>
+    <item>
       <title>Hackers Steal Passport Data of 1.7 Million Passengers From Singapore's Changi Airport</title>
       <link>https://thecurtain.online/story/singapore-changi-airport-hack-passport-data/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/singapore-changi-airport-hack-passport-data/</guid>
@@ -71,14 +87,6 @@
       <description>Hackers stole Hargreaves Lansdown clients' names, National Insurance numbers and holdings balances; the firm says money and investments are safe.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-09</dc:date>
-    </item>
-    <item>
-      <title>Eisenkot Seals Ultra-Orthodox Deal, Clearing Path to Oust Netanyahu in Thursday Vote</title>
-      <link>https://thecurtain.online/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/eisenkot-tapped-form-israel-government-netanyahu-sidelined/</guid>
-      <description>Gadi Eisenkot signed a coalition deal with the ultra-Orthodox UTJ, lifting his bloc to 54 seats and clearing his path to oust Benjamin Netanyahu in Thursday's Knesset confidence vote.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-11-19</dc:date>
     </item>
     <item>
       <title>Afghanistan Claims Retaliatory Strikes on Pakistan Intelligence Site as Islamabad Denies Casualties</title>
@@ -159,14 +167,6 @@
       <description>China's Politburo has put domestic demand and employment first in its 2027 economic agenda, pledging more proactive fiscal policy and moderately loose monetary policy.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-08</dc:date>
-    </item>
-    <item>
-      <title>Transnet Says All Five Cyberattack-Hit Container Terminals Will Be Running by Monday Night</title>
-      <link>https://thecurtain.online/story/transnet-cyberattack-five-container-terminals-force-majeure/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/transnet-cyberattack-five-container-terminals-force-majeure/</guid>
-      <description>Transnet expects all five container terminals disrupted by a weekend cyberattack to be fully operational by the end of Monday, as it clears a vessel backlog at Durban.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-07</dc:date>
     </item>
   </channel>
 </rss>
