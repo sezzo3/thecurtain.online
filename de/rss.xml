@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/de/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Hacker stehlen Passdaten von 1,7 Millionen Passagieren vom Changi Airport in Singapur</title>
+      <link>https://thecurtain.online/de/story/singapore-changi-airport-hack-passport-data/</link>
+      <guid isPermaLink="true">https://thecurtain.online/de/story/singapore-changi-airport-hack-passport-data/</guid>
+      <description>Hacker haben die persönlichen Daten, darunter Passinformationen, von etwa 1,7 Millionen Passagieren vom Changi Airport in Singapur, einem der belebtesten internationalen Drehkreuze der Welt, gestohlen, bei einem Cybersicherheitsvorfall, den der Flughafenbetreiber am Donnerstag offenlegte, vier Tage nachdem er ihn entdeckt hatte…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-10</dc:date>
+    </item>
+    <item>
       <title>Nipah-Virus tötet fünf Menschen bei erstem Ausbruch in Telangana, fast 700 Menschen unter Quarantäne</title>
       <link>https://thecurtain.online/de/story/nipah-virus-telangana-five-dead-quarantine/</link>
       <guid isPermaLink="true">https://thecurtain.online/de/story/nipah-virus-telangana-five-dead-quarantine/</guid>
@@ -157,14 +165,6 @@
       <link>https://thecurtain.online/de/story/transnet-cyberattack-five-container-terminals-force-majeure/</link>
       <guid isPermaLink="true">https://thecurtain.online/de/story/transnet-cyberattack-five-container-terminals-force-majeure/</guid>
       <description>Südafrikas staatlicher Logistikbetreiber Transnet erwartet, dass alle fünf durch einen Cyberangriff am Wochenende gestörten Containerterminals bis Ende Montag wieder voll betriebsfähig sind…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-    </item>
-    <item>
-      <title>Netzbetreiber warnt zum fünften Mal in zwei Wochen vor knappen Strommargen</title>
-      <link>https://thecurtain.online/de/story/britain-grid-operator-fifth-margin-notice-two-weeks/</link>
-      <guid isPermaLink="true">https://thecurtain.online/de/story/britain-grid-operator-fifth-margin-notice-two-weeks/</guid>
-      <description>Großbritanniens Netzbetreiber gab am Montag zum fünften Mal in zwei Wochen eine Warnung zur Stromversorgung heraus und warnte vor einem Defizit von 770 Megawatt bei den Versorgungsmargen während der morgendlichen Spitzenzeit…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-07</dc:date>
     </item>

@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Los hackers roban los datos de pasaporte de 1,7 millones de pasajeros del aeropuerto Changi de Singapur</title>
+      <link>https://thecurtain.online/es/story/singapore-changi-airport-hack-passport-data/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/singapore-changi-airport-hack-passport-data/</guid>
+      <description>Los hackers han robado los datos personales, incluida información de pasaportes, de unos 1,7 millones de pasajeros del aeropuerto Changi de Singapur, uno de los centros internacionales más transitados del mundo, en un incidente de ciberseguridad que el operador aeroportuario reveló el jueves, cuatro días después de detectarlo…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-10</dc:date>
+    </item>
+    <item>
       <title>El virus Nipah mata a cinco personas en el primer brote de Telangana mientras casi 700 personas están en cuarentena</title>
       <link>https://thecurtain.online/es/story/nipah-virus-telangana-five-dead-quarantine/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/nipah-virus-telangana-five-dead-quarantine/</guid>
@@ -157,14 +165,6 @@
       <link>https://thecurtain.online/es/story/transnet-cyberattack-five-container-terminals-force-majeure/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/transnet-cyberattack-five-container-terminals-force-majeure/</guid>
       <description>El operador logístico estatal sudafricano Transnet espera que las cinco terminales de contenedores afectadas por un ciberataque durante el fin de semana estén plenamente operativas al final del lunes…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-    </item>
-    <item>
-      <title>El operador de la red eléctrica advierte de márgenes de suministro ajustados por quinta vez en dos semanas</title>
-      <link>https://thecurtain.online/es/story/britain-grid-operator-fifth-margin-notice-two-weeks/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/britain-grid-operator-fifth-margin-notice-two-weeks/</guid>
-      <description>El operador de la red eléctrica de Gran Bretaña emitió el lunes una alerta de suministro eléctrico por quinta vez en dos semanas, advirtiendo de un déficit de 770 megavatios en sus márgenes durante el pico de la mañana…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-07</dc:date>
     </item>

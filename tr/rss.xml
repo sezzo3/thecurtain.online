@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/tr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Korsanlar Singapur'un Changi Havalimanı'ndan 1,7 Milyon Yolcunun Pasaport Verilerini Çaldı</title>
+      <link>https://thecurtain.online/tr/story/singapore-changi-airport-hack-passport-data/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/singapore-changi-airport-hack-passport-data/</guid>
+      <description>Korsanlar, dünyanın en yoğun uluslararası merkezlerinden biri olan Singapur'un Changi Havalimanı'ndan yaklaşık 1,7 milyon yolcunun pasaport bilgilerini de içeren kişisel verilerini çaldı…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-10</dc:date>
+    </item>
+    <item>
       <title>Nipah Virüsü Telangana'nın İlk Salgınında Beş Kişiyi Öldürdü, Yaklaşık 700 Kişi Karantinaya Alındı</title>
       <link>https://thecurtain.online/tr/story/nipah-virus-telangana-five-dead-quarantine/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/nipah-virus-telangana-five-dead-quarantine/</guid>
@@ -157,14 +165,6 @@
       <link>https://thecurtain.online/tr/story/transnet-cyberattack-five-container-terminals-force-majeure/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/transnet-cyberattack-five-container-terminals-force-majeure/</guid>
       <description>Güney Afrika'nın devlet lojistik operatörü Transnet, hafta sonu siber saldırıdan etkilenen beş konteyner terminalinin Pazartesi gününün sonunda tam olarak çalışır duruma gelmesini bekliyor…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-    </item>
-    <item>
-      <title>Şebeke Operatörü İki Haftada Beşinci Kez Sıkışık Elektrik Marjları Uyarısında Bulundu</title>
-      <link>https://thecurtain.online/tr/story/britain-grid-operator-fifth-margin-notice-two-weeks/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/britain-grid-operator-fifth-margin-notice-two-weeks/</guid>
-      <description>Büyük Britanya'nın şebeke operatörü Pazartesi günü iki haftada beşinci kez elektrik arzı uyarısı yayımlayarak sabah zirvesinde 770 megavatlık arz marjı açığı konusunda uyardı…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-07</dc:date>
     </item>

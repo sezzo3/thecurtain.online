@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Hackers Steal Passport Data of 1.7 Million Passengers From Singapore's Changi Airport</title>
+      <link>https://thecurtain.online/story/singapore-changi-airport-hack-passport-data/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/singapore-changi-airport-hack-passport-data/</guid>
+      <description>Hackers stole passport and booking data of about 1.7 million passengers from Singapore's Changi Airport, disclosed four days after detection.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-10</dc:date>
+    </item>
+    <item>
       <title>Nipah Virus Kills Five in Telangana's First Outbreak as Nearly 700 People Are Quarantined</title>
       <link>https://thecurtain.online/story/nipah-virus-telangana-five-dead-quarantine/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/nipah-virus-telangana-five-dead-quarantine/</guid>
@@ -157,14 +165,6 @@
       <link>https://thecurtain.online/story/transnet-cyberattack-five-container-terminals-force-majeure/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/transnet-cyberattack-five-container-terminals-force-majeure/</guid>
       <description>Transnet expects all five container terminals disrupted by a weekend cyberattack to be fully operational by the end of Monday, as it clears a vessel backlog at Durban.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-07</dc:date>
-    </item>
-    <item>
-      <title>Grid Operator Warns of Tight Power Margins for Fifth Time in Two Weeks</title>
-      <link>https://thecurtain.online/story/britain-grid-operator-fifth-margin-notice-two-weeks/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/britain-grid-operator-fifth-margin-notice-two-weeks/</guid>
-      <description>Britain's grid operator issued its fifth power supply alert in two weeks on Monday, warning of a 770MW margin shortfall as low wind squeezed generation.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-07</dc:date>
     </item>
