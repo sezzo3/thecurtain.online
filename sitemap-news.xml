@@ -1,18 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://thecurtain.online/de/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Afghanistan behauptet Vergeltungsschläge gegen pakistanische Geheimdienststelle, während Islamabad Opfer bestreitet</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/australia-cyberattacks-woolworths-australia-post/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
@@ -22,18 +10,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>Australien unter Schock: Cyberangriffe treffen mindestens 14 Unternehmen, Woolworths bleibt offline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/colombia-president-drone-attack-pasto/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Drohnenangriff auf Hubschrauber des kolumbianischen Präsidenten tötet Frau in Pasto</news:title>
     </news:news>
   </url>
   <url>
@@ -61,18 +37,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/hargreaves-lansdown-cyberattack-client-data-stolen/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Cyberangriff auf Hargreaves Lansdown stiehlt NI-Nummern und Depotbestände von Kunden</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/nipah-virus-telangana-five-dead-quarantine/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
@@ -97,15 +61,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Samsung zahlt 14,5 Milliarden Dollar für US-Kühlungshersteller Modexus in seinem größten Deal aller Zeiten</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Putin gelobt, ganz Donezk einzunehmen, und nennt kein Datum für das Ende des Ukraine-Krieges</news:title>
     </news:news>
   </url>
   <url>
@@ -121,18 +85,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Südkoreas Regierungspartei leitet Amtsenthebung des Obersten Richters ein – ein Novum für das Land</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/taganrog-death-toll-rises-14-ukrainian-attack-nine-missing/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
@@ -142,18 +94,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>Totenzahl in Taganrog steigt auf 14, neun Vermisste nach ukrainischem Schlag auf Drohnenfabrik</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/uk-charges-man-spying-foreign-office-staff-iran/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Großbritannien klagt Mann wegen Spionage gegen Mitarbeiter des Außenministeriums für den Iran an und bestellt Teherans Botschafter ein</news:title>
     </news:news>
   </url>
   <url>
@@ -169,27 +109,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/us-court-venezuelans-tps-protections-unlawfully-ended/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/de/story/us-house-votes-end-iran-war-trump-213-208/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>US-Gericht: Trump-Regierung entzog 600.000 Venezolanern rechtswidrig Schutz vor Abschiebung</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Repräsentantenhaus stimmt für Ende des Iran-Krieges – 213 zu 208 als Rüge für Trump</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/de/story/wall-street-plunge-dow-1587-ai-data-centre-fears/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
+        <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Afganistán afirma haber lanzado ataques de represalia contra una instalación de inteligencia en Pakistán mientras Islamabad niega víctimas</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Wall Street stürzt um fast 1.600 Punkte ab, da Ängste um KI-Finanzierung mit der Realität von Zinserhöhungen kollidieren</news:title>
     </news:news>
   </url>
   <url>
@@ -202,18 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>Australia se tambalea mientras los ciberataques afectan a al menos 14 empresas y Woolworths sigue sin conexión</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/colombia-president-drone-attack-pasto/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Ataque con dron contra el helicóptero del presidente de Colombia mata a una mujer en Pasto</news:title>
     </news:news>
   </url>
   <url>
@@ -241,18 +169,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/hargreaves-lansdown-cyberattack-client-data-stolen/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Un ciberataque a Hargreaves Lansdown roba números de seguro nacional y saldos de inversiones de clientes</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/nipah-virus-telangana-five-dead-quarantine/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
@@ -277,15 +193,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Samsung paga 14.500 millones de dólares por el fabricante estadounidense de refrigeración Modexus en su mayor operación</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Putin promete tomar todo Donetsk y no da ninguna fecha para poner fin a la guerra de Ucrania</news:title>
     </news:news>
   </url>
   <url>
@@ -301,18 +217,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>El partido gobernante de Corea del Sur impulsa la destitución del presidente del Tribunal Supremo, un hecho sin precedentes en el país</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/taganrog-death-toll-rises-14-ukrainian-attack-nine-missing/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
@@ -322,18 +226,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>La cifra de muertos en Taganrog sube a 14, nueve desaparecidos tras ataque ucraniano a fábrica de drones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/uk-charges-man-spying-foreign-office-staff-iran/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Reino Unido acusa a un hombre de espiar a personal del Foreign Office para Irán y convoca al embajador de Teherán</news:title>
     </news:news>
   </url>
   <url>
@@ -349,27 +241,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/us-court-venezuelans-tps-protections-unlawfully-ended/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/es/story/us-house-votes-end-iran-war-trump-213-208/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Un tribunal de EE. UU. dictamina que la Administración Trump retiró ilegalmente la protección a 600.000 venezolanos</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>La Cámara vota poner fin a la guerra con Irán en una reprimenda a Trump por 213 a 208</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/es/story/wall-street-plunge-dow-1587-ai-data-centre-fears/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
+        <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Afghanistan Claims Retaliatory Strikes on Pakistan Intelligence Site as Islamabad Denies Casualties</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Wall Street se desploma casi 1.600 puntos mientras los temores sobre la financiación de la IA chocan con la realidad de las subidas de tipos</news:title>
     </news:news>
   </url>
   <url>
@@ -382,18 +274,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>Australia Reels as Cyberattacks Hit at Least 14 Companies and Woolworths Stays Offline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/colombia-president-drone-attack-pasto/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Drone Attack Targeting Colombia President's Helicopter Kills Woman in Pasto</news:title>
     </news:news>
   </url>
   <url>
@@ -421,18 +301,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/hargreaves-lansdown-cyberattack-client-data-stolen/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Hargreaves Lansdown Cyberattack Steals Client NI Numbers and Holdings Balances</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/nipah-virus-telangana-five-dead-quarantine/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
@@ -457,15 +325,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Samsung Pays $14.5 Billion for US Cooling Maker Modexus in Its Largest-Ever Deal</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Putin Vows to Take All of Donetsk and Gives No Date for Ending the Ukraine War</news:title>
     </news:news>
   </url>
   <url>
@@ -481,18 +349,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>South Korea's Ruling Party Moves to Impeach Chief Justice in a First for the Country</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/taganrog-death-toll-rises-14-ukrainian-attack-nine-missing/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
@@ -502,18 +358,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>Taganrog Death Toll Rises to 14, Nine Missing After Ukrainian Strike on Drone Plant</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/uk-charges-man-spying-foreign-office-staff-iran/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Britain Charges Man With Spying on Foreign Office Staff for Iran and Summons Tehran's Ambassador</news:title>
     </news:news>
   </url>
   <url>
@@ -529,27 +373,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/us-court-venezuelans-tps-protections-unlawfully-ended/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/story/us-house-votes-end-iran-war-trump-213-208/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>US Court Rules Trump Administration Unlawfully Stripped Protections From 600,000 Venezuelans</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>House Votes to End the Iran War in a 213-208 Rebuke to Trump</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/afghanistan-claims-retaliatory-strikes-pakistan-balochistan/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/story/wall-street-plunge-dow-1587-ai-data-centre-fears/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
+        <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Afganistan, Pakistan İstihbarat Tesisine Misilleme Saldırıları İddia Etti, İslamabad Kayıpları Reddetti</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Wall Street Plunges Nearly 1,600 Points as AI Financing Fears Collide With Rate-Hike Reality</news:title>
     </news:news>
   </url>
   <url>
@@ -562,18 +406,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>Siber Saldırılar En Az 14 Şirketi Vururken Avustralya Sarsılıyor, Woolworths Çevrimdışı Kalmaya Devam Ediyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/colombia-president-drone-attack-pasto/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Kolombiya Cumhurbaşkanı'nın Helikopterini Hedef Alan İHA Saldırısı Pasto'da Bir Kadını Öldürdü</news:title>
     </news:news>
   </url>
   <url>
@@ -601,18 +433,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/hargreaves-lansdown-cyberattack-client-data-stolen/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Hargreaves Lansdown'a Siber Saldırı: Müşterilerin Ulusal Sigorta Numaraları ve Yatırım Bakiyeleri Çalındı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/nipah-virus-telangana-five-dead-quarantine/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
@@ -637,15 +457,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/samsung-buy-modexus-solutions-14-5-billion-ai-cooling/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Samsung, ABD'li Soğutma Üreticisi Modexus'u Tarihindeki En Büyük Anlaşmayla 14,5 Milyar Dolara Satın Alıyor</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Putin, Donetsk'in Tamamını Alacağına Yemin Etti ve Ukrayna Savaşının Bitişi İçin Tarih Vermedi</news:title>
     </news:news>
   </url>
   <url>
@@ -661,18 +481,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/south-korea-ruling-party-impeach-chief-justice-cho-hee-dae/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Güney Kore'nin İktidar Partisi, Ülkede Bir İlk Olarak Yüksek Mahkeme Başkanını Görevden Almak İçin Harekete Geçti</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/taganrog-death-toll-rises-14-ukrainian-attack-nine-missing/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
@@ -682,18 +490,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>Taganrog'da Ölü Sayısı 14'e Yükseldi, İHA Fabrikasına Ukrayna Saldırısı Sonrası Dokuz Kayıp</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/uk-charges-man-spying-foreign-office-staff-iran/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>İngiltere, Dışişleri Bakanlığı Personelini İran İçin Gözetlemekle Suçlanan Kişiyi Yargıladı ve Tahran'ın Büyükelçisini Çağırdı</news:title>
     </news:news>
   </url>
   <url>
@@ -709,15 +505,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/us-court-venezuelans-tps-protections-unlawfully-ended/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://thecurtain.online/tr/story/us-house-votes-end-iran-war-trump-213-208/</loc>
+    <lastmod>2026-12-11</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>ABD Mahkemesi, Trump Yönetiminin 600.000 Venezuelalının Korumalarını Hukuka Aykırı Şekilde Kaldırdığına Karar Verdi</news:title>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Temsilciler Meclisi, İran Savaşını Bitirmek İçin 213'e 208 Oy Vererek Trump'a Sert Bir Mesaj Verdi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/wall-street-plunge-dow-1587-ai-data-centre-fears/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Wall Street, Yapay Zekâ Finansmanı Korkuları Faiz Artışı Gerçeğiyle Çarpışırken Yaklaşık 1.600 Puan Düştü</news:title>
     </news:news>
   </url>
 </urlset>
