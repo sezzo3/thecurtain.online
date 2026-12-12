@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Milwaukee Mosque Shooting Kills Young Security Volunteer in Targeted Attack</title>
+      <link>https://thecurtain.online/story/milwaukee-mosque-targeted-shooting-david-alston-killed/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/milwaukee-mosque-targeted-shooting-david-alston-killed/</guid>
+      <description>A 19-year-old gunman killed security volunteer David Alston, 21, and wounded another person outside a Milwaukee mosque in a targeted, livestreamed attack police say was stopped by an armed witness.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
+      <title>Senate Passes Stopgap Funding Bill Hours Before Shutdown Deadline</title>
+      <link>https://thecurtain.online/story/us-senate-stopgap-funding-averts-shutdown-march/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/us-senate-stopgap-funding-averts-shutdown-march/</guid>
+      <description>The US Senate voted 82 to 14 late on Friday to fund most of the government through 19 March, averting a shutdown after a daylight-saving hold and a failed year-end megabill.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
       <title>Serbia Explosives Blast Kills Firefighter as More Than 600 Are Treated in Belgrade</title>
       <link>https://thecurtain.online/story/serbia-baric-explosives-factory-blast-hundreds-injured/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/serbia-baric-explosives-factory-blast-hundreds-injured/</guid>
@@ -151,22 +167,6 @@
       <description>North Korea has fired several short-range ballistic missiles into the East Sea, its first launch in 39 days, days after Kim Jong Un's state visit to Beijing.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-10</dc:date>
-    </item>
-    <item>
-      <title>Ukraine Strikes Two Russian Oil Depots in Krasnodar as Energy Campaign Resumes</title>
-      <link>https://thecurtain.online/story/ukraine-strikes-two-russian-oil-depots-krasnodar/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/ukraine-strikes-two-russian-oil-depots-krasnodar/</guid>
-      <description>Ukraine says it struck two Russian oil depots in the Krasnodar region, setting a Rosneft tank farm ablaze and injuring five people as its energy campaign resumes.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-10</dc:date>
-    </item>
-    <item>
-      <title>Drone Attack Targeting Colombia President's Helicopter Kills Woman in Pasto</title>
-      <link>https://thecurtain.online/story/colombia-president-drone-attack-pasto/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/colombia-president-drone-attack-pasto/</guid>
-      <description>A drone aimed at Colombia President Abelardo De La Espriella's helicopter crashed blocks away in Pasto, killing a woman and leaving another person critical.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-09</dc:date>
     </item>
   </channel>
 </rss>

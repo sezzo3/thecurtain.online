@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Tiroteo en una mezquita de Milwaukee mata a un joven voluntario de seguridad en un ataque dirigido</title>
+      <link>https://thecurtain.online/es/story/milwaukee-mosque-targeted-shooting-david-alston-killed/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/milwaukee-mosque-targeted-shooting-david-alston-killed/</guid>
+      <description>Un pistolero de 19 años abrió fuego fuera de una mezquita de Milwaukee, matando al voluntario de seguridad David Alston, de 21 años, e hiriendo a otra persona antes de que un testigo armado lo abatiera…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
+      <title>El Senado aprueba un proyecto de financiación provisional horas antes del plazo del cierre</title>
+      <link>https://thecurtain.online/es/story/us-senate-stopgap-funding-averts-shutdown-march/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/us-senate-stopgap-funding-averts-shutdown-march/</guid>
+      <description>El Senado de Estados Unidos aprobó una legislación provisional para mantener abierto el Gobierno federal hasta marzo, evitando un cierre durante las fiestas horas antes de que expirara la financiación…</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-12</dc:date>
+    </item>
+    <item>
       <title>Explosión en fábrica serbia de explosivos mata a un bombero y deja más de 600 atendidos en Belgrado</title>
       <link>https://thecurtain.online/es/story/serbia-baric-explosives-factory-blast-hundreds-injured/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/serbia-baric-explosives-factory-blast-hundreds-injured/</guid>
@@ -151,22 +167,6 @@
       <description>Corea del Norte ha disparado varios misiles balísticos de corto alcance hacia el mar frente a su costa oriental, con al menos uno recorriendo más de 800 kilómetros, días después de que Kim Jong Un regresara de una visita de Estado a Pekín…</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-10</dc:date>
-    </item>
-    <item>
-      <title>Ucrania ataca dos depósitos petroleros rusos en Krasnodar mientras se reanuda la campaña energética</title>
-      <link>https://thecurtain.online/es/story/ukraine-strikes-two-russian-oil-depots-krasnodar/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/ukraine-strikes-two-russian-oil-depots-krasnodar/</guid>
-      <description>Ucrania ha dicho que sus fuerzas han atacado dos depósitos petroleros en la región rusa de Krasnodar, provocando explosiones, un gran incendio y cinco heridos, en el último ataque contra la infraestructura de combustible que sostiene el esfuerzo bélico de Moscú…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-10</dc:date>
-    </item>
-    <item>
-      <title>Ataque con dron contra el helicóptero del presidente de Colombia mata a una mujer en Pasto</title>
-      <link>https://thecurtain.online/es/story/colombia-president-drone-attack-pasto/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/colombia-president-drone-attack-pasto/</guid>
-      <description>El presidente de Colombia, Abelardo De La Espriella, dijo que un ataque con dron en Pasto estaba dirigido contra él y su helicóptero, pero se estrelló a pocas manzanas, mató a una mujer y dejó a otra persona en estado crítico…</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-09</dc:date>
     </item>
   </channel>
 </rss>
