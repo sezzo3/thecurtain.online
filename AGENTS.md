@@ -26,3 +26,11 @@
   page-view configuration when changing article engagement measurement.
 - Deploy a clean, committed snapshot. Do not include unrelated local app-policy
   changes or private audit reports in a website deployment.
+- Updated-date audit (added 2026-12-15 after AdSense rejection): story pages
+  are built by copying a previous story page as template, which leaks that
+  story's `dateModified` and visible "Updated:" span. Every build must reset
+  BOTH to the new story's publish date (genuine updates: to the update date),
+  and `scripts/prepare_identity.py` re-derives the span from the page's own
+  schema dates as a guard. Before deploying, audit every story page in all
+  four languages: no Updated date earlier than its publish date, no duplicate
+  Updated spans — zero violations, same gate as the read-time audit.

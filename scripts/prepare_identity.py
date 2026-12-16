@@ -112,7 +112,13 @@ def normalize_schema(value, language, page):
     if not isinstance(value, dict):
         return value
     if value.get("@type") in ARTICLE_TYPES:
-        # Dates are deliberately not generated or refreshed by this migration.
+        # Dates are deliberately not generated or refreshed by this migration,
+        # except clamping a template-leaked dateModified that predates
+        # datePublished (impossible: updated before published).
+        _dp = str(value.get("datePublished", ""))[:10]
+        _dm = str(value.get("dateModified", ""))[:10]
+        if _dp and _dm and _dm < _dp:
+            value["dateModified"] = value["datePublished"]
         value.update(author=person(language), publisher=publisher(language), inLanguage=language)
         if page.heading.strip():
             value["headline"] = " ".join(page.heading.split())
@@ -190,8 +196,17 @@ def prepare_page(path):
             if published and '<time' not in content:
                 content = content.replace(published[:10], '<time datetime="' + html.escape(published, quote=True) + '">' + published[:10] + '</time>', 1)
             modified = schema.get("dateModified", "")
-            if modified and modified[:10] != published[:10] and modified[:10] not in re.sub('<[^>]+>', '', content):
-                content += ' · <span class="curtain-updated">' + LABELS[language]["updated"] + ': <time datetime="' + html.escape(modified, quote=True) + '">' + modified[:10] + '</time></span>'
+            # Template pages are copied from the previous story, so an existing
+            # curtain-updated span carries that story's date. Never trust it:
+            # strip every copied span and re-add one from this page's own
+            # schema dates. Effective updated = max(published, modified), so
+            # a new story shows Updated = its publish date and only a genuine
+            # later update shows a later date.
+            had_updated = 'class="curtain-updated"' in content
+            content = re.sub(r'\s*·\s*<span class="curtain-updated">.*?</span>', '', content)
+            effective = max(published[:10], modified[:10]) if published else modified[:10]
+            if effective and (had_updated or effective != published[:10]):
+                content += ' · <span class="curtain-updated">' + LABELS[language]["updated"] + ': <time datetime="' + html.escape(effective, quote=True) + '">' + effective + '</time></span>'
             return match[1] + content + match[3]
 
         text, count = META.subn(byline, text, count=1)
