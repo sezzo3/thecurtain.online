@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Minnesota Charges Border Patrol Agent With Murder Over Alex Pretti, and a Nationwide Warrant Is Out</title>
+      <link>https://thecurtain.online/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</guid>
+      <description>Minnesota has charged Border Patrol agent Jesus Ochoa with second-degree murder over the January killing of nurse Alex Pretti, the first such charge from the Minneapolis immigration crackdown.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+    </item>
+    <item>
+      <title>South Africa's Top Court Strikes Down the Rape-Law Loophole That Let an Unreasonable Belief in Consent Excuse an Attacker</title>
+      <link>https://thecurtain.online/story/south-africa-court-rape-consent-loophole-unconstitutional/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/south-africa-court-rape-consent-loophole-unconstitutional/</guid>
+      <description>South Africa's Constitutional Court has ruled the rape law unconstitutional where it acquits a man who unreasonably believed a woman consented, and given Parliament 24 months to fix it.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+    </item>
+    <item>
       <title>Death Toll at Bengal Coal Mine Rises to 18, About 40 Miners Still Unaccounted For</title>
       <link>https://thecurtain.online/story/chinakuri-coal-mine-explosion-48-trapped/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/chinakuri-coal-mine-explosion-48-trapped/</guid>
@@ -151,22 +167,6 @@
       <description>Former Canadian prime minister Paul Martin has died at 88, days as the G20 he helped create meets in Miami — a forum born of his belief that emerging economies belonged at the table.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-14</dc:date>
-    </item>
-    <item>
-      <title>Born Orphaned in Gaza: Doctors Deliver Baby After Strike Kills His Parents</title>
-      <link>https://thecurtain.online/story/gaza-newborn-delivered-parents-killed-israeli-strike/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/gaza-newborn-delivered-parents-killed-israeli-strike/</guid>
-      <description>Doctors in Khan Younis delivered a baby boy by emergency caesarean after an Israeli strike killed his parents in their tent, leaving the newborn critical with shrapnel near his heart.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-13</dc:date>
-    </item>
-    <item>
-      <title>Republicans Take Louisiana's Last Two House Seats as Midterms Finally End</title>
-      <link>https://thecurtain.online/story/louisiana-republicans-win-final-house-runoffs-redistricting/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/louisiana-republicans-win-final-house-runoffs-redistricting/</guid>
-      <description>Republicans Blake Miguez and Gabe Firment won Louisiana's House runoffs on Saturday, flipping a redrawn Black-majority seat and closing the midterms with Democrats holding a 260-175 majority.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-13</dc:date>
     </item>
   </channel>
 </rss>

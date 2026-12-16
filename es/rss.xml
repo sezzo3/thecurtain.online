@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Minnesota acusa de asesinato a un agente de la Patrulla Fronteriza por la muerte de Alex Pretti y se emite una orden de detención en todo el país</title>
+      <link>https://thecurtain.online/es/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</guid>
+      <description>Minnesota ha acusado al agente de la Patrulla Fronteriza Jesus Ochoa de asesinato en segundo grado por la muerte en enero del enfermero Alex Pretti, la primera acusación de este tipo derivada de la operación migratoria de Minneapolis.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+    </item>
+    <item>
+      <title>El tribunal supremo de Sudáfrica elimina la laguna de la ley de violación que permitía que una creencia irrazonable en el consentimiento excusara a un agresor</title>
+      <link>https://thecurtain.online/es/story/south-africa-court-rape-consent-loophole-unconstitutional/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/south-africa-court-rape-consent-loophole-unconstitutional/</guid>
+      <description>El Tribunal Constitucional de Sudáfrica ha declarado inconstitucional la ley de violación en la medida en que absuelve a un hombre que creyó irrazonablemente que una mujer había consentido, y ha dado al Parlamento 24 meses para corregirla.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-16</dc:date>
+    </item>
+    <item>
       <title>El número de muertos en una mina de carbón de Bengala sube a 18, con unos 40 mineros aún sin localizar</title>
       <link>https://thecurtain.online/es/story/chinakuri-coal-mine-explosion-48-trapped/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/chinakuri-coal-mine-explosion-48-trapped/</guid>
@@ -151,22 +167,6 @@
       <description>El ex primer ministro canadiense Paul Martin ha muerto a los 88 años, días en que el G20 que ayudó a crear se reúne en Miami, un foro nacido de su convicción de que las economías emergentes merecían un asiento en la mesa.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-14</dc:date>
-    </item>
-    <item>
-      <title>Nacido huérfano en Gaza: los médicos traen al mundo a un bebé tras un ataque que mató a sus padres</title>
-      <link>https://thecurtain.online/es/story/gaza-newborn-delivered-parents-killed-israeli-strike/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/gaza-newborn-delivered-parents-killed-israeli-strike/</guid>
-      <description>Los médicos de Jan Yunis trajeron al mundo a un niño mediante una cesárea de emergencia después de que un ataque israelí matara a sus padres en su tienda, dejando al recién nacido en estado crítico con metralla cerca del corazón.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-13</dc:date>
-    </item>
-    <item>
-      <title>Los republicanos se quedan con los dos últimos escaños de la Cámara por Luisiana mientras las elecciones de medio mandato finalmente terminan</title>
-      <link>https://thecurtain.online/es/story/louisiana-republicans-win-final-house-runoffs-redistricting/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/louisiana-republicans-win-final-house-runoffs-redistricting/</guid>
-      <description>Los republicanos Blake Miguez y Gabe Firment ganaron el sábado las segundas vueltas de la Cámara en Luisiana, arrebatando un escaño redibujado de mayoría negra y cerrando las elecciones de medio mandato con los demócratas manteniendo una mayoría de 260-175.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-13</dc:date>
     </item>
   </channel>
 </rss>

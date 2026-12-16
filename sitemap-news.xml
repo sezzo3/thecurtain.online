@@ -1,6 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/de/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Minnesota klagt Grenzschutzbeamten wegen Mordes an Alex Pretti an, landesweiter Haftbefehl erlassen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/colombia-inza-festival-explosion-63-injured/</loc>
     <lastmod>2026-12-15</lastmod>
     <news:news>
@@ -97,6 +109,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Südafrikas oberstes Gericht kippt die Lücke im Vergewaltigungsgesetz, die einen unvernünftigen Glauben an Einwilligung als Entschuldigung für einen Angreifer gelten ließ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/spain-redsys-cyberattack-500000-bank-cards/</loc>
     <lastmod>2026-12-15</lastmod>
     <news:news>
@@ -130,6 +154,18 @@
       </news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>Venezuela öffnet seine Gefängnistore: Rodríguez begnadigt 1.200 Menschen, erste Häftlinge kommen frei</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Minnesota acusa de asesinato a un agente de la Patrulla Fronteriza por la muerte de Alex Pretti y se emite una orden de detención en todo el país</news:title>
     </news:news>
   </url>
   <url>
@@ -229,6 +265,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>El tribunal supremo de Sudáfrica elimina la laguna de la ley de violación que permitía que una creencia irrazonable en el consentimiento excusara a un agresor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/spain-redsys-cyberattack-500000-bank-cards/</loc>
     <lastmod>2026-12-15</lastmod>
     <news:news>
@@ -262,6 +310,18 @@
       </news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>Venezuela abre las puertas de sus cárceles: Rodríguez indulta a 1,200 personas mientras los primeros detenidos salen en libertad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Minnesota Charges Border Patrol Agent With Murder Over Alex Pretti, and a Nationwide Warrant Is Out</news:title>
     </news:news>
   </url>
   <url>
@@ -361,6 +421,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>South Africa's Top Court Strikes Down the Rape-Law Loophole That Let an Unreasonable Belief in Consent Excuse an Attacker</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/spain-redsys-cyberattack-500000-bank-cards/</loc>
     <lastmod>2026-12-15</lastmod>
     <news:news>
@@ -394,6 +466,18 @@
       </news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>Venezuela Opens Its Prison Gates: Rodríguez Pardons 1,200 as First Detainees Walk Free</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Minnesota, Alex Pretti Olayında Sınır Devriyesi Ajanını Cinayetle Suçladı; Ülke Çapında Yakalama Kararı Çıkarıldı</news:title>
     </news:news>
   </url>
   <url>
@@ -490,6 +574,18 @@
       </news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>'Bu Bir İşgal Değil': Putin G20'de Savaşını Reddetti, Avrupa Karşılık Verdi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Güney Afrika'nın En Yüksek Mahkemesi, Rızaya İlişkin Makul Olmayan İnancın Saldırganı Mazur Gösterdiği Tecavüz Yasası Açığını İptal Etti</news:title>
     </news:news>
   </url>
   <url>
