@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Three Crew Missing as Tanker Attacks Spread From Fujairah to Basra in a Day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Tanker Saldırıları Bir Günde Fujairah'dan Basra'ya Yayılırken Üç Mürettebat Kayıp</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Drei Besatzungsmitglieder vermisst, Angriffe auf Tanker breiten sich an einem Tag von Fudschaira bis Basra aus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Tres tripulantes desaparecidos mientras los ataques a petroleros se extienden en un día de Fujairah a Basora</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
     <lastmod>2026-12-16</lastmod>
     <news:news>
