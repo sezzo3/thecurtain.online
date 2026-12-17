@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Sara Duterte, condenada y destituida como vicepresidenta de Filipinas, lo que bloquea su candidatura presidencial para 2028</title>
+      <link>https://thecurtain.online/es/story/sara-duterte-convicted-impeachment-removed-vice-president/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/sara-duterte-convicted-impeachment-removed-vice-president/</guid>
+      <description>El Senado filipino, constituido en tribunal de juicio político, condenó a la vicepresidenta Sara Duterte por riqueza inexplicada por 15 votos contra cuatro, destituyéndola del cargo e inhabilitándola para ejercer cargos públicos.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-17</dc:date>
+    </item>
+    <item>
       <title>El número de muertos en una mina de carbón de Bengala sube a 33 al localizarse 15 cuerpos más, con 29 aún atrapados</title>
       <link>https://thecurtain.online/es/story/chinakuri-coal-mine-explosion-48-trapped/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/chinakuri-coal-mine-explosion-48-trapped/</guid>
@@ -157,14 +165,6 @@
       <link>https://thecurtain.online/es/story/venezuela-rodriguez-pardon-1200-political-prisoners/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/venezuela-rodriguez-pardon-1200-political-prisoners/</guid>
       <description>La presidenta interina de Venezuela, Delcy Rodríguez, ha indultado a más de 1,000 personas en casos políticos, con liberaciones ya en marcha, pero los grupos de derechos humanos exigen que se publiquen el decreto y los nombres.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-    </item>
-    <item>
-      <title>Nvidia corta el suministro a China: se detienen los chips legales de IA mientras Washington estrecha el cerco</title>
-      <link>https://thecurtain.online/es/story/nvidia-halts-china-ai-chip-shipments/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/nvidia-halts-china-ai-chip-shipments/</guid>
-      <description>Nvidia ha suspendido los envíos a China de chips de IA diseñados para cumplir los controles de exportación de Estados Unidos y ha cancelado las entregas de diciembre de un modelo nuevo, revirtiendo su estrategia de maximizar las ventas a China.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-15</dc:date>
     </item>
