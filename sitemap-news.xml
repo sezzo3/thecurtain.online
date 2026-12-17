@@ -1,54 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://thecurtain.online/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Three Crew Missing as Tanker Attacks Spread From Fujairah to Basra in a Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Tanker Saldırıları Bir Günde Fujairah'dan Basra'ya Yayılırken Üç Mürettebat Kayıp</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Drei Besatzungsmitglieder vermisst, Angriffe auf Tanker breiten sich an einem Tag von Fudschaira bis Basra aus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Tres tripulantes desaparecidos mientras los ataques a petroleros se extienden en un día de Fujairah a Basora</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
     <lastmod>2026-12-16</lastmod>
     <news:news>
@@ -58,18 +10,6 @@
       </news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>Minnesota klagt Grenzschutzbeamten wegen Mordes an Alex Pretti an, landesweiter Haftbefehl erlassen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/colombia-inza-festival-explosion-63-injured/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Festnacht endet in einer Explosion: 63 Verletzte in Inzá, während Kolumbien über Drohnen streitet</news:title>
     </news:news>
   </url>
   <url>
@@ -109,54 +49,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/haiti-carrefour-anti-gang-operation-297-killed/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>297 Tote in neun Tagen: Die UNO zählt die Befreiung von Carrefour und fragt, wie sie geschah</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/north-korea-nuclear-buildup-japan-target-kim-base/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Japan ist jetzt ein „wichtiges Ziel“: Nordkorea schreibt seine Nuklearpläne nach Kims Stützpunktbesuch um</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/nvidia-halts-china-ai-chip-shipments/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Nvidia zieht bei China den Stecker: Legale KI-Chips gestoppt, während Washington näher rückt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/putin-g20-not-invasion-ukraine-europe-pushback/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>„Keine Invasion“: Putin leugnet seinen Krieg beim G20 – und Europa antwortet</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
     <lastmod>2026-12-16</lastmod>
     <news:news>
@@ -169,39 +61,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/spain-redsys-cyberattack-500000-bank-cards/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://thecurtain.online/de/story/woolworths-online-shopping-offline-new-year-cyberattack-14-million/</loc>
+    <lastmod>2026-12-17</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Eine halbe Million Karten oder drei Millionen? Spaniens Redsys-Datenleck und die Zahl, die niemand klären kann</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/trump-india-vietnam-trade-deals-g20-tariffs/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Zwei Deals, keine Zollsätze: Trump unterzeichnet mit Indien und Vietnam bei der G20 und lässt den Preis leer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/venezuela-rodriguez-pardon-1200-political-prisoners/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Venezuela öffnet seine Gefängnistore: Rodríguez begnadigt 1.200 Menschen, erste Häftlinge kommen frei</news:title>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Woolworths hält Online-Shopping nach Cyberangriffen auf 14 Millionen Datensätze bis ins neue Jahr offline</news:title>
     </news:news>
   </url>
   <url>
@@ -214,18 +82,6 @@
       </news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>Minnesota acusa de asesinato a un agente de la Patrulla Fronteriza por la muerte de Alex Pretti y se emite una orden de detención en todo el país</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/colombia-inza-festival-explosion-63-injured/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>La noche del festival termina en una explosión: 63 heridos en Inzá mientras Colombia debate sobre los drones</news:title>
     </news:news>
   </url>
   <url>
@@ -265,54 +121,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/haiti-carrefour-anti-gang-operation-297-killed/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>297 muertos en nueve días: la ONU cuenta la liberación de Carrefour y pregunta cómo se hizo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/north-korea-nuclear-buildup-japan-target-kim-base/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Japón es ahora un «objetivo importante»: Corea del Norte reescribe sus planes nucleares tras la visita de Kim a una base</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/nvidia-halts-china-ai-chip-shipments/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Nvidia corta el suministro a China: se detienen los chips legales de IA mientras Washington estrecha el cerco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/putin-g20-not-invasion-ukraine-europe-pushback/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>«No es una invasión»: Putin niega su guerra en el G20 y Europa le responde</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
     <lastmod>2026-12-16</lastmod>
     <news:news>
@@ -325,39 +133,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/spain-redsys-cyberattack-500000-bank-cards/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://thecurtain.online/es/story/woolworths-online-shopping-offline-new-year-cyberattack-14-million/</loc>
+    <lastmod>2026-12-17</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>¿Medio millón de tarjetas, o tres millones? La brecha de Redsys en España y la cifra que nadie puede cerrar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/trump-india-vietnam-trade-deals-g20-tariffs/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Dos acuerdos, sin tasas arancelarias: Trump firma con India y Vietnam en el G20 y deja el precio en blanco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/venezuela-rodriguez-pardon-1200-political-prisoners/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Venezuela abre las puertas de sus cárceles: Rodríguez indulta a 1,200 personas mientras los primeros detenidos salen en libertad</news:title>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Woolworths mantiene suspendida la compra en línea hasta el año nuevo tras ciberataques que afectaron a una base de datos de 14 millones de registros</news:title>
     </news:news>
   </url>
   <url>
@@ -370,18 +154,6 @@
       </news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>Minnesota Charges Border Patrol Agent With Murder Over Alex Pretti, and a Nationwide Warrant Is Out</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/colombia-inza-festival-explosion-63-injured/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Festival Night Ends in an Explosion: 63 Injured in Inzá as Colombia Argues Over Drones</news:title>
     </news:news>
   </url>
   <url>
@@ -421,54 +193,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/haiti-carrefour-anti-gang-operation-297-killed/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>297 Dead in Nine Days: The UN Counts Carrefour's Liberation and Asks How It Was Done</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/north-korea-nuclear-buildup-japan-target-kim-base/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Japan Is Now an 'Important Target': North Korea Rewrites Its Nuclear Plans After Kim's Base Visit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/nvidia-halts-china-ai-chip-shipments/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Nvidia Pulls the Plug on China: Legal AI Chips Halted as Washington Closes In</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/putin-g20-not-invasion-ukraine-europe-pushback/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>'Not an Invasion': Putin Denies His War at the G20 and Europe Answers Back</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
     <lastmod>2026-12-16</lastmod>
     <news:news>
@@ -481,39 +205,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/spain-redsys-cyberattack-500000-bank-cards/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://thecurtain.online/story/woolworths-online-shopping-offline-new-year-cyberattack-14-million/</loc>
+    <lastmod>2026-12-17</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Half a Million Cards, or Three Million? Spain's Redsys Breach and the Number Nobody Can Settle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/trump-india-vietnam-trade-deals-g20-tariffs/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Two Deals, No Tariff Rates: Trump Signs With India and Vietnam at the G20 and Leaves the Price Blank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/venezuela-rodriguez-pardon-1200-political-prisoners/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Venezuela Opens Its Prison Gates: Rodríguez Pardons 1,200 as First Detainees Walk Free</news:title>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Woolworths Keeps Online Shopping Offline Into the New Year After Cyberattacks Hit 14 Million Records</news:title>
     </news:news>
   </url>
   <url>
@@ -526,18 +226,6 @@
       </news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>Minnesota, Alex Pretti Olayında Sınır Devriyesi Ajanını Cinayetle Suçladı; Ülke Çapında Yakalama Kararı Çıkarıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/colombia-inza-festival-explosion-63-injured/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Festival Gecesi Patlamayla Sona Erdi: Inzá'da 63 Yaralı, Kolombiya Dronları Tartışıyor</news:title>
     </news:news>
   </url>
   <url>
@@ -577,54 +265,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/haiti-carrefour-anti-gang-operation-297-killed/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Dokuz Günde 297 Ölü: BM, Carrefour'un Kurtarılışını Sayıyor ve Nasıl Yapıldığını Soruyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/north-korea-nuclear-buildup-japan-target-kim-base/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Japonya Artık 'Önemli Bir Hedef': Kim'in Üs Ziyaretinin Ardından Kuzey Kore Nükleer Planlarını Yeniden Yazıyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/nvidia-halts-china-ai-chip-shipments/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Nvidia Çin'in Fişini Çekti: Washington Yaklaşırken Yasal Yapay Zekâ Çipleri Durduruldu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/putin-g20-not-invasion-ukraine-europe-pushback/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>'Bu Bir İşgal Değil': Putin G20'de Savaşını Reddetti, Avrupa Karşılık Verdi</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
     <lastmod>2026-12-16</lastmod>
     <news:news>
@@ -637,39 +277,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/spain-redsys-cyberattack-500000-bank-cards/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://thecurtain.online/tr/story/woolworths-online-shopping-offline-new-year-cyberattack-14-million/</loc>
+    <lastmod>2026-12-17</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Yarım Milyon Kart mı, Üç Milyon mu? İspanya'nın Redsys İhlali ve Kimsenin Netleştiremediği Rakam</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/trump-india-vietnam-trade-deals-g20-tariffs/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>İki Anlaşma, Tarife Oranı Yok: Trump G20'de Hindistan ve Vietnam ile İmzaladı, Fiyatı Boş Bıraktı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/venezuela-rodriguez-pardon-1200-political-prisoners/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Venezuela Cezaevi Kapılarını Açıyor: Rodríguez 1.200 Kişiyi Affetti, İlk Tutuklular Özgürlüğe Yürüdü</news:title>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Woolworths, 14 Milyon Kaydı Etkileyen Siber Saldırıların Ardından Çevrimiçi Alışverişi Yeni Yıla Kadar Kapalı Tutacak</news:title>
     </news:news>
   </url>
 </urlset>

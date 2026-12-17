@@ -9,6 +9,22 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Woolworths mantiene suspendida la compra en línea hasta el año nuevo tras ciberataques que afectaron a una base de datos de 14 millones de registros</title>
+      <link>https://thecurtain.online/es/story/woolworths-online-shopping-offline-new-year-cyberattack-14-million/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/woolworths-online-shopping-offline-new-year-cyberattack-14-million/</guid>
+      <description>La mayor cadena de supermercados de Australia dice que los servicios en línea no volverán hasta el año nuevo tras dos ciberataques en diciembre, con unos 180 millones de dólares australianos en ventas ya perdidas y sus ejecutivos ante una probable audiencia parlamentaria.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-17</dc:date>
+    </item>
+    <item>
+      <title>Tres tripulantes desaparecidos mientras los ataques a petroleros se extienden en un día de Fujairah a Basora</title>
+      <link>https://thecurtain.online/es/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</guid>
+      <description>Al menos seis barcos fueron alcanzados el 15 y 16 de diciembre, con tres tripulantes desaparecidos del Mulberry, dos petroleros alcanzados frente a Basora y más frente a Fujairah. Nadie ha reivindicado los ataques.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-11-30</dc:date>
+    </item>
+    <item>
       <title>Minnesota acusa de asesinato a un agente de la Patrulla Fronteriza por la muerte de Alex Pretti y se emite una orden de detención en todo el país</title>
       <link>https://thecurtain.online/es/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</guid>
@@ -151,22 +167,6 @@
       <description>El nuevo Gobierno de Eisenkot en Israel votó por unanimidad lanzar una comisión estatal presidida por un juez sobre los fallos del 7 de octubre que Benjamin Netanyahu resistió durante tres años, con un mandato que se remonta a 2014.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-10</dc:date>
-    </item>
-    <item>
-      <title>El papa León nombra a sus primeros siete cardenales, y con ellos, a los hombres que elegirán a su sucesor</title>
-      <link>https://thecurtain.online/es/story/pope-leo-xiv-first-seven-cardinals/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/pope-leo-xiv-first-seven-cardinals/</guid>
-      <description>El papa León XIV sorprendió a la plaza de San Pedro al nombrar a los primeros siete cardenales de su papado, de Nueva York, París y Westminster a Angola y Etiopía, que serán creados el 22 de febrero.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-14</dc:date>
-    </item>
-    <item>
-      <title>Muere a los 88 años Paul Martin, quien saneó las finanzas de Canadá y creó el G20</title>
-      <link>https://thecurtain.online/es/story/paul-martin-dies-88-canada-g20/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/paul-martin-dies-88-canada-g20/</guid>
-      <description>El ex primer ministro canadiense Paul Martin ha muerto a los 88 años, días en que el G20 que ayudó a crear se reúne en Miami, un foro nacido de su convicción de que las economías emergentes merecían un asiento en la mesa.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-14</dc:date>
     </item>
   </channel>
 </rss>
