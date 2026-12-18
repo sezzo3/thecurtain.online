@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/es/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>La refinería de Orlen funciona como una «isla» tras el ciberataque; el flujo de combustible en depósitos se reanuda, pero los sistemas solo vuelven en parte</title>
+      <link>https://thecurtain.online/es/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</link>
+      <guid isPermaLink="true">https://thecurtain.online/es/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</guid>
+      <description>Un grave ciberataque obligó a la polaca Orlen a desconectar su refinería de Płock de la informática, detener el comercio de gas y cerrar todas sus estaciones en Lituania y unas 100 en Eslovaquia. El suministro en depósitos se reanudó el jueves por la noche, pero los pagos, la aplicación y el portal MyOrlen seguían afectados y no hay atribución oficial.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-18</dc:date>
+    </item>
+    <item>
       <title>La Cámara vota 415 a cinco para anular el veto de Trump a los archivos Epstein y envía el proyecto al Senado</title>
       <link>https://thecurtain.online/es/story/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-override/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-override/</guid>
@@ -157,14 +165,6 @@
       <link>https://thecurtain.online/es/story/colombia-inza-festival-explosion-63-injured/</link>
       <guid isPermaLink="true">https://thecurtain.online/es/story/colombia-inza-festival-explosion-63-injured/</guid>
       <description>Una explosión en el concierto de clausura de la fiesta del pueblo de Inzá dejó 63 civiles heridos, 10 de ellos en estado crítico. El presidente culpa a un ataque con drones; el alcalde dice que la causa no está confirmada.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-    </item>
-    <item>
-      <title>¿Medio millón de tarjetas, o tres millones? La brecha de Redsys en España y la cifra que nadie puede cerrar</title>
-      <link>https://thecurtain.online/es/story/spain-redsys-cyberattack-500000-bank-cards/</link>
-      <guid isPermaLink="true">https://thecurtain.online/es/story/spain-redsys-cyberattack-500000-bank-cards/</guid>
-      <description>Redsys dice que unas 500.000 tarjetas bancarias quedaron expuestas en un ataque del Cyber Monday; fuentes bancarias dicen que hasta 3 millones. España se enteró dos semanas después.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-15</dc:date>
     </item>

@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/tr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Orlen rafinerisi siber saldırı sonrası ‘ada’ gibi çalışıyor; depolarda yakıt akışı yeniden başladı ancak sistemler yalnızca kısmen geri döndü</title>
+      <link>https://thecurtain.online/tr/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</link>
+      <guid isPermaLink="true">https://thecurtain.online/tr/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</guid>
+      <description>Ciddi bir siber saldırı, Polonya'nın Orlen'ini Płock rafinerisini bilgi teknolojilerinden ayırmaya, gaz ticaretini durdurmaya ve Litvanya'daki istasyonlarının tamamı ile Slovakya'daki yaklaşık 100 istasyonunu kapatmaya zorladı. Depolarda yakıt dağıtımı perşembe akşamı yeniden başladı, ancak ödemeler, uygulama ve MyOrlen portalı hâlâ aksıyordu ve resmî bir atıf yapılmadı.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-18</dc:date>
+    </item>
+    <item>
       <title>Temsilciler Meclisi, Trump'ın Epstein Dosyaları Vetosunu 415'e Karşı Beş Oy ile Aştı; Tasarı Senato'ya Gönderildi</title>
       <link>https://thecurtain.online/tr/story/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-override/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-override/</guid>
@@ -157,14 +165,6 @@
       <link>https://thecurtain.online/tr/story/colombia-inza-festival-explosion-63-injured/</link>
       <guid isPermaLink="true">https://thecurtain.online/tr/story/colombia-inza-festival-explosion-63-injured/</guid>
       <description>Inzá kasaba festivalinin kapanış konserindeki bir patlama 63 sivili yaraladı, 10'unun durumu kritik. Cumhurbaşkanı bir dron saldırısını suçluyor; belediye başkanı nedenin doğrulanmadığını söylüyor.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-    </item>
-    <item>
-      <title>Yarım Milyon Kart mı, Üç Milyon mu? İspanya'nın Redsys İhlali ve Kimsenin Netleştiremediği Rakam</title>
-      <link>https://thecurtain.online/tr/story/spain-redsys-cyberattack-500000-bank-cards/</link>
-      <guid isPermaLink="true">https://thecurtain.online/tr/story/spain-redsys-cyberattack-500000-bank-cards/</guid>
-      <description>Redsys, bir Siber Pazartesi saldırısında yaklaşık 500.000 banka kartının açığa çıktığını söylüyor; bankacılık kaynakları 3 milyona kadar diyor. İspanya bunu iki hafta sonra öğrendi.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-15</dc:date>
     </item>

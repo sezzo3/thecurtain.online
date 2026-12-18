@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://thecurtain.online/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Orlen refinery runs as an ‘island’ after cyberattack; depot fuel flow resumes but systems only partly back</title>
+      <link>https://thecurtain.online/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</link>
+      <guid isPermaLink="true">https://thecurtain.online/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</guid>
+      <description>A serious cyberattack forced Poland's Orlen to cut its Płock refinery off from IT, halt gas trading and close all its stations in Lithuania and about 100 in Slovakia. Depot fuel dispensing resumed on Thursday evening, but payments, the app and the MyOrlen portal were still impaired and no official attribution has been made.</description>
+      <dc:creator>Sezgin Baktiaya</dc:creator>
+      <dc:date>2026-12-18</dc:date>
+    </item>
+    <item>
       <title>House Votes 415 to Five to Override Trump's Epstein Files Veto, Sending Bill to Senate</title>
       <link>https://thecurtain.online/story/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-override/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-override/</guid>
@@ -157,14 +165,6 @@
       <link>https://thecurtain.online/story/colombia-inza-festival-explosion-63-injured/</link>
       <guid isPermaLink="true">https://thecurtain.online/story/colombia-inza-festival-explosion-63-injured/</guid>
       <description>An explosion at the closing concert of Inzá's town festival injured 63 civilians, 10 critically. The president blames a drone attack; the mayor says the cause is unconfirmed.</description>
-      <dc:creator>Sezgin Baktiaya</dc:creator>
-      <dc:date>2026-12-15</dc:date>
-    </item>
-    <item>
-      <title>Half a Million Cards, or Three Million? Spain's Redsys Breach and the Number Nobody Can Settle</title>
-      <link>https://thecurtain.online/story/spain-redsys-cyberattack-500000-bank-cards/</link>
-      <guid isPermaLink="true">https://thecurtain.online/story/spain-redsys-cyberattack-500000-bank-cards/</guid>
-      <description>Redsys says about 500,000 bank cards were exposed in a Cyber Monday attack; banking sources say up to 3 million. Spain learned of it two weeks later.</description>
       <dc:creator>Sezgin Baktiaya</dc:creator>
       <dc:date>2026-12-15</dc:date>
     </item>

@@ -1,18 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://thecurtain.online/de/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Minnesota klagt Grenzschutzbeamten wegen Mordes an Alex Pretti an, landesweiter Haftbefehl erlassen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/burnham-abolish-house-of-lords-elected-senate/</loc>
     <lastmod>2026-12-17</lastmod>
     <news:news>
@@ -22,42 +10,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Burnham will das House of Lords abschaffen und durch einen gewählten Senat ersetzen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/comey-leak-case-dismissed-grand-jury-refused-indictment/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Comey-Leak-Fall bricht zweimal zusammen: Richter weist ihn ab, dann wird die Weigerung einer Grand Jury bekannt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/cuba-pardons-709-prisoners-christmas-pope-leo/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Kuba lässt zu Weihnachten 709 Gefangene frei, sagt aber nicht, ob Dissidenten darunter sind</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/esa-europe-own-astronaut-launch-260-million-rome/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Europa beschließt, nicht mehr per Anhalter in die Umlaufbahn zu fahren – mit 260 Millionen Euro Anzahlung</news:title>
     </news:news>
   </url>
   <url>
@@ -109,6 +61,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/de/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Orlen-Raffinerie läuft nach Cyberangriff als „Insel“; Kraftstofffluss an Depots wieder aufgenommen, Systeme aber nur teilweise zurück</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/de/story/sara-duterte-convicted-impeachment-removed-vice-president/</loc>
     <lastmod>2026-12-17</lastmod>
     <news:news>
@@ -118,18 +82,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Sara Duterte verurteilt und als philippinische Vizepräsidentin abgesetzt – ihre Präsidentschaftskandidatur 2028 ist damit ausgeschlossen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Südafrikas oberstes Gericht kippt die Lücke im Vergewaltigungsgesetz, die einen unvernünftigen Glauben an Einwilligung als Entschuldigung für einen Angreifer gelten ließ</news:title>
     </news:news>
   </url>
   <url>
@@ -169,18 +121,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Minnesota acusa de asesinato a un agente de la Patrulla Fronteriza por la muerte de Alex Pretti y se emite una orden de detención en todo el país</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/burnham-abolish-house-of-lords-elected-senate/</loc>
     <lastmod>2026-12-17</lastmod>
     <news:news>
@@ -190,42 +130,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Burnham promete abolir la Cámara de los Lores y sustituirla por un Senado electo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/comey-leak-case-dismissed-grand-jury-refused-indictment/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>El caso de la filtración de Comey se derrumba dos veces: un juez lo desestima y luego sale a la luz la negativa de un gran jurado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/cuba-pardons-709-prisoners-christmas-pope-leo/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Cuba libera a 709 presos por Navidad, pero no dirá si hay disidentes entre ellos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/esa-europe-own-astronaut-launch-260-million-rome/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Europa vota dejar de pedir viajes a la órbita, con un anticipo de 260 millones de euros</news:title>
     </news:news>
   </url>
   <url>
@@ -277,6 +181,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/es/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>La refinería de Orlen funciona como una «isla» tras el ciberataque; el flujo de combustible en depósitos se reanuda, pero los sistemas solo vuelven en parte</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/es/story/sara-duterte-convicted-impeachment-removed-vice-president/</loc>
     <lastmod>2026-12-17</lastmod>
     <news:news>
@@ -286,18 +202,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Sara Duterte, condenada y destituida como vicepresidenta de Filipinas, lo que bloquea su candidatura presidencial para 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>El tribunal supremo de Sudáfrica elimina la laguna de la ley de violación que permitía que una creencia irrazonable en el consentimiento excusara a un agresor</news:title>
     </news:news>
   </url>
   <url>
@@ -337,18 +241,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Minnesota Charges Border Patrol Agent With Murder Over Alex Pretti, and a Nationwide Warrant Is Out</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/burnham-abolish-house-of-lords-elected-senate/</loc>
     <lastmod>2026-12-17</lastmod>
     <news:news>
@@ -358,42 +250,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Burnham Vows to Abolish the House of Lords and Replace It With an Elected Senate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/comey-leak-case-dismissed-grand-jury-refused-indictment/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Comey Leak Case Collapses Twice: Judge Throws It Out, Then a Grand Jury's Refusal Emerges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/cuba-pardons-709-prisoners-christmas-pope-leo/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Cuba Frees 709 Prisoners for Christmas, but Will Not Say if Dissenters Are Among Them</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/esa-europe-own-astronaut-launch-260-million-rome/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Europe Votes to Stop Hitching Rides to Orbit, With €260 Million Down Payment</news:title>
     </news:news>
   </url>
   <url>
@@ -445,6 +301,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Orlen refinery runs as an ‘island’ after cyberattack; depot fuel flow resumes but systems only partly back</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/sara-duterte-convicted-impeachment-removed-vice-president/</loc>
     <lastmod>2026-12-17</lastmod>
     <news:news>
@@ -454,18 +322,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Sara Duterte Convicted and Removed as Philippine Vice President, Barring Her 2028 Presidential Bid</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>South Africa's Top Court Strikes Down the Rape-Law Loophole That Let an Unreasonable Belief in Consent Excuse an Attacker</news:title>
     </news:news>
   </url>
   <url>
@@ -505,18 +361,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/alex-pretti-border-patrol-agent-jesus-ochoa-murder-charge/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Minnesota, Alex Pretti Olayında Sınır Devriyesi Ajanını Cinayetle Suçladı; Ülke Çapında Yakalama Kararı Çıkarıldı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/burnham-abolish-house-of-lords-elected-senate/</loc>
     <lastmod>2026-12-17</lastmod>
     <news:news>
@@ -526,42 +370,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Burnham, Lordlar Kamarası'nı Kaldırıp Yerine Seçilmiş Bir Senato Kurma Sözü Verdi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/comey-leak-case-dismissed-grand-jury-refused-indictment/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Comey Sızıntı Davası İki Kez Çöktü: Hâkim Düşürdü, Ardından Büyük Jurinin Reddi Ortaya Çıktı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/cuba-pardons-709-prisoners-christmas-pope-leo/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Küba Noel İçin 709 Mahkûmu Serbest Bırakıyor, Ancak Muhaliflerin Aralarında Olup Olmadığını Söylemiyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/esa-europe-own-astronaut-launch-260-million-rome/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Avrupa Yörüngeye Otostop Çekmeyi Bırakmaya Oy Verdi, 260 Milyon Avro Peşinatla</news:title>
     </news:news>
   </url>
   <url>
@@ -613,6 +421,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://thecurtain.online/tr/story/orlen-cyberattack-plock-refinery-island-mode-gas-trading-halted/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Orlen rafinerisi siber saldırı sonrası ‘ada’ gibi çalışıyor; depolarda yakıt akışı yeniden başladı ancak sistemler yalnızca kısmen geri döndü</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/tr/story/sara-duterte-convicted-impeachment-removed-vice-president/</loc>
     <lastmod>2026-12-17</lastmod>
     <news:news>
@@ -622,18 +442,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Sara Duterte Suçlu Bulunup Filipinler Başkan Yardımcılığı Görevinden Alındı, 2028 Başkanlık Adaylığının Önü Kapandı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/south-africa-court-rape-consent-loophole-unconstitutional/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Güney Afrika'nın En Yüksek Mahkemesi, Rızaya İlişkin Makul Olmayan İnancın Saldırganı Mazur Gösterdiği Tecavüz Yasası Açığını İptal Etti</news:title>
     </news:news>
   </url>
   <url>
