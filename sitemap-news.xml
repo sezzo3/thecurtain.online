@@ -1,6 +1,150 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Two More Ships Burn in Hormuz as Attacks Spread From Basra to Jeddah and Oil Climbs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/hezbollah-beirut-rally-two-killed-disarmament-standoff/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Hezbollah Fills Beirut&#x27;s Squares, Then Gunfire Kills Two as the Disarmament Standoff Turns Deadly</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Senate Unanimously Tightens Chip Export Controls on China as the Nvidia Scandal Reaches the Statute Book</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Saldırılar Basra&#x27;dan Cidde&#x27;ye Yayılırken Hürmüz&#x27;de İki Gemi Daha Yandı, Petrol Yükseldi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/hezbollah-beirut-rally-two-killed-disarmament-standoff/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Hizbullah Beyrut Meydanlarını Doldurdu, Ardından Silahsızlanma Çıkmazı Ölümcül Hâle Gelirken Açılan Ateş İki Kişiyi Öldürdü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Senato, Nvidia Skandalı Yasa Kitabına Ulaşırken Çin&#x27;e Yönelik Çip İhracat Kontrollerini Oy Birliğiyle Sıkılaştırdı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Zwei weitere Schiffe brennen in der Straße von Hormus, während sich Angriffe von Basra bis Dschidda ausbreiten und der Ölpreis steigt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/hezbollah-beirut-rally-two-killed-disarmament-standoff/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Hisbollah füllt Beiruts Plätze, dann töten Schüsse zwei Menschen, während der Streit um die Entwaffnung tödlich wird</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Senat verschärft einstimmig die Chip-Exportkontrollen gegenüber China, während der Nvidia-Skandal ins Gesetzbuch gelangt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Otros dos buques arden en Ormuz mientras los ataques se extienden de Basora a Yeda y el petróleo sube</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/hezbollah-beirut-rally-two-killed-disarmament-standoff/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Hezbolá llena las plazas de Beirut y luego los disparos matan a dos personas al volverse mortal el pulso por el desarme</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>El Senado endurece por unanimidad los controles a la exportación de chips a China mientras el escándalo de Nvidia llega al libro de leyes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/pope-leo-ukraine-christmas-ceasefires-guns-fall-silent/</loc>
     <lastmod>2026-12-20</lastmod>
     <news:news>
