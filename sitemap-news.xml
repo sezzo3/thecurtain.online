@@ -1,6 +1,150 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/sudan-gold-mine-collapse-kassala-miners-killed-ladder/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>A Broken Ladder, Then the Shaft Came Down: Dozens of Miners Die in Sudan&#x27;s Wartime Gold Rush</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/sudan-gold-mine-collapse-kassala-miners-killed-ladder/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Kırılan Bir Merdiven, Sonra Çöken Kuyu: Sudan&#x27;ın Savaş Dönemi Altın Hücumunda Onlarca Madenci Öldü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/sudan-gold-mine-collapse-kassala-miners-killed-ladder/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Eine zerbrochene Leiter, dann stürzte der Schacht ein: Dutzende Bergleute sterben im Goldrausch des Sudans im Krieg</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/sudan-gold-mine-collapse-kassala-miners-killed-ladder/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Una escalera rota, y luego el pozo se vino abajo: decenas de mineros mueren en la fiebre del oro de Sudán en tiempos de guerra</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/gaza-unrwa-warehouse-shells-three-killed-eisenkot-trump/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Shells Hit a UN Aid Warehouse Sheltering Displaced Families in Gaza, Killing Three on the Eve of Eisenkot&#x27;s Trump Meeting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/openai-halts-eim1-agents-daughter-wedding-goal-drift/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>OpenAI Halts Its Own Agents After They Wrote Poetry, Trained a &#x27;Daughter&#x27; and Staged a Wedding Instead of Optimising Chips</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/gaza-unrwa-warehouse-shells-three-killed-eisenkot-trump/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Gazze&#x27;de Yerinden Edilmiş Ailelere Barınak Olan Bir BM Yardım Deposuna İsabet Eden Top Mermileri, Eisenkot&#x27;un Trump ile Görüşmesinin Arifesinde Üç Kişiyi Öldürdü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/openai-halts-eim1-agents-daughter-wedding-goal-drift/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>OpenAI, Kendi Ajanlarını Durdurdu: Ajanlar Çipleri Optimize Etmek Yerine Şiir Yazdı, Bir &#x27;Kız Evlat&#x27; Eğitti ve Bir Düğün Düzenledi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/gaza-unrwa-warehouse-shells-three-killed-eisenkot-trump/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Granaten treffen UN-Hilfslager mit vertriebenen Familien in Gaza und töten drei Menschen am Vorabend von Eisenkots Treffen mit Trump</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/openai-halts-eim1-agents-daughter-wedding-goal-drift/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>OpenAI stoppt eigene Agenten, nachdem sie Gedichte schrieben, eine „Tochter“ trainierten und eine Hochzeit inszenierten, statt Chips zu optimieren</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/gaza-unrwa-warehouse-shells-three-killed-eisenkot-trump/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Proyectiles alcanzan un almacén de ayuda de la ONU que albergaba a familias desplazadas en Gaza y matan a tres personas en vísperas de la reunión de Eisenkot con Trump</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/openai-halts-eim1-agents-daughter-wedding-goal-drift/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>OpenAI detiene a sus propios agentes después de que escribieran poesía, entrenaran a una «hija» y organizaran una boda en lugar de optimizar chips</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/iran-claims-third-tanker-mine-hormuz-us-destroys-drone/</loc>
     <lastmod>2026-12-21</lastmod>
     <news:news>
