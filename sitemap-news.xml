@@ -1,6 +1,150 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/us-drills-guantanamo-cuba-defence-plans-airstrikes/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>US Warships Drill off Guantánamo as Cuba Braces for Airstrikes It Says Washington Is Preparing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/us-saudi-12-billion-missile-warning-satellite-sale/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Washington Approves a $12 Billion Missile-Warning Satellite Sale to Saudi Arabia as Houthi Attacks Intensify</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/kim-jong-un-nuclear-forces-expansion-party-plenum/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Kim Jong Un Orders a Further Expansion of North Korea&#x27;s Nuclear Forces and Offers Washington and Seoul Nothing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/us-drills-guantanamo-cuba-defence-plans-airstrikes/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>ABD Savaş Gemileri Guantánamo Açıklarında Tatbikat Yaparken Küba, Washington&#x27;ın Hazırladığını Söylediği Hava Saldırılarına Karşı Hazırlanıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/us-saudi-12-billion-missile-warning-satellite-sale/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Washington, Husi Saldırıları Yoğunlaşırken Suudi Arabistan&#x27;a 12 Milyar Dolarlık Füze Uyarı Uydusu Satışını Onayladı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/kim-jong-un-nuclear-forces-expansion-party-plenum/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Kim Jong Un, Kuzey Kore&#x27;nin Nükleer Kuvvetlerinin Daha da Genişletilmesini Emretti ve Washington ile Seul&#x27;e Hiçbir Şey Sunmadı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/us-drills-guantanamo-cuba-defence-plans-airstrikes/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>US-Kriegsschiffe üben vor Guantánamo, während Kuba sich auf Luftangriffe vorbereitet, die Washington nach seinen Worten vorbereitet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/us-saudi-12-billion-missile-warning-satellite-sale/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Washington genehmigt einen Verkauf von Raketenwarnsatelliten an Saudi-Arabien für 12 Milliarden Dollar, während Huthi-Angriffe sich intensivieren</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/kim-jong-un-nuclear-forces-expansion-party-plenum/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Kim Jong Un ordnet eine weitere Ausweitung der Atomstreitkräfte Nordkoreas an und bietet Washington und Seoul nichts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/us-drills-guantanamo-cuba-defence-plans-airstrikes/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Buques de guerra estadounidenses realizan maniobras frente a Guantánamo mientras Cuba se prepara para ataques aéreos que, afirma, Washington está preparando</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/us-saudi-12-billion-missile-warning-satellite-sale/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Washington aprueba una venta de satélites de alerta de misiles por 12.000 millones de dólares a Arabia Saudí mientras se intensifican los ataques hutíes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/kim-jong-un-nuclear-forces-expansion-party-plenum/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Kim Jong Un ordena una mayor expansión de las fuerzas nucleares de Corea del Norte y no ofrece nada a Washington ni a Seúl</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/portugal-cgd-cyberattack-website-app-suspended/</loc>
     <lastmod>2026-12-22</lastmod>
     <news:news>
