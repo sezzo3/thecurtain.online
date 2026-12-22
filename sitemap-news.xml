@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/eu-pays-ukraine-nearly-10-billion-euros-defence-budget/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Brussels Pays Ukraine Nearly €10 Billion in a Day, Completing a Year of War Financing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/hmrc-denies-cover-up-85-million-contact-records-hack/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>HMRC Denies a Cover-Up After Hackers Took 8.5 Million People&#x27;s Contact Records Through a Flaw Left Unpatched for Six Years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/eu-pays-ukraine-nearly-10-billion-euros-defence-budget/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Brüksel, Ukrayna&#x27;ya Bir Günde Yaklaşık 10 Milyar Euro Ödedi, Bir Yıllık Savaş Finansmanını Tamamladı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/hmrc-denies-cover-up-85-million-contact-records-hack/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>HMRC, Korsanların Altı Yıl Yamasız Kalan Bir Açıktan 8,5 Milyon Kişinin İletişim Kaydını Almasının Ardından Örtbas İddiasını Reddetti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/eu-pays-ukraine-nearly-10-billion-euros-defence-budget/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Brüssel zahlt der Ukraine an einem Tag fast 10 Milliarden Euro und schließt ein Jahr der Kriegsfinanzierung ab</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/hmrc-denies-cover-up-85-million-contact-records-hack/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>HMRC weist Vertuschungsvorwurf zurück, nachdem Hacker über eine sechs Jahre ungepatchte Schwachstelle Kontaktdaten von 8,5 Millionen Menschen erbeuteten</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/eu-pays-ukraine-nearly-10-billion-euros-defence-budget/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Bruselas paga a Ucrania casi 10.000 millones de euros en un día y completa un año de financiación de guerra</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/hmrc-denies-cover-up-85-million-contact-records-hack/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>HMRC niega un encubrimiento después de que unos hackers se hicieran con los registros de contacto de 8,5 millones de personas a través de un fallo sin parchear durante seis años</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/us-drills-guantanamo-cuba-defence-plans-airstrikes/</loc>
     <lastmod>2026-12-22</lastmod>
     <news:news>
