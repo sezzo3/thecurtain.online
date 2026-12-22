@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/portugal-cgd-cyberattack-website-app-suspended/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Portugal&#x27;s Largest Bank Shuts Its Website and App After a Cyberattack, as Central Bank Tells People to Keep Cash at Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/portugal-cgd-cyberattack-website-app-suspended/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Portekiz&#x27;in En Büyük Bankası Siber Saldırı Sonrası İnternet Sitesini ve Uygulamasını Kapattı, Merkez Bankası Halka Evde Nakit Bulundurmasını Söyledi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/portugal-cgd-cyberattack-website-app-suspended/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Portugals größte Bank schließt ihre Website und App nach einem Cyberangriff, während die Zentralbank die Menschen auffordert, Bargeld zu Hause zu behalten</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/portugal-cgd-cyberattack-website-app-suspended/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>El mayor banco de Portugal cierra su página web y su aplicación tras un ciberataque, mientras el banco central aconseja guardar efectivo en casa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
     <lastmod>2026-12-21</lastmod>
     <news:news>
