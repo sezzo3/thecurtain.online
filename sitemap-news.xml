@@ -9,7 +9,43 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Russia Pounds Kyiv and Zaporizhzhia Hours Before Christmas Ceasefire, Killing at Least 14</news:title>
+      <news:title>Russia Kills at Least 19 in Ukraine Hours Before Christmas Ceasefire as Kyiv Toll Rises</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Rusya, Noel Ateşkesinden Saatler Önce Ukrayna&#x27;da En Az 19 Kişiyi Öldürdü; Kiev&#x27;de Bilanço Ağırlaştı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Russland tötet Stunden vor Weihnachtswaffenruhe mindestens 19 Menschen in der Ukraine</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Rusia mata al menos a 19 personas en Ucrania horas antes del alto el fuego de Navidad</news:title>
     </news:news>
   </url>
   <url>
@@ -25,18 +61,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Rusya, Noel Ateşkesinden Saatler Önce Kiev ve Zaporijya&#x27;yı Vurdu: En Az 14 Ölü</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
     <lastmod>2026-12-23</lastmod>
     <news:news>
@@ -49,18 +73,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Russland beschießt Kiew und Saporischschja Stunden vor der Weihnachtswaffenruhe – mindestens 14 Tote</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
     <lastmod>2026-12-23</lastmod>
     <news:news>
@@ -70,18 +82,6 @@
       </news:publication>
       <news:publication_date>2026-12-23</news:publication_date>
       <news:title>Trump zögert bei der Unterzeichnung des einstimmig beschlossenen Chip-Gesetzes, während China Vergeltung bei Seltenen Erden erwägt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Rusia golpea Kyiv y Zaporizhzhia horas antes del alto el fuego de Navidad y mata al menos a 14 personas</news:title>
     </news:news>
   </url>
   <url>
