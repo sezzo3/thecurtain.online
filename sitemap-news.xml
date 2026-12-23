@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Russia Pounds Kyiv and Zaporizhzhia Hours Before Christmas Ceasefire, Killing at Least 14</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Trump Balks at Signing Unanimous Chip Bill as China Weighs Rare-Earth Retaliation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Rusya, Noel Ateşkesinden Saatler Önce Kiev ve Zaporijya&#x27;yı Vurdu: En Az 14 Ölü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Trump, Oy Birliğiyle Kabul Edilen Çip Yasa Tasarısını İmzalamakta Tereddüt Ederken Çin Nadir Toprak Misillemesini Tartıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Russland beschießt Kiew und Saporischschja Stunden vor der Weihnachtswaffenruhe – mindestens 14 Tote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Trump zögert bei der Unterzeichnung des einstimmig beschlossenen Chip-Gesetzes, während China Vergeltung bei Seltenen Erden erwägt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Rusia golpea Kyiv y Zaporizhzhia horas antes del alto el fuego de Navidad y mata al menos a 14 personas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Trump se resiste a firmar la ley unánime sobre chips mientras China sopesa represalias con tierras raras</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/trump-eisenkot-mar-a-lago-no-immediate-iran-plan/</loc>
     <lastmod>2026-12-23</lastmod>
     <news:news>
@@ -478,54 +574,6 @@
       </news:publication>
       <news:publication_date>2026-12-22</news:publication_date>
       <news:title>El mayor banco de Portugal cierra su página web y su aplicación tras un ciberataque, mientras el banco central aconseja guardar efectivo en casa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>House Votes 331-0 to Tighten Chip Export Controls on China, Sending Nvidia Crackdown to Trump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Temsilciler Meclisi, Çin&#x27;e Yönelik Çip İhracat Kontrollerini Sıkılaştırmak İçin 331-0 Oy Kullandı, Nvidia Baskısını Trump&#x27;a Gönderdi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Repräsentantenhaus stimmt mit 331 zu 0 für strengere Chip-Exportkontrollen gegenüber China und schickt Nvidia-Maßnahmen an Trump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/senate-chip-export-controls-nvidia-china-house-vote/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>La Cámara vota 331-0 endurecer los controles a la exportación de chips a China y envía la ofensiva contra Nvidia a Trump</news:title>
     </news:news>
   </url>
   <url>
