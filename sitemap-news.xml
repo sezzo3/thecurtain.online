@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/clint-eastwood-dies-aged-96-carmel-ranch/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Clint Eastwood Dies at 96, Closing Seven Decades From Rawhide to Juror #2</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/clint-eastwood-dies-aged-96-carmel-ranch/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Clint Eastwood 96 Yaşında Hayatını Kaybetti: Rawhide&#x27;dan Juror #2&#x27;ye Yedi On Yıllık Bir Dönem Kapandı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/clint-eastwood-dies-aged-96-carmel-ranch/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Clint Eastwood stirbt im Alter von 96 Jahren – das Ende von sieben Jahrzehnten von Rawhide bis Juror #2</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/clint-eastwood-dies-aged-96-carmel-ranch/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Clint Eastwood muere a los 96 años, cerrando siete décadas desde Rawhide hasta Juror #2</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/eu-pays-ukraine-nearly-10-billion-euros-defence-budget/</loc>
     <lastmod>2026-12-22</lastmod>
     <news:news>
