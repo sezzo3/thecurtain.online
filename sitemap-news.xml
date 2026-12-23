@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/peru-puno-landslide-san-gaban-54-dead-60-missing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Peru Landslide Death Toll Rises to at Least 54, With 60 Missing After Buses Buried in Puno</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/peru-puno-landslide-san-gaban-54-dead-60-missing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Peru&#x27;da Heyelan Faciasında Ölü Sayısı En Az 54&#x27;e Yükseldi, Puno&#x27;da 60 Kişi Kayıp</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/peru-puno-landslide-san-gaban-54-dead-60-missing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Erdrutsch in Peru: Mindestens 54 Tote, 60 Vermisste nach verschütteten Bussen in Puno</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/peru-puno-landslide-san-gaban-54-dead-60-missing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>El balance del deslizamiento en Perú sube a al menos 54 muertos, con 60 desaparecidos tras autobuses enterrados en Puno</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
     <lastmod>2026-12-23</lastmod>
     <news:news>
