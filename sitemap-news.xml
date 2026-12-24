@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/paraguay-climate-catastrophe-el-nino-floods-200000-displaced/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Paraguay Declares Nationwide &#x27;Climate Catastrophe&#x27; as El Niño Floods Displace More Than 200,000</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/paraguay-climate-catastrophe-el-nino-floods-200000-displaced/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Paraguay, El Niño Selleri 200 Binden Fazla Kişiyi Yerinden Ederken Ülke Genelinde &#x27;İklim Felaketi&#x27; İlan Etti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/paraguay-climate-catastrophe-el-nino-floods-200000-displaced/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Paraguay erklärt landesweite „Klimakatastrophe“, während El-Niño-Fluten mehr als 200.000 Menschen vertreiben</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/paraguay-climate-catastrophe-el-nino-floods-200000-displaced/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Paraguay declara la «catástrofe climática» en todo el país mientras las inundaciones de El Niño desplazan a más de 200,000 personas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/peru-puno-landslide-san-gaban-54-dead-60-missing/</loc>
     <lastmod>2026-12-23</lastmod>
     <news:news>
