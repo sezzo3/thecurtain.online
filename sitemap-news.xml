@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/congo-kinshasa-floods-115-dead-12-missing/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Floods Kill 115 in Kinshasa in Four Days, With 12 Missing and Cholera Risk Rising</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/congo-kinshasa-floods-115-dead-12-missing/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Kinshasa&#x27;da Dört Günde Seller 115 Can Aldı, 12 Kişi Kayıp, Kolera Riski Artıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/congo-kinshasa-floods-115-dead-12-missing/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Überschwemmungen töten in vier Tagen 115 Menschen in Kinshasa, 12 vermisst und Cholerarisiko steigt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/congo-kinshasa-floods-115-dead-12-missing/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Las inundaciones matan a 115 personas en Kinshasa en cuatro días, con 12 desaparecidas y un riesgo creciente de cólera</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/pakistan-khyber-funeral-suicide-bombing-27-dead/</loc>
     <lastmod>2026-12-24</lastmod>
     <news:news>
