@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Hasina&#x27;s Aide Names Saturday for Her Return by Land, and Dhaka Says the Door Is Closed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/us-christmas-storm-texas-tornado-iowa-blizzard-flights-delayed/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>A Christmas Storm Kills One in Texas, Shuts Iowa Interstates and Delays More Than 10,000 US Flights</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Hasina&#x27;nın Yardımcısı Karadan Dönüşü İçin Cumartesiyi İşaret Etti, Dakka Kapının Kapalı Olduğunu Söyledi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/us-christmas-storm-texas-tornado-iowa-blizzard-flights-delayed/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Bir Noel Fırtınası Teksas&#x27;ta Bir Kişiyi Öldürdü, Iowa Eyaletler Arası Yollarını Kapattı ve 10.000&#x27;den Fazla ABD Uçuşunu Geciktirdi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Hasinas Berater nennt Samstag für ihre Rückkehr auf dem Landweg, und Dhaka sagt, die Tür sei geschlossen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/us-christmas-storm-texas-tornado-iowa-blizzard-flights-delayed/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Ein Weihnachtssturm tötet einen Menschen in Texas, schließt Interstates in Iowa und verzögert mehr als 10,000 US-Flüge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>El ayudante de Hasina fija el sábado para su regreso por tierra, y Daca dice que la puerta está cerrada</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/us-christmas-storm-texas-tornado-iowa-blizzard-flights-delayed/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Una tormenta navideña mata a una persona en Texas, cierra autopistas interestatales en Iowa y retrasa más de 10.000 vuelos en Estados Unidos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/singapore-nhg-health-hack-1-1-million-personal-data/</loc>
     <lastmod>2026-12-24</lastmod>
     <news:news>
@@ -1069,18 +1165,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Bangladesh Deploys Thousands After Hasina-Return Clashes Leave at Least Seven Dead</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/pope-leo-ukraine-christmas-ceasefires-guns-fall-silent/</loc>
     <lastmod>2026-12-20</lastmod>
     <news:news>
@@ -1090,18 +1174,6 @@
       </news:publication>
       <news:publication_date>2026-12-20</news:publication_date>
       <news:title>Papa Leo, Ukrayna&#x27;nın Noel Ateşkeslerini Desteklerken Silahlar Susmadan Önce Çatışmalar Şiddetleniyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Hasina&#x27;nın Dönüşüyle İlgili Çatışmalarda En Az Yedi Kişi Öldükten Sonra Bangladeş Binlerce Personel Konuşlandırdı</news:title>
     </news:news>
   </url>
   <url>
@@ -1117,18 +1189,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Bangladesch entsendet Tausende, nachdem Zusammenstöße um Hasinas Rückkehr mindestens sieben Tote forderten</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/pope-leo-ukraine-christmas-ceasefires-guns-fall-silent/</loc>
     <lastmod>2026-12-20</lastmod>
     <news:news>
@@ -1138,18 +1198,6 @@
       </news:publication>
       <news:publication_date>2026-12-20</news:publication_date>
       <news:title>El papa León respalda las treguas navideñas en Ucrania mientras se intensifican los combates antes de que callen las armas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Bangladés despliega a miles de efectivos tras unos enfrentamientos por el regreso de Hasina que dejan al menos siete muertos</news:title>
     </news:news>
   </url>
   <url>
