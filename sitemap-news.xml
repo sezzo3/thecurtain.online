@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/pakistan-khyber-funeral-suicide-bombing-27-dead/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Suicide Bomber Kills at Least 27 Mourners at Funeral in Pakistan&#x27;s Khyber District</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/pakistan-khyber-funeral-suicide-bombing-27-dead/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Pakistan&#x27;ın Hayber Bölgesinde Cenazeye İntihar Saldırısı: En Az 27 Yaslı Öldü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/pakistan-khyber-funeral-suicide-bombing-27-dead/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Selbstmordattentäter tötet mindestens 27 Trauernde bei Beerdigung im pakistanischen Khyber-Distrikt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/pakistan-khyber-funeral-suicide-bombing-27-dead/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Un suicida mata al menos a 27 dolientes en un funeral en el distrito paquistaní de Khyber</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
     <lastmod>2026-12-24</lastmod>
     <news:news>
