@@ -1,6 +1,150 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/oman-tanker-al-tarf-two-indian-seafarers-missing/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Two Indian Seafarers Missing After Tanker Is Struck Off Oman, as India Demands an End to Gulf Attacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/us-china-extend-busan-trade-truce-july-2027/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Trump Says He Will Sign the China Chip Bill, Testing the Trade Truce He Just Extended</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/trump-turkey-f35-s400-deal/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Türkiye Begins Giving Up Its Russian S-400s, With Indonesia Reported as Their Destination</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/oman-tanker-al-tarf-two-indian-seafarers-missing/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>İki Hintli Denizci Umman Açıklarında Tanker Vurulduktan Sonra Kayıp, Hindistan Körfez Saldırılarının Sona Ermesini İstiyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/us-china-extend-busan-trade-truce-july-2027/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Trump Çin Çip Yasa Tasarısını İmzalayacağını Söylüyor, Yeni Uzattığı Ticaret Ateşkesini Sınıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/trump-turkey-f35-s400-deal/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Türkiye Rus S-400&#x27;lerinden Vazgeçmeye Başlıyor, Endonezya Varış Yeri Olarak Bildiriliyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/oman-tanker-al-tarf-two-indian-seafarers-missing/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Zwei indische Seeleute nach Treffer auf Tanker vor Oman vermisst, während Indien ein Ende der Angriffe im Golf fordert</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/us-china-extend-busan-trade-truce-july-2027/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Trump sagt, er werde das China-Chipgesetz unterzeichnen, und stellt damit den gerade verlängerten Handelsfrieden auf die Probe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/trump-turkey-f35-s400-deal/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Türkiye beginnt, seine russischen S-400 aufzugeben, wobei Indonesien Berichten zufolge ihr Ziel ist</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/oman-tanker-al-tarf-two-indian-seafarers-missing/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Dos marineros indios desaparecidos tras el impacto contra un petrolero frente a Omán, mientras la India exige el fin de los ataques en el Golfo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/us-china-extend-busan-trade-truce-july-2027/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Trump dice que firmará el proyecto de ley sobre chips de China, poniendo a prueba la tregua comercial que acaba de prorrogar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/trump-turkey-f35-s400-deal/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Türkiye empieza a desprenderse de sus S-400 rusos, con Indonesia señalada como su destino</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/congo-kinshasa-floods-115-dead-12-missing/</loc>
     <lastmod>2026-12-24</lastmod>
     <news:news>
@@ -253,18 +397,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/us-china-extend-busan-trade-truce-july-2027/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Washington and Beijing Extend Their Trade Truce to July 2027, but a Chip Bill Could Still Blow It Up</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/kenya-declared-ebola-free-42-days-bundibugyo/</loc>
     <lastmod>2026-12-24</lastmod>
     <news:news>
@@ -286,18 +418,6 @@
       </news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>En Az 20 Kişinin Öldüğü Saldırının Ardından Ukrayna&#x27;da Noel Ateşkesi Yürürlüğe Girdi, İki Ara Daha Gelecek</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/us-china-extend-busan-trade-truce-july-2027/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Washington ve Pekin Ticaret Ateşkesini Temmuz 2027&#x27;ye Uzattı, Ancak Bir Çip Yasası Bunu Hâlâ Bozabilir</news:title>
     </news:news>
   </url>
   <url>
@@ -325,18 +445,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/us-china-extend-busan-trade-truce-july-2027/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Washington und Beijing verlängern ihre Handelswaffenruhe bis Juli 2027, doch ein Chip-Gesetz könnte sie noch sprengen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/kenya-declared-ebola-free-42-days-bundibugyo/</loc>
     <lastmod>2026-12-24</lastmod>
     <news:news>
@@ -358,18 +466,6 @@
       </news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>La tregua de Navidad entra en vigor en Ucrania tras un bombardeo que mató al menos a 20 personas, con otras dos pausas por venir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-china-extend-busan-trade-truce-july-2027/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Washington y Pekín amplían su tregua comercial hasta julio de 2027, pero un proyecto de ley sobre chips aún podría hacerla saltar por los aires</news:title>
     </news:news>
   </url>
   <url>
