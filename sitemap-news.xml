@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Hasina&#x27;s Return Window Opens With Bangladesh on High Alert and No Legal Door Ajar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/netherlands-meta-smart-glasses-sales-ban-privacy-court/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>A Dutch Court Bans Meta&#x27;s Camera Glasses and Makes the Maker Answer for the Filming</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Hasina&#x27;nın Dönüş Penceresi, Bangladeş Yüksek Alarmdayken ve Yasal Bir Kapı Aralanmamışken Açıldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/netherlands-meta-smart-glasses-sales-ban-privacy-court/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Hollandalı Bir Mahkeme Meta&#x27;nın Kameralı Gözlüklerini Yasaklıyor ve Üreticiyi Çekimden Sorumlu Tutuyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Hasinas Zeitfenster für die Rückkehr öffnet sich – Bangladesch in höchster Alarmbereitschaft, kein legaler Weg offen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/netherlands-meta-smart-glasses-sales-ban-privacy-court/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Ein niederländisches Gericht verbietet Metas Kamerabrillen und macht den Hersteller für das Filmen verantwortlich</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Se abre el plazo para el regreso de Hasina, con Bangladés en alerta máxima y sin ninguna puerta legal entreabierta</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/netherlands-meta-smart-glasses-sales-ban-privacy-court/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Un tribunal neerlandés prohíbe las gafas con cámara de Meta y hace responder al fabricante por las grabaciones</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
     <lastmod>2026-12-25</lastmod>
     <news:news>
@@ -289,18 +385,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Hasina&#x27;s Aide Names Saturday for Her Return by Land, and Dhaka Says the Door Is Closed</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/us-christmas-storm-texas-tornado-iowa-blizzard-flights-delayed/</loc>
     <lastmod>2026-12-24</lastmod>
     <news:news>
@@ -310,18 +394,6 @@
       </news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>A Christmas Storm Kills One in Texas, Shuts Iowa Interstates and Delays More Than 10,000 US Flights</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Hasina&#x27;nın Yardımcısı Karadan Dönüşü İçin Cumartesiyi İşaret Etti, Dakka Kapının Kapalı Olduğunu Söyledi</news:title>
     </news:news>
   </url>
   <url>
@@ -337,18 +409,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Hasinas Berater nennt Samstag für ihre Rückkehr auf dem Landweg, und Dhaka sagt, die Tür sei geschlossen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/us-christmas-storm-texas-tornado-iowa-blizzard-flights-delayed/</loc>
     <lastmod>2026-12-24</lastmod>
     <news:news>
@@ -358,18 +418,6 @@
       </news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>Ein Weihnachtssturm tötet einen Menschen in Texas, schließt Interstates in Iowa und verzögert mehr als 10,000 US-Flüge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>El ayudante de Hasina fija el sábado para su regreso por tierra, y Daca dice que la puerta está cerrada</news:title>
     </news:news>
   </url>
   <url>
