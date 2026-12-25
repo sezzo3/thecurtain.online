@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Finland Says Object It Shot Down Was Very Likely a Russian Kh-101 Cruise Missile Carrying Explosives</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Finlandiya, Düşürdüğü Cismin Patlayıcı Taşıyan Bir Rus Kh-101 Seyir Füzesi Olmasının Çok Muhtemel Olduğunu Söyledi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Finnland: Abgeschossenes Objekt war sehr wahrscheinlich eine russische Kh-101-Marschflugkörperrakete mit Sprengstoff</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Finlandia dice que el objeto que derribó era muy probablemente un misil de crucero ruso Kh-101 que transportaba explosivos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/oman-tanker-al-tarf-two-indian-seafarers-missing/</loc>
     <lastmod>2026-12-25</lastmod>
     <news:news>
