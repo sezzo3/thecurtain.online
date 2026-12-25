@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/nigeria-calabar-christmas-rice-crush-19-dead/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>19 Dead in Calabar Crowd Crush After Reports of Christmas Rice Handout</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/nigeria-calabar-christmas-rice-crush-19-dead/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Noel Pirinci Dağıtımı Haberleri Sonrası Calabar&#x27;daki Kalabalık İzdihamında 19 Kişi Öldü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/nigeria-calabar-christmas-rice-crush-19-dead/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>19 Tote bei Gedränge in Calabar nach Berichten über Reisverteilung zu Weihnachten</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/nigeria-calabar-christmas-rice-crush-19-dead/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>19 muertos en una avalancha humana en Calabar tras informaciones sobre una entrega de arroz por Navidad</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
     <lastmod>2026-12-25</lastmod>
     <news:news>
