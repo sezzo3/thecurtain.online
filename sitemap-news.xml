@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>At Least 20 Dead in Bauchi Christmas Crowd Crush a Day After Calabar Tragedy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Calabar Faciasından Bir Gün Sonra Bauchi&#x27;de Noel İzdihamında En Az 20 Ölü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Mindestens 20 Tote bei Weihnachtsgedränge in Bauchi, einen Tag nach der Tragödie von Calabar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Al menos 20 muertos en una avalancha navideña en Bauchi un día después de la tragedia de Calabar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/sudan-ethiopia-rsf-border-declaration-of-war/</loc>
     <lastmod>2026-12-26</lastmod>
     <news:news>
