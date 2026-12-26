@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/ecuador-esmeraldas-landslides-17-dead/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Christmas Landslides Kill at Least 17 in Ecuador&#x27;s Esmeraldas as El Niño Emergency Deepens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/ecuador-esmeraldas-landslides-17-dead/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Ekvador&#x27;un Esmeraldas Bölgesinde Noel Heyelanlarında En Az 17 Kişi Öldü, El Niño Acil Durumu Derinleşiyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/ecuador-esmeraldas-landslides-17-dead/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Weihnachtliche Erdrutsche töten mindestens 17 Menschen in Ecuadors Esmeraldas, El-Niño-Notstand vertieft sich</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/ecuador-esmeraldas-landslides-17-dead/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Deslizamientos de Navidad matan al menos a 17 personas en Esmeraldas, Ecuador, mientras se profundiza la emergencia por El Niño</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/nigeria-calabar-christmas-rice-crush-19-dead/</loc>
     <lastmod>2026-12-25</lastmod>
     <news:news>
