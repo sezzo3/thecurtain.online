@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/sudan-ethiopia-rsf-border-declaration-of-war/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Sudan Calls Alleged RSF Border Attack a Declaration of War as Ethiopia Rejects Any Link</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/congo-ebola-passes-12000-cases-fighting-disrupts-response/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Congo Ebola Deaths Pass 7,000 as Fighting Keeps Health Teams From the Sick</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/sudan-ethiopia-rsf-border-declaration-of-war/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Sudan, iddia edilen RSF sınır saldırısını savaş ilanı sayıyor, Etiyopya her türlü bağı reddediyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/congo-ebola-passes-12000-cases-fighting-disrupts-response/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Kongo&#x27;da Ebola Ölümleri 7.000&#x27;i Aştı, Çatışmalar Sağlık Ekiplerini Hastalardan Uzak Tutuyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/sudan-ethiopia-rsf-border-declaration-of-war/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Sudan bezeichnet mutmaßlichen RSF-Grenzangriff als Kriegserklärung, Äthiopien weist jede Verbindung zurück</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/congo-ebola-passes-12000-cases-fighting-disrupts-response/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Ebola-Tote im Kongo übersteigen 7.000, Kämpfe halten Gesundheitsteams von den Kranken fern</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/sudan-ethiopia-rsf-border-declaration-of-war/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Sudán califica un presunto ataque fronterizo de las RSF de declaración de guerra, mientras Etiopía rechaza cualquier vínculo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/congo-ebola-passes-12000-cases-fighting-disrupts-response/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Las muertes por ébola en el Congo superan las 7.000 mientras los combates mantienen a los equipos sanitarios lejos de los enfermos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/chad-boko-haram-56-soldiers-killed-lake-province/</loc>
     <lastmod>2026-12-26</lastmod>
     <news:news>
