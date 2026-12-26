@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Israel Says It Likely Killed Hezbollah Military Chief Bilal Abu Issa in Strike South of Beirut</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>İsrail, Beyrut&#x27;un Güneyindeki Saldırıda Hizbullah&#x27;ın Askerî Kurmay Başkanı Bilal Abu Issa&#x27;nın Muhtemelen Öldürüldüğünü Söyledi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Israel: Hisbollah-Militärchef Bilal Abu Issa bei Angriff südlich von Beirut wahrscheinlich getötet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Israel afirma que probablemente mató al jefe militar de Hezbolá, Bilal Abu Issa, en un ataque al sur de Beirut</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
     <lastmod>2026-12-26</lastmod>
     <news:news>
