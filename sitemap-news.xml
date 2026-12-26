@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/chad-boko-haram-56-soldiers-killed-lake-province/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Boko Haram Kills 56 Chadian Soldiers in Five-Hour Lake Province Clash, Army Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/chad-boko-haram-56-soldiers-killed-lake-province/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Boko Haram, Göl Bölgesi&#x27;ndeki Beş Saatlik Çatışmada 56 Çad Askerini Öldürdü, Ordu Açıkladı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/chad-boko-haram-56-soldiers-killed-lake-province/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Boko Haram tötet 56 tschadische Soldaten bei fünfstündigem Gefecht in der Provinz Lac, teilt Armee mit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/chad-boko-haram-56-soldiers-killed-lake-province/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Boko Haram mata a 56 soldados chadianos en un enfrentamiento de cinco horas en la provincia del Lago, según el ejército</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
     <lastmod>2026-12-26</lastmod>
     <news:news>
