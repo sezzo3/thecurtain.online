@@ -2,50 +2,146 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://thecurtain.online/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Israel Says It Likely Killed Hezbollah Military Chief Bilal Abu Issa in Strike South of Beirut</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Hezbollah Confirms Military Chief Abu Issa Killed in Israeli Strike Near Beirut</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Tankers Over Florida, a Warship off Cuba: Trump Keeps Havana Guessing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>At Least Four Dead Across Ukraine as Russian Missiles Return to Kyiv an Hour After Christmas Truce</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://thecurtain.online/tr/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>İsrail, Beyrut&#x27;un Güneyindeki Saldırıda Hizbullah&#x27;ın Askerî Kurmay Başkanı Bilal Abu Issa&#x27;nın Muhtemelen Öldürüldüğünü Söyledi</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Hizbullah, Askeri Şefi Abu Issa&#x27;nın Beyrut Yakınlarındaki İsrail Saldırısında Öldürüldüğünü Doğruladı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Florida Üzerinde Tankerler, Küba Açıklarında Bir Savaş Gemisi: Trump Havana&#x27;yı Merakta Bırakıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Noel Ateşkesinden Bir Saat Sonra Rus Füzeleri Kyiv&#x27;e Döndü, Ukrayna Genelinde En Az Dört Kişi Öldü</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://thecurtain.online/de/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>de</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Israel: Hisbollah-Militärchef Bilal Abu Issa bei Angriff südlich von Beirut wahrscheinlich getötet</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Hisbollah bestätigt: Militärchef Abu Issa bei israelischem Angriff nahe Beirut getötet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Tanker über Florida, ein Kriegsschiff vor Kuba: Trump lässt Havanna im Ungewissen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Mindestens vier Tote in der gesamten Ukraine, als russische Raketen eine Stunde nach der Weihnachtswaffenruhe nach Kyiv zurückkehren</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://thecurtain.online/es/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Curtain Official</news:name>
         <news:language>es</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Israel afirma que probablemente mató al jefe militar de Hezbolá, Bilal Abu Issa, en un ataque al sur de Beirut</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Hezbolá confirma la muerte de su jefe militar Abu Issa en un ataque israelí cerca de Beirut</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Aviones cisterna sobre Florida, un buque de guerra frente a Cuba: Trump mantiene a La Habana en vilo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Al menos cuatro muertos en toda Ucrania mientras los misiles rusos vuelven a Kiev una hora después de la tregua de Navidad</news:title>
     </news:news>
   </url>
   <url>
@@ -241,18 +337,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Missiles Hit Kyiv an Hour After the Christmas Truce Expired, Cutting Water Across the Capital</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
     <lastmod>2026-12-26</lastmod>
     <news:news>
@@ -274,18 +358,6 @@
       </news:publication>
       <news:publication_date>2026-12-26</news:publication_date>
       <news:title>Japan Puts a Price on Its Military Turn: a Record ¥13.4 Trillion Defence Budget, Up Nearly Half</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Noel Ateşkesi Dolduktan Bir Saat Sonra Füzeler Kyiv&#x27;i Vurdu, Başkentte Sular Kesildi</news:title>
     </news:news>
   </url>
   <url>
@@ -313,18 +385,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Raketen treffen Kyjiw eine Stunde nach Ablauf der Weihnachtsruhe und unterbrechen die Wasserversorgung in der Hauptstadt</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
     <lastmod>2026-12-26</lastmod>
     <news:news>
@@ -346,18 +406,6 @@
       </news:publication>
       <news:publication_date>2026-12-26</news:publication_date>
       <news:title>Japan beziffert seine militärische Wende: ein Rekord-Verteidigungshaushalt von 13,4 Billionen Yen, fast die Hälfte mehr</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Los misiles alcanzan Kiev una hora después de que expirara la tregua de Navidad y cortan el agua en gran parte de la capital</news:title>
     </news:news>
   </url>
   <url>
