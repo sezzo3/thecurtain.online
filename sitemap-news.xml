@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>&#x27;A Death Warrant Does Not Frighten Me&#x27;: Hasina Vows to Cross Back Into Bangladesh on Monday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/serbia-presidential-election-saicic-vucic-boycott/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Serbia Votes for President Without the Party That Ruled It for 14 Years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>&#x27;Bir Ölüm Fermanı Beni Korkutmuyor&#x27;: Hasina Pazartesi Bangladeş&#x27;e Geri Döneceğini Söylüyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/serbia-presidential-election-saicic-vucic-boycott/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Sırbistan, 14 Yıl Boyunca Yöneten Parti Olmadan Cumhurbaşkanı Seçiyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>„Ein Todesbefehl schreckt mich nicht“: Hasina schwört, am Montag wieder nach Bangladesch zu kommen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/serbia-presidential-election-saicic-vucic-boycott/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Serbien wählt einen Präsidenten ohne die Partei, die es 14 Jahre lang regierte</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>«Una orden de muerte no me asusta»: Hasina promete cruzar de vuelta a Bangladés el lunes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/serbia-presidential-election-saicic-vucic-boycott/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Serbia vota para presidente sin el partido que la gobernó durante 14 años</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
     <lastmod>2026-12-27</lastmod>
     <news:news>
@@ -337,18 +433,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Hasina&#x27;s Party Names 28 December and Benapole for Her Return, as Dhaka Calls It Propaganda</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/japan-security-strategy-prolonged-conflict-nuclear-submarines-record-budget/</loc>
     <lastmod>2026-12-26</lastmod>
     <news:news>
@@ -358,18 +442,6 @@
       </news:publication>
       <news:publication_date>2026-12-26</news:publication_date>
       <news:title>Japan Puts a Price on Its Military Turn: a Record ¥13.4 Trillion Defence Budget, Up Nearly Half</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Hasina&#x27;nın Partisi Dönüşü İçin 28 Aralık ve Benapole&#x27;ü Açıkladı, Dakka Bunu Propaganda Diye Nitelendirdi</news:title>
     </news:news>
   </url>
   <url>
@@ -385,18 +457,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Hasinas Partei nennt den 28. Dezember und Benapole für ihre Rückkehr, Dhaka spricht von Propaganda</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/japan-security-strategy-prolonged-conflict-nuclear-submarines-record-budget/</loc>
     <lastmod>2026-12-26</lastmod>
     <news:news>
@@ -406,18 +466,6 @@
       </news:publication>
       <news:publication_date>2026-12-26</news:publication_date>
       <news:title>Japan beziffert seine militärische Wende: ein Rekord-Verteidigungshaushalt von 13,4 Billionen Yen, fast die Hälfte mehr</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>El partido de Hasina fija el 28 de diciembre y Benapole para su regreso, mientras Daca lo califica de propaganda</news:title>
     </news:news>
   </url>
   <url>
