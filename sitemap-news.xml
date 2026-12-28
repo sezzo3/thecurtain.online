@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/south-sudan-warrap-tonj-north-clashes-120-dead/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>At Least 120 Killed in Four Days of Communal Clashes in South Sudan&#x27;s Warrap, Minister Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/south-sudan-warrap-tonj-north-clashes-120-dead/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Bakan: Güney Sudan&#x27;ın Warrap Eyaletinde Dört Günlük Topluluk Çatışmalarında En Az 120 Kişi Öldü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/south-sudan-warrap-tonj-north-clashes-120-dead/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Mindestens 120 Tote bei viertägigen Gemeinschaftskämpfen im südsudanesischen Warrap, sagt Minister</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/south-sudan-warrap-tonj-north-clashes-120-dead/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Al menos 120 muertos en cuatro días de enfrentamientos comunales en Warrap, Sudán del Sur, dice un ministro</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
     <lastmod>2026-12-28</lastmod>
     <news:news>
