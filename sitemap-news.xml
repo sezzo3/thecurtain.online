@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>52 Dead in Three Christmas Crushes as Nigeria Police Chief Vows to Prosecute Negligent Organisers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/singapore-megaspeed-nvidia-servers-charged-576/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Singapore Charges Megaspeed Over 576 Nvidia Servers Worth $161.8 Million</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Nijerya Polis Şefi İhmalkâr Organizatörleri Kovuşturma Sözü Verirken Üç Noel İzdihamında 52 Kişi Öldü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/singapore-megaspeed-nvidia-servers-charged-576/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Singapur, 161.8 Milyon Dolar Değerindeki 576 Nvidia Sunucusu Nedeniyle Megaspeed&#x27;e Suçlama Yöneltti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>52 Tote bei drei Weihnachts-Massenpaniken, Polizeichef Nigerias gelobt Strafverfolgung fahrlässiger Organisatoren</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/singapore-megaspeed-nvidia-servers-charged-576/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Singapur klagt Megaspeed wegen 576 Nvidia-Servern im Wert von $161.8 Millionen an</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>52 muertos en tres aplastamientos navideños mientras el jefe de la policía de Nigeria promete procesar a organizadores negligentes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/singapore-megaspeed-nvidia-servers-charged-576/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Singapur acusa a Megaspeed por 576 servidores Nvidia valorados en $161.8 millones</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/south-sudan-warrap-tonj-north-clashes-120-dead/</loc>
     <lastmod>2026-12-28</lastmod>
     <news:news>
@@ -382,54 +478,6 @@
       </news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Hezbolá confirma la muerte de su jefe militar Abu Issa en un ataque israelí cerca de Beirut</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>At Least 20 Dead in Bauchi Christmas Crowd Crush a Day After Calabar Tragedy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Calabar Faciasından Bir Gün Sonra Bauchi&#x27;de Noel İzdihamında En Az 20 Ölü</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Mindestens 20 Tote bei Weihnachtsgedränge in Bauchi, einen Tag nach der Tragödie von Calabar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Al menos 20 muertos en una avalancha navideña en Bauchi un día después de la tragedia de Calabar</news:title>
     </news:news>
   </url>
   <url>
