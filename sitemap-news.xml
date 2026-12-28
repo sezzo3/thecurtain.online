@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Cuba Breaks Diplomatic Relations With the United States and Orders American Diplomats Out After US Strike</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Küba, ABD Saldırısının Ardından Amerika Birleşik Devletleri ile Diplomatik İlişkileri Kesti ve Amerikalı Diplomatların Ülkeyi Terk Etmesini Emretti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Kuba bricht diplomatische Beziehungen zu den Vereinigten Staaten ab und weist amerikanische Diplomaten nach US-Angriff aus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Cuba rompe relaciones diplomáticas con Estados Unidos y ordena la salida de los diplomáticos estadounidenses tras el ataque de EE. UU.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/nigeria-bauchi-christmas-crowd-crush-20-dead/</loc>
     <lastmod>2026-12-28</lastmod>
     <news:news>
@@ -142,54 +190,6 @@
       </news:publication>
       <news:publication_date>2026-12-28</news:publication_date>
       <news:title>Al menos 120 muertos en cuatro días de enfrentamientos comunales en Warrap, Sudán del Sur, dice un ministro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Trump Says US Struck Havana Naval Shipyard and Destroyed Cuba&#x27;s Drone and Missile Programme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Trump: ABD Havana Deniz Tersanesini Vurdu, Küba&#x27;nın İnsansız Hava Aracı ve Füze Programını Yok Etti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Trump: USA haben Marinewerft in Havanna getroffen und Kubas Drohnen- und Raketenprogramm zerstört</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Trump afirma que EE. UU. atacó un astillero naval de La Habana y destruyó el programa cubano de drones y misiles</news:title>
     </news:news>
   </url>
   <url>
