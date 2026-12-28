@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Trump Says US Struck Havana Naval Shipyard and Destroyed Cuba&#x27;s Drone and Missile Programme</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Trump: ABD Havana Deniz Tersanesini Vurdu, Küba&#x27;nın İnsansız Hava Aracı ve Füze Programını Yok Etti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Trump: USA haben Marinewerft in Havanna getroffen und Kubas Drohnen- und Raketenprogramm zerstört</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Trump afirma que EE. UU. atacó un astillero naval de La Habana y destruyó el programa cubano de drones y misiles</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/bangladesh-deploys-thousands-hasina-clashes-eight-dead/</loc>
     <lastmod>2026-12-28</lastmod>
     <news:news>
@@ -253,18 +301,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Tankers Over Florida, a Warship off Cuba: Trump Keeps Havana Guessing</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
     <lastmod>2026-12-27</lastmod>
     <news:news>
@@ -274,18 +310,6 @@
       </news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Hizbullah, Askeri Şefi Abu Issa&#x27;nın Beyrut Yakınlarındaki İsrail Saldırısında Öldürüldüğünü Doğruladı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Florida Üzerinde Tankerler, Küba Açıklarında Bir Savaş Gemisi: Trump Havana&#x27;yı Merakta Bırakıyor</news:title>
     </news:news>
   </url>
   <url>
@@ -301,18 +325,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Tanker über Florida, ein Kriegsschiff vor Kuba: Trump lässt Havanna im Ungewissen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/israel-hezbollah-bilal-abu-issa-strike-beirut/</loc>
     <lastmod>2026-12-27</lastmod>
     <news:news>
@@ -322,18 +334,6 @@
       </news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Hezbolá confirma la muerte de su jefe militar Abu Issa en un ataque israelí cerca de Beirut</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Aviones cisterna sobre Florida, un buque de guerra frente a Cuba: Trump mantiene a La Habana en vilo</news:title>
     </news:news>
   </url>
   <url>
