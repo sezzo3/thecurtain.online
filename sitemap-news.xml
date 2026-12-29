@@ -1,6 +1,150 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Gaza Death Toll Reaches 75,000 More Than a Year Into the Ceasefire, Health Ministry Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Putin Admits Russian Missile Violated Finnish Airspace and Apologises, Blaming a Technical Fault</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Two Tankers Hit off Oman as US Says It Destroyed an Iranian Sea Drone Suspected of Laying Mines in Hormuz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Sağlık Bakanlığı: Gazze&#x27;de Can Kaybı, Ateşkesin Bir Yılı Aşkın Süresinin Ardından 75,000&#x27;e Ulaştı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Putin, Rus Füzesinin Finlandiya Hava Sahasını İhlal Ettiğini Kabul Edip Özür Diledi, Teknik Arızayı Suçladı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Umman Açıklarında İki Tanker Vurulurken ABD, Hürmüz&#x27;de Mayın Döşediğinden Şüphelenilen İran Deniz İHA&#x27;sını İmha Ettiğini Söyledi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Zahl der Toten in Gaza erreicht mehr als ein Jahr nach Beginn der Waffenruhe 75,000, teilt das Gesundheitsministerium mit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Putin räumt ein, dass eine russische Rakete den finnischen Luftraum verletzte, und entschuldigt sich unter Verweis auf einen technischen Defekt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Zwei Tanker vor Oman getroffen, während die USA nach eigenen Angaben eine iranische Seedrohne zerstörten, die im Verdacht stand, in Hormuz Minen zu legen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>El número de muertos en Gaza alcanza los 75.000 más de un año después del alto el fuego, según el Ministerio de Sanidad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Putin admite que un misil ruso violó el espacio aéreo finlandés y se disculpa, culpando a un fallo técnico</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Dos petroleros alcanzados frente a Omán mientras EE. UU. dice que destruyó un dron marítimo iraní sospechoso de colocar minas en Ormuz</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
     <lastmod>2026-12-28</lastmod>
     <news:news>
@@ -814,54 +958,6 @@
       </news:publication>
       <news:publication_date>2026-12-25</news:publication_date>
       <news:title>Un tribunal neerlandés prohíbe las gafas con cámara de Meta y hace responder al fabricante por las grabaciones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>Finland Says Object It Shot Down Was Very Likely a Russian Kh-101 Cruise Missile Carrying Explosives</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>Finlandiya, Düşürdüğü Cismin Patlayıcı Taşıyan Bir Rus Kh-101 Seyir Füzesi Olmasının Çok Muhtemel Olduğunu Söyledi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>Finnland: Abgeschossenes Objekt war sehr wahrscheinlich eine russische Kh-101-Marschflugkörperrakete mit Sprengstoff</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>Finlandia dice que el objeto que derribó era muy probablemente un misil de crucero ruso Kh-101 que transportaba explosivos</news:title>
     </news:news>
   </url>
   <url>
