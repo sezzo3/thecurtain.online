@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/taiwan-taiwan-is-taiwan-trump-china-remarks-lai/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>&#x27;Taiwan Is Taiwan&#x27;: Taipei Pushes Back as Trump Again Calls the Island Part of China</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/google-gemini-4-hydrogen-carbon-code-stolen-christmas-breach/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Hacker Stole Code From Two of Google&#x27;s Gemini AI Models in Christmas Breach, Company Confirms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/taiwan-taiwan-is-taiwan-trump-china-remarks-lai/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>&#x27;Tayvan Tayvan&#x27;dır&#x27;: Trump Adanın Çin&#x27;in Parçası Olduğunu Yeniden Söylerken Taipei Karşı Çıktı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/google-gemini-4-hydrogen-carbon-code-stolen-christmas-breach/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Google Doğruladı: Bir Korsan, Noel İhlalinde Google&#x27;ın İki Gemini Yapay Zekâ Modelinden Kod Çaldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/taiwan-taiwan-is-taiwan-trump-china-remarks-lai/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>„Taiwan ist Taiwan“: Taipeh wehrt sich, als Trump die Insel erneut als Teil Chinas bezeichnet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/google-gemini-4-hydrogen-carbon-code-stolen-christmas-breach/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Hacker stahl bei Weihnachtseinbruch Code aus zwei Gemini-KI-Modellen von Google, bestätigt das Unternehmen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/taiwan-taiwan-is-taiwan-trump-china-remarks-lai/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>«Taiwán es Taiwán»: Taipéi responde mientras Trump vuelve a decir que la isla forma parte de China</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/google-gemini-4-hydrogen-carbon-code-stolen-christmas-breach/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Un hacker robó código de dos modelos de IA Gemini de Google en una brecha navideña, confirma la empresa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
     <lastmod>2026-12-30</lastmod>
     <news:news>
