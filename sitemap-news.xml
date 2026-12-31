@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Iran Says Seven More Tankers Caught Fire on Mines in Hormuz as Oil Jumps 5% and US Weighs Response</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/turkey-tour-bus-erzurum-tortum-23-dead-new-year/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>New Year Tour Bus Plunges 50 Metres Off Icy Highway in Eastern Turkey, Killing 23</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>İran, Hürmüz&#x27;de Yedi Tankerin Daha Mayınlara Çarparak Alev Aldığını Söyledi; Petrol Yüzde 5 Yükseldi, ABD Yanıtı Değerlendiriyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/turkey-tour-bus-erzurum-tortum-23-dead-new-year/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Yılbaşı Tur Otobüsü Doğu Türkiye&#x27;de Buzlu Karayolundan 50 Metre Uçuruma Yuvarlandı, 23 Kişi Öldü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Iran sagt, sieben weitere Tanker seien in Hormus auf Minen in Brand geraten, während Öl um 5 % steigt und die USA eine Reaktion abwägen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/turkey-tour-bus-erzurum-tortum-23-dead-new-year/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Silvester-Tourbus stürzt auf vereister Schnellstraße in der Osttürkei 50 Meter ab – 23 Tote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Irán dice que otros siete petroleros se incendiaron por minas en Ormuz mientras el petróleo sube un 5 % y EE. UU. sopesa su respuesta</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/turkey-tour-bus-erzurum-tortum-23-dead-new-year/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Un autobús turístico de Año Nuevo se precipita 50 metros desde una autopista helada en el este de Turquía y mata a 23 personas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -313,18 +409,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Two Tankers Hit off Oman as US Says It Destroyed an Iranian Sea Drone Suspected of Laying Mines in Hormuz</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
     <lastmod>2026-12-29</lastmod>
     <news:news>
@@ -346,18 +430,6 @@
       </news:publication>
       <news:publication_date>2026-12-29</news:publication_date>
       <news:title>Putin, Rus Füzesinin Finlandiya Hava Sahasını İhlal Ettiğini Kabul Edip Özür Diledi, Teknik Arızayı Suçladı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Umman Açıklarında İki Tanker Vurulurken ABD, Hürmüz&#x27;de Mayın Döşediğinden Şüphelenilen İran Deniz İHA&#x27;sını İmha Ettiğini Söyledi</news:title>
     </news:news>
   </url>
   <url>
@@ -385,18 +457,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Zwei Tanker vor Oman getroffen, während die USA nach eigenen Angaben eine iranische Seedrohne zerstörten, die im Verdacht stand, in Hormuz Minen zu legen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
     <lastmod>2026-12-29</lastmod>
     <news:news>
@@ -418,18 +478,6 @@
       </news:publication>
       <news:publication_date>2026-12-29</news:publication_date>
       <news:title>Putin admite que un misil ruso violó el espacio aéreo finlandés y se disculpa, culpando a un fallo técnico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Dos petroleros alcanzados frente a Omán mientras EE. UU. dice que destruyó un dron marítimo iraní sospechoso de colocar minas en Ormuz</news:title>
     </news:news>
   </url>
   <url>
