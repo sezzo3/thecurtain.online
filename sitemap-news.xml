@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Avalanche Buries Kashmir Village, Killing at Least 28 With Around 60 Feared Dead</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Çığ Keşmir&#x27;de Bir Köyü Gömerek En Az 28 Kişiyi Öldürdü, Yaklaşık 60 Kişinin Öldüğünden Korkuluyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Lawine begräbt Dorf in Kaschmir, mindestens 28 Tote, rund 60 befürchtet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Una avalancha sepulta un pueblo de Cachemira, mata al menos a 28 personas y se teme que haya unos 60 muertos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
