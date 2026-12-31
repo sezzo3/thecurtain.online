@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/houthis-order-evacuation-seven-saudi-red-sea-ports-jazan-tanker-hit/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Houthis Order Evacuation of Riyadh&#x27;s Al Majdoul Tower as Explosion Is Heard and Alarm Sounds in Saudi Capital</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/houthis-order-evacuation-seven-saudi-red-sea-ports-jazan-tanker-hit/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Husiler Riyad&#x27;daki Al Majdoul Kulesi&#x27;nin Tahliyesini Emretti; Suudi Başkentinde Patlama Duyuldu ve Alarm Çaldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/houthis-order-evacuation-seven-saudi-red-sea-ports-jazan-tanker-hit/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Huthi ordnen Evakuierung des Al-Majdoul-Turms in Riad an, während in der saudischen Hauptstadt eine Explosion gehört wird und Alarm ertönt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/houthis-order-evacuation-seven-saudi-red-sea-ports-jazan-tanker-hit/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Los hutíes ordenan evacuar la Torre Al Majdoul de Riad mientras se escucha una explosión y suena la alarma en la capital saudí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/taiwan-taiwan-is-taiwan-trump-china-remarks-lai/</loc>
     <lastmod>2026-12-30</lastmod>
     <news:news>
@@ -121,18 +169,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/houthis-order-evacuation-seven-saudi-red-sea-ports-jazan-tanker-hit/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Houthis Order Evacuation of Seven Saudi Red Sea Ports as Tanker Is Hit at Jazan Refinery</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
     <lastmod>2026-12-30</lastmod>
     <news:news>
@@ -154,18 +190,6 @@
       </news:publication>
       <news:publication_date>2026-12-30</news:publication_date>
       <news:title>Rus Füzeleri Kiev&#x27;i Vurdu ve Kryvyi Rih&#x27;i Kararttı; Yeni Yıl Ateşkesinden Saatler Önce 223 Madenci Mahsur Kaldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/houthis-order-evacuation-seven-saudi-red-sea-ports-jazan-tanker-hit/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Husiler Yedi Suudi Kızıldeniz Limanının Tahliyesini Emretti; Jazan Rafinerisinde Tanker Vuruldu</news:title>
     </news:news>
   </url>
   <url>
@@ -193,18 +217,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/houthis-order-evacuation-seven-saudi-red-sea-ports-jazan-tanker-hit/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Huthi ordnen Evakuierung von sieben saudischen Häfen am Roten Meer an, während ein Tanker in der Raffinerie von Jazan getroffen wird</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
     <lastmod>2026-12-30</lastmod>
     <news:news>
@@ -226,18 +238,6 @@
       </news:publication>
       <news:publication_date>2026-12-30</news:publication_date>
       <news:title>Misiles rusos alcanzan Kiev y dejan sin electricidad a Kryvyi Rih, atrapando a 223 mineros horas antes de la tregua de Año Nuevo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/houthis-order-evacuation-seven-saudi-red-sea-ports-jazan-tanker-hit/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Los hutíes ordenan evacuar siete puertos saudíes del mar Rojo mientras un petrolero es alcanzado en la refinería de Jazan</news:title>
     </news:news>
   </url>
   <url>
