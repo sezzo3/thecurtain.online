@@ -1,6 +1,102 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Rescuers Recover 41 Bodies From Buried Kashmir Village as 13 Remain Trapped and Minister Puts Toll at 65</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump Keeps Troops on the Table for Cuba, Expects Castros to Leave and Revives 1954 Communist Control Act</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Kurtarma Ekipleri Kar Altında Kalan Keşmir Köyünden 41 Ceset Çıkardı, 13 Kişi Hâlâ Mahsur, Bakan Ölü Sayısını 65 Olarak Açıkladı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump Küba İçin Kara Birliklerini Masada Tutuyor, Castroların Ayrılmasını Bekliyor ve 1954 Komünist Kontrol Yasası&#x27;nı Canlandırıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Retter bergen 41 Leichen aus verschüttetem Dorf in Kaschmir, 13 bleiben eingeschlossen, Minister nennt Zahl von 65</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump hält Truppen für Kuba auf dem Tisch, erwartet Abreise der Castros und belebt das Gesetz zur Kontrolle der Kommunisten von 1954 wieder</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Los rescatistas recuperan 41 cuerpos de una aldea sepultada de Cachemira, mientras 13 personas siguen atrapadas y un ministro eleva el balance a 65</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump mantiene las tropas sobre la mesa para Cuba, espera que los Castro se marchen y revive la Ley de Control Comunista de 1954</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
     <lastmod>2027-01-01</lastmod>
     <news:news>
@@ -145,54 +241,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Avalanche Buries Kashmir Village, Killing at Least 28 With Around 60 Feared Dead</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Çığ Keşmir&#x27;de Bir Köyü Gömerek En Az 28 Kişiyi Öldürdü, Yaklaşık 60 Kişinin Öldüğünden Korkuluyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/de/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Lawine begräbt Dorf in Kaschmir, mindestens 28 Tote, rund 60 befürchtet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Una avalancha sepulta un pueblo de Cachemira, mata al menos a 28 personas y se teme que haya unos 60 muertos</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/turkey-tour-bus-erzurum-tortum-23-dead-new-year/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -241,18 +289,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Trump Tells Congress Cuba Strikes Were &#x27;Limited&#x27; as Havana Detains Dissenters in Wartime Crackdown</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/mozambique-niassa-chapel-attack-34-beheaded-16-missing/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -262,18 +298,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>Mozambique Condemns &#x27;Religious Persecution&#x27; After 34 Worshippers Found Beheaded, as US and South Africa Denounce Massacre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Trump Kongre&#x27;ye Küba Saldırılarının &#x27;Sınırlı&#x27; Olduğunu Söyledi, Havana Savaş Dönemi Baskısında Muhalifleri Gözaltına Aldı</news:title>
     </news:news>
   </url>
   <url>
@@ -289,18 +313,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Trump teilt dem Kongress mit, die Angriffe auf Kuba seien „begrenzt“ gewesen, während Havanna Dissidenten im Zuge eines Vorgehens in Kriegszeiten festnimmt</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/mozambique-niassa-chapel-attack-34-beheaded-16-missing/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -310,18 +322,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>Mosambik verurteilt „religiöse Verfolgung“, nachdem 34 Gläubige enthauptet aufgefunden wurden, während die USA und Südafrika das Massaker anprangern</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Trump dice al Congreso que los ataques contra Cuba fueron «limitados», mientras La Habana detiene a disidentes en una represión en tiempo de guerra</news:title>
     </news:news>
   </url>
   <url>
