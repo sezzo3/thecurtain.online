@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>US and Israel Launch Fresh Major Strikes on Iran as Explosions Rock Tehran and Mashhad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>ABD ve İsrail İran&#x27;a Yeni Büyük Saldırılar Başlattı, Tahran ve Meşhed&#x27;de Patlamalar Duyuldu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>USA und Israel führen neue schwere Angriffe auf Iran aus, Explosionen erschüttern Teheran und Maschhad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>EE. UU. e Israel lanzan nuevos ataques importantes contra Irán mientras explosiones sacuden Teherán y Mashhad</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
     <lastmod>2027-01-01</lastmod>
     <news:news>
@@ -97,18 +145,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Trump Says &#x27;Nothing Imminent&#x27; on Iran Strikes as Tehran Warns It Is Ready for War and Oil Tops $90</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
     <lastmod>2027-01-01</lastmod>
     <news:news>
@@ -130,18 +166,6 @@
       </news:publication>
       <news:publication_date>2027-01-01</news:publication_date>
       <news:title>Pakistan Says 23 Soldiers and 45 Militants Killed as Quadcopter Attack Hits Balochistan Border Post</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Trump İran&#x27;a Saldırılar Konusunda &quot;Yakın Zamanda Bir Şey Yok&quot; Dedi; Tahran Savaşa Hazır Olduğunu Uyardı, Petrol 90 Doları Aştı</news:title>
     </news:news>
   </url>
   <url>
@@ -169,18 +193,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Trump sagt „nichts Unmittelbares“ zu Angriffen auf Iran, während Teheran warnt, es sei bereit für den Krieg, und Öl über $90 steigt</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
     <lastmod>2027-01-01</lastmod>
     <news:news>
@@ -202,18 +214,6 @@
       </news:publication>
       <news:publication_date>2027-01-01</news:publication_date>
       <news:title>Pakistan sagt, 23 Soldaten und 45 Militante getötet, während Quadcopter-Angriff Grenzposten in Belutschistan trifft</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Trump dice que no hay nada «inminente» sobre ataques contra Irán mientras Teherán advierte que está listo para la guerra y el petróleo supera los 90 dólares</news:title>
     </news:news>
   </url>
   <url>
