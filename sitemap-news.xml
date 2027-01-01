@@ -1,6 +1,150 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump Says &#x27;Nothing Imminent&#x27; on Iran Strikes as Tehran Warns It Is Ready for War and Oil Tops $90</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Kyiv Counts 3,940 Truce Violations and Three Dead as Ukraine and Russia Complete 700-Prisoner Swap</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/pakistan-23-soldiers-45-militants-killed-balochistan-khyber-pakhtunkhwa/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Pakistan Says 23 Soldiers and 45 Militants Killed as Quadcopter Attack Hits Balochistan Border Post</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump İran&#x27;a Saldırılar Konusunda &quot;Yakın Zamanda Bir Şey Yok&quot; Dedi; Tahran Savaşa Hazır Olduğunu Uyardı, Petrol 90 Doları Aştı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Kiev 3,940 Ateşkes İhlali ve Üç Ölü Saydı; Ukrayna ile Rusya 700 Esir Takasını Tamamladı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/pakistan-23-soldiers-45-militants-killed-balochistan-khyber-pakhtunkhwa/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Pakistan 23 Asker ve 45 Militanın Öldürüldüğünü Söyledi; Dört Rotorlu İnsansız Hava Aracı Saldırısı Belucistan Sınır Karakolunu Vurdu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump sagt „nichts Unmittelbares“ zu Angriffen auf Iran, während Teheran warnt, es sei bereit für den Krieg, und Öl über $90 steigt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Kyjiw zählt 3,940 Waffenstillstandsverletzungen und drei Tote, während Ukraine und Russland Austausch von 700 Gefangenen abschließen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/pakistan-23-soldiers-45-militants-killed-balochistan-khyber-pakhtunkhwa/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Pakistan sagt, 23 Soldaten und 45 Militante getötet, während Quadcopter-Angriff Grenzposten in Belutschistan trifft</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump dice que no hay nada «inminente» sobre ataques contra Irán mientras Teherán advierte que está listo para la guerra y el petróleo supera los 90 dólares</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Kiev cuenta 3,940 violaciones de la tregua y tres muertos mientras Ucrania y Rusia completan un intercambio de 700 prisioneros</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/pakistan-23-soldiers-45-militants-killed-balochistan-khyber-pakhtunkhwa/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Pakistán dice que 23 soldados y 45 militantes murieron en un ataque con cuadricópteros contra un puesto fronterizo de Baluchistán</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -49,18 +193,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Iran Says Seven More Tankers Caught Fire on Mines in Hormuz as Oil Jumps 5% and US Weighs Response</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/turkey-tour-bus-erzurum-tortum-23-dead-new-year/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -70,18 +202,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>New Year Tour Bus Plunges 50 Metres Off Icy Highway in Eastern Turkey, Killing 23</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>İran, Hürmüz&#x27;de Yedi Tankerin Daha Mayınlara Çarparak Alev Aldığını Söyledi; Petrol Yüzde 5 Yükseldi, ABD Yanıtı Değerlendiriyor</news:title>
     </news:news>
   </url>
   <url>
@@ -97,18 +217,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Iran sagt, sieben weitere Tanker seien in Hormus auf Minen in Brand geraten, während Öl um 5 % steigt und die USA eine Reaktion abwägen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/turkey-tour-bus-erzurum-tortum-23-dead-new-year/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -121,18 +229,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/es/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Irán dice que otros siete petroleros se incendiaron por minas en Ormuz mientras el petróleo sube un 5 % y EE. UU. sopesa su respuesta</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/es/story/turkey-tour-bus-erzurum-tortum-23-dead-new-year/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -142,18 +238,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>Un autobús turístico de Año Nuevo se precipita 50 metros desde una autopista helada en el este de Turquía y mata a 23 personas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>New Year Truce Takes Effect After Deadly Strikes as Russia and Ukraine Swap 350 Prisoners Each</news:title>
     </news:news>
   </url>
   <url>
@@ -181,18 +265,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Ölümcül Saldırıların Ardından Yeni Yıl Ateşkesi Yürürlüğe Girdi, Rusya ve Ukrayna 350&#x27;şer Esir Takas Etti</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/tr/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -217,18 +289,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Neujahrswaffenruhe tritt nach tödlichen Angriffen in Kraft, während Russland und Ukraine je 350 Gefangene austauschen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
     <lastmod>2026-12-31</lastmod>
     <news:news>
@@ -250,18 +310,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>Mosambik verurteilt „religiöse Verfolgung“, nachdem 34 Gläubige enthauptet aufgefunden wurden, während die USA und Südafrika das Massaker anprangern</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>La tregua de Año Nuevo entra en vigor tras ataques mortales, mientras Rusia y Ucrania intercambian 350 prisioneros cada uno</news:title>
     </news:news>
   </url>
   <url>
