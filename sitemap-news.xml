@@ -1,6 +1,150 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Missile Alerts Return to Kyiv Minutes After New Year Truce Expires</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Israeli strikes kill at least 20 in Gaza, deadliest day since Eisenkot took office</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/story/trump-raises-canada-auto-tariffs-35-percent-carney-vows-response/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Trump Raises Canada Auto Tariffs to 35%, Carney Vows Response</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Yeni Yıl Ateşkesi Sona Erdikten Dakikalar Sonra Kiev&#x27;e Füze Alarmları Geri Döndü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>İsrail saldırıları Gazze&#x27;de en az 20 kişiyi öldürdü, Eisenkot göreve geldiğinden bu yana en ölümcül gün</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/trump-raises-canada-auto-tariffs-35-percent-carney-vows-response/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Trump Kanada Otomobil Tarifelerini Yüzde 35&#x27;e Çıkardı, Carney Karşılık Sözü Verdi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Raketenalarm kehrt Minuten nach Ablauf der Neujahrswaffenruhe nach Kyiv zurück</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Israelische Angriffe töten mindestens 20 in Gaza, tödlichster Tag seit Eisenkots Amtsantritt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/trump-raises-canada-auto-tariffs-35-percent-carney-vows-response/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Trump hebt Kanada-Autozölle auf 35 Prozent an, Carney kündigt Antwort an</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Las alertas por misiles vuelven a Kyiv minutos después de que expire la tregua de Año Nuevo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Los ataques israelíes matan al menos a 20 en Gaza, el día más mortífero desde que Eisenkot asumió el cargo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/trump-raises-canada-auto-tariffs-35-percent-carney-vows-response/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Trump sube los aranceles a los autos de Canadá al 35% y Carney promete respuesta</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
     <lastmod>2027-01-02</lastmod>
     <news:news>
@@ -145,18 +289,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Kyiv Counts 3,940 Truce Violations and Three Dead as Ukraine and Russia Complete 700-Prisoner Swap</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/pakistan-23-soldiers-45-militants-killed-balochistan-khyber-pakhtunkhwa/</loc>
     <lastmod>2027-01-01</lastmod>
     <news:news>
@@ -166,18 +298,6 @@
       </news:publication>
       <news:publication_date>2027-01-01</news:publication_date>
       <news:title>Pakistan Says 23 Soldiers and 45 Militants Killed as Quadcopter Attack Hits Balochistan Border Post</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Kiev 3,940 Ateşkes İhlali ve Üç Ölü Saydı; Ukrayna ile Rusya 700 Esir Takasını Tamamladı</news:title>
     </news:news>
   </url>
   <url>
@@ -193,18 +313,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Kyjiw zählt 3,940 Waffenstillstandsverletzungen und drei Tote, während Ukraine und Russland Austausch von 700 Gefangenen abschließen</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/pakistan-23-soldiers-45-militants-killed-balochistan-khyber-pakhtunkhwa/</loc>
     <lastmod>2027-01-01</lastmod>
     <news:news>
@@ -214,18 +322,6 @@
       </news:publication>
       <news:publication_date>2027-01-01</news:publication_date>
       <news:title>Pakistan sagt, 23 Soldaten und 45 Militante getötet, während Quadcopter-Angriff Grenzposten in Belutschistan trifft</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/putin-vows-take-donetsk-no-end-ukraine-war/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Kiev cuenta 3,940 violaciones de la tregua y tres muertos mientras Ucrania y Rusia completan un intercambio de 700 prisioneros</news:title>
     </news:news>
   </url>
   <url>
@@ -481,18 +577,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Gaza Death Toll Reaches 75,000 More Than a Year Into the Ceasefire, Health Ministry Says</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
     <lastmod>2026-12-29</lastmod>
     <news:news>
@@ -502,18 +586,6 @@
       </news:publication>
       <news:publication_date>2026-12-29</news:publication_date>
       <news:title>Putin Admits Russian Missile Violated Finnish Airspace and Apologises, Blaming a Technical Fault</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Sağlık Bakanlığı: Gazze&#x27;de Can Kaybı, Ateşkesin Bir Yılı Aşkın Süresinin Ardından 75,000&#x27;e Ulaştı</news:title>
     </news:news>
   </url>
   <url>
@@ -529,18 +601,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Zahl der Toten in Gaza erreicht mehr als ein Jahr nach Beginn der Waffenruhe 75,000, teilt das Gesundheitsministerium mit</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/finland-russian-kh101-cruise-missile-shot-down-stubb/</loc>
     <lastmod>2026-12-29</lastmod>
     <news:news>
@@ -550,18 +610,6 @@
       </news:publication>
       <news:publication_date>2026-12-29</news:publication_date>
       <news:title>Putin räumt ein, dass eine russische Rakete den finnischen Luftraum verletzte, und entschuldigt sich unter Verweis auf einen technischen Defekt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/gaza-death-toll-reaches-75000-health-ministry/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>El número de muertos en Gaza alcanza los 75.000 más de un año después del alto el fuego, según el Ministerio de Sanidad</news:title>
     </news:news>
   </url>
   <url>
