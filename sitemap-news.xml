@@ -1,6 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thecurtain.online/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Kashmir Avalanche Toll Rises to 72 Dead and 10 Missing Across Gurez and Tulail, Police Say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/tr/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Keşmir&#x27;de Çığ Bilançosu Gurez ve Tulail Genelinde 72 Ölü ve 10 Kayıpa Yükseldi, Polis Açıkladı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/de/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>de</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Lawinen in Kaschmir: Zahl der Toten in Gurez und Tulail steigt auf 72, 10 Vermisste, so die Polizei</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thecurtain.online/es/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Curtain Official</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>El balance de muertos por las avalanchas en Cachemira sube a 72, con 10 desaparecidos en Gurez y Tulail, según la policía</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thecurtain.online/story/two-tankers-hit-hormuz-us-destroys-iranian-sea-drone/</loc>
     <lastmod>2027-01-01</lastmod>
     <news:news>
@@ -49,18 +97,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Rescuers Recover 41 Bodies From Buried Kashmir Village as 13 Remain Trapped and Minister Puts Toll at 65</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
     <lastmod>2027-01-01</lastmod>
     <news:news>
@@ -70,18 +106,6 @@
       </news:publication>
       <news:publication_date>2027-01-01</news:publication_date>
       <news:title>Trump Keeps Troops on the Table for Cuba, Expects Castros to Leave and Revives 1954 Communist Control Act</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/tr/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Kurtarma Ekipleri Kar Altında Kalan Keşmir Köyünden 41 Ceset Çıkardı, 13 Kişi Hâlâ Mahsur, Bakan Ölü Sayısını 65 Olarak Açıkladı</news:title>
     </news:news>
   </url>
   <url>
@@ -97,18 +121,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://thecurtain.online/de/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>de</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Retter bergen 41 Leichen aus verschüttetem Dorf in Kaschmir, 13 bleiben eingeschlossen, Minister nennt Zahl von 65</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://thecurtain.online/de/story/us-tankers-florida-warship-cuba-trump-pressure/</loc>
     <lastmod>2027-01-01</lastmod>
     <news:news>
@@ -118,18 +130,6 @@
       </news:publication>
       <news:publication_date>2027-01-01</news:publication_date>
       <news:title>Trump hält Truppen für Kuba auf dem Tisch, erwartet Abreise der Castros und belebt das Gesetz zur Kontrolle der Kommunisten von 1954 wieder</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thecurtain.online/es/story/kashmir-gurez-avalanche-gg-sheikh-village-28-dead-60-feared/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Curtain Official</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01</news:publication_date>
-      <news:title>Los rescatistas recuperan 41 cuerpos de una aldea sepultada de Cachemira, mientras 13 personas siguen atrapadas y un ministro eleva el balance a 65</news:title>
     </news:news>
   </url>
   <url>
